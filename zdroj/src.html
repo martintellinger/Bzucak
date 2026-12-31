@@ -2,70 +2,91 @@
 <html lang="cs"><head><meta charset="utf-8">
 <title>Bzučák – kvíz na mobily</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#07484a">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Rubik:wght@500;700&display=swap">
+<meta name="theme-color" content="#fafafa" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#111111" media="(prefers-color-scheme:dark)">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@500&family=Inter:wght@400;500&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#07484a;--deep:#043133;--ink:#fff;--soft:#bfe0dc;--red:#e5203a;--sun:#ffd23f;--dark:#10201f}
+/* Vzhled Arc: neutrální šedé, Geist a Inter, karty 24 px, tlačítka pill, jemné stíny */
+:root{color-scheme:light dark;--bg:#fafafa;--card:#fff;--line:#ececec;--ink:#0b0b0b;--soft:#585858;--fill:#f1f1f1;--fill2:#e3e3e3;--loud:#353535;--on:#fff;--ok:#00883c;--okq:#e3f9e3;--okt:#036730;--bad:#dc3146;--sh-s:0 1px 2px rgba(0,0,0,.035);--sh-m:0 6px 18px rgba(0,0,0,.065),0 1px 3px rgba(0,0,0,.035);--focus:#3b6fd8;--head:Geist,Inter,system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#111;--card:#1a1a1a;--line:#262626;--ink:#fff;--soft:#cacaca;--fill:#262626;--fill2:#383838;--loud:#fff;--on:#0b0b0b;--okq:#04210f;--ok:#00ac49;--okt:#5dc36f;--bad:#fd8f90;--sh-s:0 1px 2px rgba(0,0,0,.3);--sh-m:0 6px 18px rgba(0,0,0,.4);--focus:#6b93e6}}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.4 Rubik,system-ui,sans-serif;overflow-x:hidden}
-h1,h2,.d{font-family:"Baloo 2",Rubik,system-ui,sans-serif;font-weight:800;line-height:1.1;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Inter,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,.d{font-family:var(--head);font-weight:500;line-height:1.1;letter-spacing:-.025em;margin:0}
 p{margin:0}
-button{font:700 18px Rubik,system-ui,sans-serif;border:0;border-radius:14px;padding:12px 20px;min-height:48px;cursor:pointer;color:var(--dark);background:#fff;touch-action:manipulation}
-button:focus-visible,input:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
-button.go{background:var(--sun);font-size:24px;padding:16px 36px}
-button.on{background:var(--sun)}
-.c0{background:#1c62d1;color:#fff}.c1{background:#ff8a1f;color:var(--dark)}.c2{background:#157a39;color:#fff}.c3{background:#ffd23f;color:var(--dark)}
+button{font:500 17px Inter,system-ui,sans-serif;border:0;border-radius:999px;padding:10px 20px;min-height:48px;cursor:pointer;color:var(--ink);background:var(--fill);touch-action:manipulation}
+button:focus-visible,input:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+button.go{background:var(--loud);color:var(--on);font-size:20px;padding:14px 32px;min-height:56px}
+button.go:disabled{background:var(--fill);color:var(--soft);cursor:default}
+.k{flex:none;display:grid;place-items:center;width:1.75em;height:1.75em;border-radius:50%;font:500 1em/1 var(--head)}
+.c0 .k{background:#3b6fd8;color:#fff}.c1 .k{background:#f08a2c;color:#0b0b0b}.c2 .k{background:#00883c;color:#fff}.c3 .k{background:#f6cf45;color:#0b0b0b}
+.av{flex:none;display:grid;place-items:center;width:1.9em;height:1.9em;border-radius:50%;color:#fff;font:500 1em/1 var(--head)}
+.dot{display:block;flex:none;border-radius:50%;background:#e5203a}
 /* televize */
-#tv{min-height:100vh;display:flex;flex-direction:column;background:radial-gradient(ellipse 60% 70% at 50% 0,#0f6e6d,transparent),linear-gradient(var(--bg) 78%,var(--deep) 78%)}
-#stage{flex:1;display:flex;flex-direction:column;justify-content:center;gap:2.6vh;padding:3vh 5vw}
-#pl{display:flex;justify-content:center;gap:1vw;padding:0 3vw 2vh;flex-wrap:wrap}
-.pl{flex:0 1 150px;text-align:center;padding:10px 8px;border-radius:16px 16px 4px 4px;color:#fff;position:relative;border:4px solid transparent}
-.pl b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.pl .d{font-size:clamp(20px,2.2vw,34px)}
-.pl.done{border-color:#fff}.pl.off{opacity:.4}.pl.win{border-color:var(--sun)}
-.pl i{position:absolute;left:0;right:0;top:-34px;font-style:normal;font-weight:700;font-size:22px}
-#bar{display:flex;gap:10px;justify-content:flex-end;padding:0 3vw 2vh}
-#bar button{background:#0b5a5b;color:#fff;font-size:16px;padding:8px 16px;min-height:44px}
-.lobby{display:grid;grid-template-columns:1.25fr 1fr;gap:5vw;align-items:center}
-.lobby h1{font-size:clamp(56px,9vw,150px)}
-.lead{font-size:clamp(19px,1.7vw,28px);color:var(--soft);max-width:34ch}
-.qr{background:#fff;border-radius:24px;padding:22px;color:var(--dark);text-align:center}
-.qr svg{display:block;width:100%;max-width:min(400px,46vh);height:auto;margin:auto}
-.opt{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
-.opt span{width:7em;color:var(--soft)}
-.opt button{background:#0b5a5b;color:#fff}.opt button.on{background:#fff;color:var(--dark)}
-.bee{width:clamp(110px,15vw,240px);height:auto;flex:none}
-.say{display:flex;align-items:center;gap:3vw}
-.say h2{font-size:clamp(44px,7vw,112px)}
-.say .lead{margin-top:2vh;font-size:clamp(22px,2.4vw,40px)}
-.meta{display:flex;justify-content:space-between;font-weight:700;font-size:clamp(17px,1.5vw,26px);color:var(--soft)}
-.q{font-size:clamp(32px,4.4vw,76px)!important;text-align:center;text-wrap:balance}
-.ans{display:grid;grid-template-columns:1fr 1fr;gap:2vh 2vw}
-.a{border-radius:18px;padding:2.2vh 2vw;font-weight:700;font-size:clamp(22px,2.4vw,42px);display:flex;gap:1.2vw;align-items:center;transition:opacity .3s}
-.a .d{font-size:1.1em;opacity:.85}
-.a.no{opacity:.22}.a.yes{outline:7px solid #fff}
-.tm{height:16px;background:var(--deep);border-radius:9px;overflow:hidden}.tm i{display:block;height:100%;width:100%;background:#fff}
-.msg{text-align:center;font-weight:700;font-size:clamp(20px,2vw,34px);min-height:1.4em}
-.sb{display:grid;gap:10px;width:min(900px,100%);margin:auto}
-.sb div{display:flex;justify-content:space-between;padding:10px 24px;border-radius:14px;font-size:clamp(20px,2.4vw,36px);font-weight:700;color:#fff}
-.warn{background:var(--sun);color:var(--dark);border-radius:14px;padding:14px 18px;text-align:left}
-@media(max-width:800px){.lobby{grid-template-columns:1fr}.ans{grid-template-columns:1fr}}
+#tv{min-height:100vh;display:flex;flex-direction:column}
+#stage{flex:1;display:flex;flex-direction:column;justify-content:center;gap:3.4vh;padding:3vh 5vw;width:100%;max-width:1640px;margin:auto}
+#pl{display:flex;justify-content:center;gap:10px;padding:0 3vw 2.4vh;flex-wrap:wrap}
+.pl{display:flex;align-items:center;gap:10px;padding:8px 18px 8px 8px;border-radius:999px;background:var(--card);box-shadow:0 0 0 1px var(--line),var(--sh-s);font-size:clamp(17px,1.25vw,24px)}
+.pl b{font-weight:500;max-width:9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pl .s{color:var(--soft);font-variant-numeric:tabular-nums}
+.pl.done,.pl.win{box-shadow:0 0 0 2px var(--ink)}.pl.off{opacity:.4}
+.pl i{font-style:normal;font-weight:500;color:var(--bad)}.pl i.up{color:var(--okt)}
+#bar{display:flex;gap:8px;justify-content:flex-end;padding:0 3vw 2vh}
+#bar button{background:transparent;color:var(--soft);font-size:16px;padding:8px 16px;min-height:44px}#bar button:hover{background:var(--fill)}
+.lobby{display:grid;grid-template-columns:1.15fr 1fr;gap:6vw;align-items:center}
+.brand{display:flex;align-items:center;gap:.28em;font-size:clamp(52px,7.4vw,124px)}
+.brand h1{font-size:1em;letter-spacing:-.045em}.brand .dot{width:.62em;height:.62em}
+.lead{font-size:clamp(19px,1.6vw,28px);color:var(--soft);max-width:36ch;text-wrap:balance}
+.lobby .lead{margin-top:1.6vh}
+.qr{background:#fff;color:#0b0b0b;border-radius:24px;padding:28px;box-shadow:0 0 0 1px var(--line),var(--sh-m);text-align:center}
+.qr svg{display:block;width:100%;max-width:min(420px,50vh);height:auto;margin:auto}
+.qr b{font:500 22px var(--head)}.qr button{margin-top:14px;background:#353535;color:#fff}
+.set{margin-top:4vh;max-width:560px;background:var(--card);border-radius:24px;box-shadow:0 0 0 1px var(--line),var(--sh-s);padding:6px 20px}
+.opt{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:64px}
+.opt+.opt{border-top:1px solid var(--line)}
+.seg{display:flex;padding:3px;border-radius:999px;background:var(--fill)}
+.seg button{background:transparent;color:var(--soft);font-size:16px;padding:6px 16px;min-height:40px}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 0 0 .5px rgba(0,0,0,.07),0 1px 2px rgba(0,0,0,.14)}
+@media(prefers-color-scheme:dark){.seg button.on{background:#585858}}
+.sw{width:52px;height:30px;min-height:0;padding:0;position:relative;background:var(--fill2)}
+.sw::before{content:"";position:absolute;inset:-9px}
+.sw::after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
+.sw.on{background:var(--loud)}.sw.on::after{transform:translateX(22px);background:var(--on)}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:3vh}.act button:not(.go){min-height:56px}
+.say{text-align:center;display:grid;justify-items:center;gap:2.4vh}
+.say h2{font-size:clamp(44px,6.6vw,112px);letter-spacing:-.04em}
+.say .lead{font-size:clamp(22px,2.1vw,36px)}
+.say .dot{width:clamp(72px,8vw,130px);height:clamp(72px,8vw,130px)}
+.meta{display:flex;justify-content:space-between;font-size:clamp(17px,1.4vw,24px);color:var(--soft)}
+.q{font-size:clamp(32px,4.2vw,74px);text-align:center;text-wrap:balance;padding:2vh 0}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:1.8vh 1.2vw}
+.a{border-radius:24px;padding:2.2vh 1.6vw;background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--fill2),var(--sh-s);font-weight:500;font-size:clamp(22px,2.1vw,38px);line-height:1.25;display:flex;gap:1.1vw;align-items:center;transition:opacity .3s}
+.a.no{opacity:.32}.a.yes{background:var(--okq);color:var(--okt);box-shadow:0 0 0 3px var(--ok)}
+.tm{height:6px;background:var(--fill2);border-radius:9px;overflow:hidden}.tm i{display:block;height:100%;width:100%;border-radius:9px;background:var(--ink)}
+.msg{text-align:center;font-weight:500;font-size:clamp(20px,1.8vw,32px);min-height:1.5em}
+.sb{width:min(860px,100%);margin:0 auto;background:var(--card);border-radius:24px;box-shadow:0 0 0 1px var(--line),var(--sh-m);padding:8px 28px}
+.sb div{display:flex;align-items:center;gap:18px;padding:12px 0;font-size:clamp(20px,1.9vw,32px);font-weight:500;font-variant-numeric:tabular-nums}
+.sb div+div{border-top:1px solid var(--line)}.sb .r{width:1.4em;color:var(--soft)}.sb .n{flex:1}
+.warn{text-align:left;padding:4px}
+@media(max-width:800px){.lobby{grid-template-columns:1fr}.ans{grid-template-columns:1fr}.a{gap:14px;padding:14px 18px}}
 /* mobil */
-#ph{height:100dvh;display:flex;flex-direction:column;padding:max(14px,env(safe-area-inset-top)) 14px max(14px,env(safe-area-inset-bottom));gap:12px;user-select:none;-webkit-user-select:none;overscroll-behavior:none}
-#ph header{display:flex;justify-content:space-between;font-weight:700;border-radius:12px;padding:10px 16px}
-#pad{flex:1;display:flex;flex-direction:column;gap:12px;min-height:0}
-#pad .a{flex:1;width:100%;font-size:clamp(20px,6vw,30px);padding:8px 18px;text-align:left;gap:16px;line-height:1.15;min-height:0}
-#pad .a.sel{outline:6px solid #fff}#pad .a:disabled{cursor:default}
-.mid{margin:auto;text-align:center;display:grid;gap:16px;justify-items:center;padding:0 8px}
-.mid h1{font-size:clamp(36px,12vw,60px)}
-.mid h1.big{font-size:clamp(28px,8.5vw,44px);text-wrap:balance}
-.pq{font-size:clamp(20px,5.8vw,30px);text-align:center;text-wrap:balance;padding:4px 6px}
-.mid input{font:700 24px Rubik,sans-serif;text-align:center;width:min(320px,100%);padding:14px;border:0;border-radius:14px;color:var(--dark);background:#fff;user-select:text;-webkit-user-select:text}
-#buzz{margin:auto;width:min(78vw,50vh);flex:none;aspect-ratio:1;border-radius:50%;background:var(--red);color:#fff;font:800 clamp(38px,13vw,64px) "Baloo 2",sans-serif;box-shadow:0 18px 0 #8f0d20,0 30px 0 6px var(--deep)}
-#buzz:active{transform:translateY(12px);box-shadow:0 6px 0 #8f0d20,0 18px 0 6px var(--deep)}
+#ph{height:100dvh;display:flex;flex-direction:column;padding:max(14px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));gap:12px;user-select:none;-webkit-user-select:none;overscroll-behavior:none}
+#ph header{display:flex;align-items:center;gap:10px;font-weight:500;min-height:40px}#ph header .s{margin-left:auto;color:var(--soft);font-variant-numeric:tabular-nums}
+#pad{flex:1;display:flex;flex-direction:column;gap:10px;min-height:0}
+#pad .a{flex:1;width:100%;font-size:clamp(19px,5.4vw,28px);padding:8px 18px;text-align:left;gap:16px;min-height:0}
+#pad .a.sel{box-shadow:0 0 0 3px var(--ink)}#pad .a:disabled{cursor:default}
+.mid{margin:auto;text-align:center;display:grid;gap:14px;justify-items:center;padding:0 8px}
+.mid h1{font-size:clamp(36px,11vw,56px);letter-spacing:-.035em}
+.mid p,.mid label{color:var(--soft)}
+.mid h1.big{font-size:clamp(28px,8vw,42px);text-wrap:balance}
+.mid h1.up{color:var(--okt)}
+.mid .dot{width:64px;height:64px}
+.pq{font-size:clamp(20px,5.8vw,30px);line-height:1.2;text-align:center;text-wrap:balance;padding:6px 6px 10px}
+.mid input{font:500 20px Inter,sans-serif;text-align:center;width:min(320px,100%);height:56px;padding:0 14px;border:1px solid var(--fill2);border-radius:14px;color:var(--ink);background:var(--card);user-select:text;-webkit-user-select:text}
+.mid button.go{width:100%}
+#buzz{margin:auto;width:min(78vw,50vh);flex:none;aspect-ratio:1;border-radius:50%;background:#e5203a;color:#fff;font:500 clamp(38px,12vw,60px) var(--head);letter-spacing:-.03em;box-shadow:0 20px 48px rgba(229,32,58,.28),0 3px 10px rgba(0,0,0,.08);transition:transform .08s}
+#buzz:active{transform:scale(.95);background:#c8152d}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.bee .w{transform-origin:100px 80px;animation:w .16s infinite alternate}@keyframes w{to{transform:scaleY(.82)}}
 </style></head><body><div id="app"></div>
 <script>/*MQTT*/</script>
 <script>/*QR*/</script>
@@ -80,6 +101,7 @@ const store={get(k,s=localStorage){try{return JSON.parse(s.getItem(k))}catch{ret
 const rnd=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>'abcdefghjkmnpqrstuvwxyz23456789'[b%31]).join('');
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const PC=['#b3123a','#1b4fb0','#6a3aa8','#8a4200','#a3157f','#3d5a12','#33475b','#7a1f1f'];
+const av=p=>`<span class="av" style="background:${PC[p.c]}">${esc([...p.n][0].toUpperCase())}</span>`;
 const link=location.hash.match(/^#h=([a-z0-9]{8})(\d)$/);
 addEventListener('hashchange',()=>location.reload());
 const awake=async()=>{try{await navigator.wakeLock?.request('screen')}catch{}};
@@ -103,14 +125,14 @@ function phone(code,b){
   setInterval(()=>{hi();head()},4000);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden){c.connected?hi():c.reconnect()}});
   const me=()=>S?.p.find(p=>p.id===id);
-  function head(){const m=me(),h=$('#hd');h.style.background=m?PC[m.c]:'transparent';
-    h.innerHTML=!conn?'<span>Připojuji se…</span>':joined&&last&&Date.now()-last>9000?'<span>Hra na televizi neodpovídá</span>':m?`<span>${esc(m.n)}</span><span>${m.s} b.</span>`:'<span></span>'}
-  const mid=(h,p='')=>`<div class="mid"><h1>${h}</h1><p>${p}</p></div>`;
+  function head(){const m=me(),h=$('#hd');
+    h.innerHTML=!conn?'<span>Připojuji se…</span>':joined&&last&&Date.now()-last>9000?'<span>Hra na televizi neodpovídá</span>':m?`${av(m)}<span>${esc(m.n)}</span><span class="s">${m.s} b.</span>`:'<span></span>'}
+  const mid=(h,p='',c='')=>`<div class="mid"><h1 class="${c}">${h}</h1><p>${p}</p></div>`;
   function draw(){head();const P=$('#pad'),m=me();
-    if(!joined){if($('#nm'))return;P.innerHTML=`<form class="mid"><h1>Bzučák</h1><label for="nm">Jak ti máme říkat?</label><input id="nm" maxlength="12" autocomplete="off" value="${esc(name)}" placeholder="Přezdívka"><button class="go">Hrát</button></form>`;
+    if(!joined){if($('#nm'))return;P.innerHTML=`<form class="mid"><span class="dot"></span><h1>Bzučák</h1><label for="nm">Jak ti máme říkat?</label><input id="nm" maxlength="12" autocomplete="off" value="${esc(name)}" placeholder="Přezdívka"><button class="go">Hrát</button></form>`;
       P.firstChild.onsubmit=e=>{e.preventDefault();const n=$('#nm').value.trim().slice(0,12);if(!n)return $('#nm').focus();name=n;store.set('bz-name',n);joined=true;try{au??=new (window.AudioContext||window.webkitAudioContext)();au.resume()}catch{}awake();hi();draw()};return}
     if(!S||!m){P.innerHTML=S?.full||S?.k?.includes(id)?mid('Tady to nepůjde','Hra je plná, nebo tě někdo odebral.'):mid('Moment…','Hlásím tě do hry.');return}
-    const btn=(l,dis=()=>false)=>l.map((x,i)=>`<button class="a c${i}" data-i="${i}" ${dis(i)?'disabled style="opacity:.2"':''}><span class="d">${'ABCD'[i]}</span>${esc(x)}</button>`).join('');
+    const btn=(l,dis=()=>false)=>l.map((x,i)=>`<button class="a c${i}" data-i="${i}" ${dis(i)?'disabled style="opacity:.25"':''}><span class="k">${'ABCD'[i]}</span>${esc(x)}</button>`).join('');
     const pq=()=>`<h2 class="pq">${esc(S.q)}</h2>`;
     const f={
       lobby:()=>mid('Jsi ve hře','Čekáme na ostatní. Sleduj televizi.'),
@@ -120,7 +142,7 @@ function phone(code,b){
       open:()=>pq()+btn(S.a),
       buzz:()=>S.lock.includes(id)?mid('Teď ostatní','V téhle otázce už nehraješ.'):pq()+'<button id="buzz">BZUK!</button>',
       banswer:()=>S.who===id?pq()+btn(S.a,i=>S.out.includes(i)):mid('Odpovídá '+esc(S.p.find(p=>p.id===S.who)?.n||''),'Když to splete, můžeš bzučet.'),
-      reveal:()=>{const d=S.d[id]||0;return mid(d>0?'Správně! +'+d:d<0?'Vedle! '+d:S.ok?.includes(id)?'Správně!':'Bez bodů','Správná odpověď: '+esc(S.a[S.r]))},
+      reveal:()=>{const d=S.d[id]||0;return mid(d>0?'Správně! +'+d:d<0?'Vedle! '+d:S.ok?.includes(id)?'Správně!':'Bez bodů','Správná odpověď: '+esc(S.a[S.r]),d>0||S.ok?.includes(id)?'up':'')},
       score:()=>mid(rank()+'. místo',m.s+' bodů'),
       end:()=>mid(rank()===1?'Vyhráváš!':rank()+'. místo',m.s+' bodů')};
     P.innerHTML=(f[S.ph]||f.lobby)()}
@@ -182,43 +204,44 @@ function tv(){
 
   async function connect(){net='try';for(let i=0;i<BROKERS.length;i++){const ok=await new Promise(r=>{const k=mqtt.connect(BROKERS[i],{reconnectPeriod:1500,connectTimeout:7000,clean:true});let fin=false;const end=v=>{if(fin)return;fin=true;clearTimeout(t);if(v){c=k;bi=i}else k.end(true);r(v)};const t=setTimeout(()=>end(false),7500);k.on('error',()=>{});k.on('message',(_,m)=>onMsg(m));k.on('connect',()=>k.subscribe('bzucak/'+code+'/c',{qos:1},e=>{end(!e);pub()}))});if(ok){net='ok';if(S.ph==='lobby')lobby();return}}net='bad';if(S.ph==='lobby')lobby()}
 
-  const bee=`<svg class="bee" viewBox="0 0 200 220" aria-hidden="true"><g class="w" fill="#d5f3f0" opacity=".85"><ellipse cx="42" cy="92" rx="40" ry="24" transform="rotate(20 42 92)"/><ellipse cx="158" cy="92" rx="40" ry="24" transform="rotate(-20 158 92)"/></g><g stroke="#10201f" stroke-width="6" stroke-linecap="round" fill="none"><path d="M78 34Q70 8 52 12M122 34Q130 8 148 12"/></g><circle cx="52" cy="12" r="8" fill="#e5203a"/><circle cx="148" cy="12" r="8" fill="#e5203a"/><ellipse cx="100" cy="142" rx="56" ry="62" fill="#ffd23f"/><path d="M46 158h108q-3 14-9 24H55q-6-10-9-24z" fill="#10201f"/><circle cx="100" cy="68" r="46" fill="#ffd23f"/><circle cx="82" cy="62" r="13" fill="#fff"/><circle cx="118" cy="62" r="13" fill="#fff"/><circle cx="85" cy="64" r="6" fill="#10201f"/><circle cx="115" cy="64" r="6" fill="#10201f"/><path d="M78 84q22 22 44 0z" fill="#8f0d20"/><path d="M100 122l-30-15v30zM100 122l30-15v30z" fill="#e5203a"/><circle cx="100" cy="122" r="7" fill="#8f0d20"/></svg>`;
+  const dot='<span class="dot"></span>';
   function lobby(){let q='';const web=/^https?:$/.test(location.protocol);
     if(!web)q='<p class="warn">Mobily se připojí, až bude stránka na webu. Nahraj tenhle soubor na svůj hosting a otevři ho odtud.</p>';
     else if(net==='try')q='<p class="msg" style="padding:80px 0">Připojuji hru…</p>';
-    else if(net==='bad')q='<p class="warn">Nepodařilo se připojit server pro mobily. Zkontroluj internet nebo firewall.</p><p><button id="re" style="margin-top:14px;background:var(--sun)">Zkusit znovu</button></p>';
-    else{const u=location.href.split('#')[0]+'#h='+code+bi,k=qrcode(0,'M');k.addData(u);k.make();q=k.createSvgTag({cellSize:4,margin:8,scalable:true})+`<b style="font-size:24px">Naskenuj mobilem</b>`}
-    st.innerHTML=`<div class="lobby"><div><div class="say"><h1>Bzučák</h1>${bee}</div><p class="lead">Kvíz pro partu. Naskenuj kód a tvůj mobil je ovladač.</p><div id="ctl"></div></div><div class="qr">${q}</div></div>`;ctl();$('#re')&&($('#re').onclick=()=>{connect();lobby()});bar()}
-  function ctl(){const x=$('#ctl');if(!x)return;const o=(k,l)=>l.map(([v,t])=>`<button data-k="${k}" data-v='${JSON.stringify(v)}' class="${cfg[k]===v?'on':''}">${t}</button>`).join('');
-    x.innerHTML=`<div class="opt"><span>Otázky</span>${o('lvl',[['mix','Mix'],['kids','Děti'],['adult','Dospělí']])}</div><div class="opt"><span>Délka</span>${o('n',[[2,'Krátká'],[4,'Normální'],[6,'Dlouhá']])}</div><div class="opt"><span>Hlas</span>${o('voice',[[true,'Zapnutý'],[false,'Vypnutý']])}</div><div class="opt"><span>Hudba</span>${o('music',[[true,'Zapnutá'],[false,'Vypnutá']])}</div><div class="opt" style="margin-top:26px"><button class="go" id="go" ${P.size?'style="background:var(--sun);color:var(--dark)"':'disabled style="opacity:.5"'}>${P.size?'Začít hru':'Čekáme na hráče'}</button>${P.has('kb')?'':'<button id="kb">Hrát i na klávesnici</button>'}</div>${P.has('kb')?'<p class="lead" style="margin-top:12px;font-size:18px">Klávesnice: 1–4 odpovědi, mezerník bzučák.</p>':''}`;
+    else if(net==='bad')q='<p class="warn">Nepodařilo se připojit server pro mobily. Zkontroluj internet nebo firewall.</p><p><button id="re">Zkusit znovu</button></p>';
+    else{const u=location.href.split('#')[0]+'#h='+code+bi,k=qrcode(0,'M');k.addData(u);k.make();q=k.createSvgTag({cellSize:4,margin:8,scalable:true})+`<b>Naskenuj mobilem</b>`}
+    st.innerHTML=`<div class="lobby"><div><div class="brand">${dot}<h1>Bzučák</h1></div><p class="lead">Kvíz pro partu. Naskenuj kód a tvůj mobil je ovladač.</p><div id="ctl"></div></div><div class="qr">${q}</div></div>`;ctl();$('#re')&&($('#re').onclick=()=>{connect();lobby()});bar()}
+  function ctl(){const x=$('#ctl');if(!x)return;const o=(k,l)=>l.map(([v,t])=>`<button data-k="${k}" data-v='${JSON.stringify(v)}' aria-pressed="${cfg[k]===v}" class="${cfg[k]===v?'on':''}">${t}</button>`).join('');
+    const seg=(t,k,l)=>`<div class="opt"><span>${t}</span><div class="seg" role="group" aria-label="${t}">${o(k,l)}</div></div>`,sw=(t,k)=>`<div class="opt"><span>${t}</span><button class="sw ${cfg[k]?'on':''}" role="switch" aria-checked="${cfg[k]}" aria-label="${t}" data-k="${k}" data-v="${!cfg[k]}"></button></div>`;
+    x.innerHTML=`<div class="set">${seg('Otázky','lvl',[['mix','Mix'],['kids','Děti'],['adult','Dospělí']])}${seg('Délka','n',[[2,'Krátká'],[4,'Normální'],[6,'Dlouhá']])}${sw('Hlas moderátora','voice')}${sw('Hudba','music')}</div><div class="act"><button class="go" id="go" ${P.size?'':'disabled'}>${P.size?'Začít hru':'Čekáme na hráče'}</button>${P.has('kb')?'':'<button id="kb">Hrát i na klávesnici</button>'}</div>${P.has('kb')?'<p class="lead" style="font-size:17px">Klávesnice: 1–4 odpovědi, mezerník bzučák.</p>':''}`;
     x.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{cfg[b.dataset.k]=JSON.parse(b.dataset.v);store.set('bz-cfg',cfg);ctl()});
     $('#go').onclick=()=>{b4();play()};const k=$('#kb');if(k)k.onclick=()=>{b4();add('kb','Klávesnice','k')}}
   const b4=()=>{ac??=new (window.AudioContext||window.webkitAudioContext)();ac.resume();awake()};
   addEventListener('pointerdown',b4,{once:true});
   function bar(){$('#bar').innerHTML=running?`<button id="pz">${paused?'Pokračovat':'Pauza'}</button><button id="sk">Přeskočit</button>`:'';if(running){$('#pz').onclick=()=>{paused=!paused;bar()};$('#sk').onclick=()=>{skip=true;paused=false;bar()}}document.activeElement?.blur?.()}
-  function foot(){$('#pl').innerHTML=S.ph==='end'||S.ph==='score'?'':list().map(p=>{const d=S.d?.[p.id];return`<div class="pl ${p.ans!==null?'done':''} ${p.src==='m'&&Date.now()-p.seen>13000?'off':''} ${S.who===p.id||d>0?'win':''}" style="background:${PC[p.c]}" data-id="${p.id}">${d?`<i>${d>0?'+':'−'}${Math.abs(d)}</i>`:''}<b>${esc(p.n)}</b><span class="d">${S.ph==='lobby'?'✓':p.s}</span></div>`}).join('');
+  function foot(){$('#pl').innerHTML=S.ph==='end'||S.ph==='score'?'':list().map(p=>{const d=S.d?.[p.id];return`<div class="pl ${p.ans!==null?'done':''} ${p.src==='m'&&Date.now()-p.seen>13000?'off':''} ${S.who===p.id||d>0?'win':''}" data-id="${p.id}">${av(p)}<b>${esc(p.n)}</b>${S.ph==='lobby'?'':`<span class="s">${p.s}</span>`}${d?`<i class="${d>0?'up':''}">${d>0?'+':'−'}${Math.abs(d)}</i>`:''}</div>`}).join('');
     if(S.ph==='lobby')document.querySelectorAll('.pl').forEach(x=>{x.title='Kliknutím odebereš';x.style.cursor='pointer';x.onclick=()=>{const p=P.get(x.dataset.id);P.delete(x.dataset.id);if(p?.src==='m')kicked.add(p.id);pub();foot();ctl()}})}
 
   const wait=(ms,until,tick)=>new Promise(r=>{let left=ms,l=performance.now();skip=false;const h=setInterval(()=>{const n=performance.now();if(!paused)left-=n-l;l=n;tick?.(Math.max(0,left));if(left<=0||skip||until?.()){clearInterval(h);skip=false;r(left>0)}},40)});
   function timer(){let s=99;return l=>{const i=$('.tm i');if(i)i.style.width=100*l/timer.max+'%';const k=Math.ceil(l/1000);if(k<s&&k<=4&&k>0)snd.tick();s=k}}
-  function show(q,o={}){st.innerHTML=`<div class="meta"><span>${esc(S.rt)}</span><span>${esc(q.c)}</span></div><h2 class="q">${esc(q.q)}</h2><div class="ans" style="${o.hide?'visibility:hidden':''}">${q.a.map((x,i)=>`<div class="a c${i} ${o.r===i?'yes':''} ${o.r!==undefined&&o.r!==i||o.out?.includes(i)?'no':''}"><span class="d">${'ABCD'[i]}</span>${esc(x)}</div>`).join('')}</div><div class="tm" style="${o.t?'':'visibility:hidden'}"><i></i></div><p class="msg">${o.m||''}</p>`}
+  function show(q,o={}){st.innerHTML=`<div class="meta"><span>${esc(S.rt)}</span><span>${esc(q.c)}</span></div><h2 class="q">${esc(q.q)}</h2><div class="ans" style="${o.hide?'visibility:hidden':''}">${q.a.map((x,i)=>`<div class="a c${i} ${o.r===i?'yes':''} ${o.r!==undefined&&o.r!==i||o.out?.includes(i)?'no':''}"><span class="k">${'ABCD'[i]}</span>${esc(x)}</div>`).join('')}</div><div class="tm" style="${o.t?'':'visibility:hidden'}"><i></i></div><p class="msg">${o.m||''}</p>`}
   function pick(n){const L={mix:[1,2],kids:[1],adult:[2,3]}[cfg.lvl];let used=new Set(store.get('bz-used')||[]);const all=QS.filter(q=>L.includes(q[0]));let f=all.filter(q=>!used.has(q[2]));if(f.length<n){all.forEach(q=>used.delete(q[2]));f=all}
     const r=shuffle(f).slice(0,n);r.forEach(q=>used.add(q[2]));store.set('bz-used',[...used]);return r.map(q=>{const a=shuffle(q.slice(3));return{c:q[1],q:q[2],a,r:a.indexOf(q[3])}})}
 
   async function play(){if(running||!P.size)return;running=true;paused=false;for(const p of P.values())p.s=0;const qs=pick(cfg.n*ROUNDS.length);bar();
-    for(const R of ROUNDS){S.rt=R.t;S.rd=R.d;set('intro');st.innerHTML=`<div class="say">${bee}<div><h2>${R.t}</h2><p class="lead">${R.d}</p></div></div>`;snd.roll();setTimeout(snd.intro,1000);say(R.t+'. '+R.d);await wait(7500);
+    for(const R of ROUNDS){S.rt=R.t;S.rd=R.d;set('intro');st.innerHTML=`<div class="say">${R.k==='buzz'?dot:''}<h2>${R.t}</h2><p class="lead">${R.d}</p></div>`;snd.roll();setTimeout(snd.intro,1000);say(R.t+'. '+R.d);await wait(7500);
       for(let i=0;i<cfg.n;i++)await (R.k==='buzz'?buzzQ:normQ)(qs.shift(),R.k);
       if(R.k!=='final'){set('score');board('Průběžné pořadí');await wait(5500)}}
     const w=board('Konec hry',true);set('end');running=false;paused=false;bar();snd.win();say(w.length>1?'Je to remíza!':'Vyhrává '+w[0].n+'!')}
   const sorted=()=>list().sort((a,b)=>b.s-a.s);
-  function board(t,end){const l=sorted(),w=l.filter(p=>p.s===l[0].s);st.innerHTML=`<div class="say" style="justify-content:center">${bee}<h2>${end?(w.length>1?'Remíza!':'Vyhrává '+esc(w[0].n)+'!'):t}</h2></div><div class="sb">${l.map(p=>`<div style="background:${PC[p.c]}"><span>${1+l.filter(x=>x.s>p.s).length}. ${esc(p.n)}</span><span>${p.s}</span></div>`).join('')}</div>${end?'<p style="text-align:center"><button class="go" id="ag">Hrát znovu</button></p>':''}`;
+  function board(t,end){const l=sorted(),w=l.filter(p=>p.s===l[0].s);st.innerHTML=`<div class="say"><h2>${end?(w.length>1?'Remíza!':'Vyhrává '+esc(w[0].n)+'!'):t}</h2></div><div class="sb">${l.map(p=>`<div><span class="r">${1+l.filter(x=>x.s>p.s).length}.</span>${av(p)}<span class="n">${esc(p.n)}</span><span>${p.s}</span></div>`).join('')}</div>${end?'<p style="text-align:center"><button class="go" id="ag">Hrát znovu</button></p>':''}`;
     if(end)$('#ag').onclick=()=>{for(const p of P.values())p.s=0;S.rt=S.rd='';set('lobby');lobby()};return w}
   const everyone=()=>{const o=online();return o.length>0&&o.every(p=>p.ans!==null)};
   const readMs=q=>1200+q.q.length*45;
   async function reveal(q,d,ok){for(const p of P.values()){const n=Math.max(0,p.s+(d[p.id]||0));d[p.id]=n-p.s;p.s=n}
     set('reveal',{a:q.a,r:q.r,d,ok});show(q,{r:q.r,m:ok.length?'':'Tentokrát nikdo.'});ok.length?snd.good():snd.bad();say((ok.length?'Správně je ':'Nikdo! Správně je ')+q.a[q.r]);await wait(4500)}
   async function normQ(q,k){
-    if(k==='bet'){for(const p of P.values())p.bet=50;set('bet',{cat:q.c});st.innerHTML=`<div class="say">${bee}<div><h2>${esc(q.c)}</h2><p class="lead">Kolik si vsadíš? A 50, B 100, C 250, D 500 bodů.</p></div></div><div class="tm"><i></i></div>`;say('Téma: '+q.c+'. Vsaďte si!');timer.max=10000;await wait(10000,everyone,timer());for(const p of P.values())if(p.ans!==null)p.bet=[50,100,250,500][p.ans]}
+    if(k==='bet'){for(const p of P.values())p.bet=50;set('bet',{cat:q.c});st.innerHTML=`<div class="say"><h2>${esc(q.c)}</h2><p class="lead">Kolik si vsadíš? A 50, B 100, C 250, D 500 bodů.</p></div><div class="tm"><i></i></div>`;say('Téma: '+q.c+'. Vsaďte si!');timer.max=10000;await wait(10000,everyone,timer());for(const p of P.values())if(p.ans!==null)p.bet=[50,100,250,500][p.ans]}
     set('read',{q:q.q});show(q,{hide:true});say(q.q);await wait(readMs(q));
     set('open',{a:q.a,q:q.q});show(q,{t:1});timer.max=15000;await wait(15000,everyone,timer());
     const good=list().filter(p=>p.ans===q.r).sort((a,b)=>a.ms-b.ms),d={};
