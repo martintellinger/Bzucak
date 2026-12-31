@@ -138,7 +138,7 @@ body.hot{background:#e5203a}body.hot #tv,body.hot #ph{color:#fff;--soft:#fff;--b
 const QS=/*QS*/[];
 // obrázkové otázky: [druh v/m/z, úroveň, skupina pro špatné odpovědi, odpověď, soubor]
 const PICS=/*PICS*/[];
-// zadání pro hru Kdo z nás: [0 = pro všechny / 1 = dospělí, text]
+// zadání pro hru Kdo z nás: [0 = pro všechny / 1 = dospělí / 2 = kolem Silvestra, text]
 const KDO=/*KDO*/[];
 // Veřejné MQTT brokery: jen přenášejí zprávy mezi televizí a mobily. Pro stálý provoz sem dej vlastní.
 const BROKERS=window.__B||['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt','wss://mqtt.eclipseprojects.io:443/mqtt','wss://test.mosquitto.org:8081/mqtt'];
@@ -394,7 +394,10 @@ function tv(){
   // samostatná hra: všichni hlasují, body má ten, kdo se trefí do většiny
   async function playWho(){if(running||P.size<3)return;running=true;paused=false;boss=null;S.tp='';for(const p of P.values()){p.s=0;p.t={...stat(),vt:0,hit:0,miss:0}}bar();
     S.rt='Kdo z nás';S.rd='Hlasuj, na koho se otázka hodí nejvíc. Kdo se trefí do většiny, má 100 bodů.';set('intro');st.innerHTML=`<div class="say"><h2>Kdo z nás</h2><p class="lead">${S.rd}</p></div>`;snd.roll();setTimeout(snd.intro,1000);say('Kdo z nás. '+S.rd);await ready();
-    const N={2:6,4:12,6:20}[cfg.n],all=KDO.filter(k=>k[0]===0||cfg.lvl==='adult').map(k=>k[1]),used=new Set(store.get('bz-kdo')||[]);let f=shuffle(all.filter(k=>!used.has(k)));if(f.length<N){const old=shuffle(all.filter(k=>used.has(k)));used.clear();f=[...f,...old]}f=f.slice(0,N);
+    const N={2:6,4:12,6:20}[cfg.n],used=new Set(store.get('bz-kdo')||[]),D=new Date(),ny=D.getMonth()===11&&D.getDate()===31;
+    // n otázek dané úrovně, nejdřív ty, které tu ještě nebyly
+    const take=(lv,n)=>{const all=KDO.filter(k=>k[0]===lv).map(k=>k[1]);let f=shuffle(all.filter(k=>!used.has(k)));if(f.length<n){const old=shuffle(all.filter(k=>used.has(k)));all.forEach(k=>used.delete(k));f=[...f,...old]}return f.slice(0,n)};
+    const n2=ny?Math.round(N/4):0,n1=cfg.lvl==='adult'?Math.ceil((N-n2)*.8):0,f=shuffle([...take(2,n2),...take(1,n1),...take(0,N-n1-n2)]);
     for(const [n,q] of f.entries()){if(!P.size)break;used.add(q);store.set('bz-kdo',[...used]);const l=list(),a=l.map(p=>p.id);
       set('who',{q,a});const head=`<div class="meta"><span>Kdo z nás</span><span>${n+1} z ${f.length}</span></div><h2 class="q">${esc(q)}</h2>`;st.innerHTML=head+'<p class="msg">Hlasujte na mobilu</p><div class="tm"><i></i></div>';say(q);timer.max=20000;await wait(20000,everyone,timer());
       const vt={};for(const p of P.values())if(p.ans!==null&&a[p.ans])vt[a[p.ans]]=(vt[a[p.ans]]||0)+1;const mx=Math.max(0,...Object.values(vt)),win=mx>1?a.filter(i=>vt[i]===mx&&P.has(i)):[],d={};
