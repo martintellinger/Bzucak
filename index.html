@@ -109,6 +109,8 @@ button.go:disabled{background:var(--fill);color:var(--soft);cursor:default}
 .mid h1.up{color:var(--okt)}
 .mid .dot{width:64px;height:64px}
 .pq{font-size:clamp(20px,5.8vw,30px);line-height:1.2;text-align:center;text-wrap:balance;padding:6px 6px 10px}
+.mid .rule{font-size:20px;color:var(--ink);text-wrap:balance}.mid button.go{margin-top:10px;min-width:220px}
+.hint{text-align:center;color:var(--soft);font-size:16px;margin-top:-6px;padding-bottom:4px}
 .mid .full{width:min(44vw,24vh)}
 .join{flex:1;min-height:0;display:flex;flex-direction:column;gap:14px}
 .join .top{display:flex;align-items:center;gap:16px}.join .top>div:last-child{flex:1}#me{flex:none;width:112px;height:112px}#me .full{width:100%}
@@ -2486,22 +2488,23 @@ function phone(code,b){
     if(!S||!m){P.innerHTML=S?.full||S?.k?.includes(id)?mid('Tady to nepůjde','Hra je plná, nebo tě někdo odebral.'):mid('Moment…','Hlásím tě do hry.');return}
     const btn=(l,dis=()=>false)=>l.map((x,i)=>`<button class="a c${i}" data-i="${i}" ${dis(i)?'disabled style="opacity:.25"':''}><span class="k">${'ABCD'[i]}</span>${esc(x)}</button>`).join('');
     const who=v=>esc(S.p.find(p=>p.id===v)?.n||''),ppl=s=>S.a.map((v,i)=>{const p=S.p.find(p=>p.id===v);return p?`<button class="a" data-i="${i}">${av(p)}<span class="n">${esc(p.n)}</span>${s?`<span class="s">${p.s}</span>`:''}</button>`:''}).join(''),fig=(a,h,p,c='')=>`<div class="mid">${full(m.v,a)}<h1 class="${c}">${h}</h1><p>${p}</p></div>`;
+    const hint=t=>`<p class="hint">${t}</p>`;
     const pq=()=>`<h2 class="pq">${esc(S.q)}</h2>`;
     const f={
       lobby:()=>`<div class="mid">${full(m.v)}<h1>Jsi ve hře</h1><p>Čekáme na ostatní. Sleduj televizi.</p><button id="ed">Změnit postavičku</button></div>`,
-      steal:()=>S.who===id?`<p class="msg">${S.b?'Komu dáš bombu?':'Komu sebereš body?'}</p>`+ppl(1):S.b?mid(who(S.who)+' vybírá','Kdo dostane bombu jako první?'):mid(who(S.who)+' krade','Snad si nevybere tebe.'),
-      bomb:()=>S.who===id?pq()+btn(S.a):mid('Bombu má '+who(S.who),'Buď ve střehu, může přijít k tobě.'),
+      steal:()=>S.who===id?`<p class="msg">${S.b?'Komu dáš bombu?':'Komu sebereš body?'}</p>`+hint(S.b?'Bude s ní začínat.':'Vezmeš mu až 300 bodů.')+ppl(1):S.b?mid(who(S.who)+' vybírá','Kdo dostane bombu jako první?'):mid(who(S.who)+' krade','Snad si nevybere tebe.'),
+      bomb:()=>S.who===id?pq()+hint('Odpověz správně a pošleš bombu dál!')+btn(S.a):mid('Bombu má '+who(S.who),'Buď ve střehu, může přijít k tobě.'),
       boom:()=>S.who===id?fig('shake','Bum! '+(S.d[id]?'−'+-S.d[id]:''),'Bomba bouchla u tebe.'):fig('jump','+'+(S.d[id]||0),'Bomba bouchla. Body ztrácí '+who(S.who)+'.','up'),
-      who:()=>pq()+ppl(),
+      who:()=>pq()+hint('Hlasuješ tajně, klidně i pro sebe.')+ppl(),
       whor:()=>{const n=S.vt[id]||0,m=S.win.map(who).join(', '),d=S.d[id]||0;return S.win.includes(id)?fig('jump','To jsi ty!',`Hlasů pro tebe: ${n}`+(d?'<br>A trefa, +'+d:''),'up'):fig(d?'jump':'',d?'Trefa! +'+d:S.win.length?'Většina myslí jinak':'Neshodli jste se',(S.win.length?'Nejvíc hlasů: '+m:'Každý to vidí jinak.')+(n?`<br>Hlasů pro tebe: ${n}`:''),d?'up':'')},
       stolen:()=>{const n=Math.abs(S.d[S.who]);return S.who===id?fig('jump','+'+n,'Body dává '+who(S.vic),'up'):S.vic===id?fig('shake','−'+n,who(S.who)+' ti bere body'):mid(who(S.who)+' krade',who(S.vic)+' přichází o '+n+' bodů')},
       pick:()=>S.who===id?'<p class="msg">Vyber téma dalšího kola</p>'+btn(S.a):mid('Téma vybírá '+esc(S.p.find(p=>p.id===S.who)?.n||''),'Další kolo: '+esc(S.nx)),
-      intro:()=>mid(esc(S.rt),(S.tp?'Téma: '+esc(S.tp)+'<br>':'')+esc(S.rd)),
+      intro:()=>`<div class="mid"><h1>${esc(S.rt)}</h1>${S.tp?`<p><b>Téma: ${esc(S.tp)}</b></p>`:''}<p class="rule">${esc(S.rd)}</p><button class="go" data-i="0">Rozumím</button></div>`,
       read:()=>`<div class="mid"><h1 class="big">${esc(S.q)}</h1><p>${S.pic?'Dívej se na televizi.':'Odpovědi přijdou za chvilku.'}</p></div>`,
-      bet:()=>`<p class="msg">Kolik vsadíš? Téma: ${esc(S.cat)}</p>`+btn(['50 bodů','100 bodů','250 bodů','500 bodů']),
+      bet:()=>`<p class="msg">Kolik vsadíš? Téma: ${esc(S.cat)}</p>`+hint('Otázka přijde až potom.')+btn(['50 bodů','100 bodů','250 bodů','500 bodů']),
       open:()=>pq()+btn(S.a),
-      buzz:()=>S.lock.includes(id)?mid('Teď ostatní','V téhle otázce už nehraješ.'):pq()+'<button id="buzz">BZUK!</button>',
-      banswer:()=>S.who===id?pq()+btn(S.a,i=>S.out.includes(i)):mid('Odpovídá '+esc(S.p.find(p=>p.id===S.who)?.n||''),'Když to splete, můžeš bzučet.'),
+      buzz:()=>S.lock.includes(id)?mid('Teď ostatní','V téhle otázce už nehraješ.'):pq()+hint('Zmáčkni, jakmile znáš odpověď.')+'<button id="buzz">BZUK!</button>',
+      banswer:()=>S.who===id?pq()+hint('Rychle, máš 8 vteřin!')+btn(S.a,i=>S.out.includes(i)):mid('Odpovídá '+esc(S.p.find(p=>p.id===S.who)?.n||''),'Když to splete, můžeš bzučet.'),
       reveal:()=>{const d=S.d[id]||0,g=d>0||S.ok?.includes(id),b=S.bad?.includes(id);return fig(g?'jump':b?'shake':'',d>0?'Správně! +'+d:d<0?'Vedle! −'+-d:g?'Správně!':b?'Vedle':'Bez bodů','Správná odpověď: '+esc(S.a[S.r])+(S.lead===id?'<br><b>Jdeš do vedení!</b>':''),g?'up':'')},
       score:()=>mid(rank()+'. místo',m.s+' bodů'),
       end:()=>`<div class="mid">${full(m.v)}<h1>${rank()===1?'Vyhráváš!':rank()+'. místo'}</h1><p>${m.s} bodů</p>${S.st?.[id]?.ok&&S.st[id].ms?`<p>Správně ${S.st[id].ok}×, nejrychleji za ${sec(S.st[id].ms)}</p>`:''}</div>`};
@@ -2509,7 +2512,7 @@ function phone(code,b){
   const rank=()=>1+S.p.filter(p=>p.s>me().s).length;
   $('#pad').addEventListener('pointerdown',e=>{const x=e.target.closest('button');if(!x||!joined||edit||!S||!me()||sent!==null)return;const t=Math.round(performance.now()-at);
     if(x.id==='buzz'){sent=1;pip();send({t:'b',v:S.v,ms:t});navigator.vibrate?.(80);x.textContent='…'}
-    else if(x.dataset.i&&!x.disabled){sent=+x.dataset.i;send({t:'a',v:S.v,i:sent,ms:t});navigator.vibrate?.(40);
+    else if(x.dataset.i&&!x.disabled){if(S.ph==='intro'){setTimeout(()=>{x.disabled=true;x.textContent='Čekáme na ostatní'},0)}sent=+x.dataset.i;send({t:'a',v:S.v,i:sent,ms:t});navigator.vibrate?.(40);
       document.querySelectorAll('#pad .a').forEach(y=>y.classList.toggle('sel',y===x));document.querySelectorAll('#pad .a').forEach(y=>{if(y!==x)y.style.opacity=.25})}});
   $('#pad').addEventListener('click',e=>{if(e.target.closest('#ed')){edit=true;draw()}});
   draw();
@@ -2518,13 +2521,13 @@ function phone(code,b){
 function tv(){
   const ROUNDS=[
     {k:'all',t:'Rozcvička',d:'Odpovídají všichni. Správná odpověď je za 250 bodů.'},
-    {k:'fast',t:'Kdo dřív přijde',d:'Nejrychlejší správná odpověď bere 400 bodů, další 300, 200 a 100.'},
-    {k:'pic',t:'Co je na obrázku',d:'Dívej se na televizi. Nejrychlejší správná odpověď bere 400 bodů.'},
-    {k:'bet',t:'Sázka na jistotu',d:'Uvidíš jen téma a vsadíš si. Správně body získáš, špatně ztratíš.'},
-    {k:'steal',t:'Okrádačka',d:'Nejrychlejší správná odpověď získá 200 bodů a sebere až 300 dalších, komu chce. Ostatní mají za správnou 100.'},
-    {k:'bomb',t:'Bomba',d:'Kdo má bombu, odpovídá. Správná odpověď ji pošle dál. Komu bouchne, ztrácí 300 bodů, ostatní získají 100.'},
+    {k:'fast',t:'Kdo dřív přijde',d:'Čím rychleji správně odpovíš, tím víc bodů.'},
+    {k:'pic',t:'Co je na obrázku',d:'Dívej se na televizi. Rozhoduje rychlost.'},
+    {k:'bet',t:'Sázka na jistotu',d:'Vsadíš si podle tématu, otázka přijde až potom. Trefa sázku přidá, chyba ji vezme.'},
+    {k:'steal',t:'Okrádačka',d:'Buď nejrychlejší se správnou odpovědí a seber někomu až 300 bodů.'},
+    {k:'bomb',t:'Bomba',d:'Odpověz správně a pošli bombu dál. Komu bouchne, ztrácí 300 bodů.'},
     {k:'buzz',t:'Bzučák',d:'Kdo ví, zmáčkne červené tlačítko. Správně +300, špatně −150.'},
-    {k:'final',t:'Velké finále',d:'Rozhoduje rychlost a všechno je za dvojnásobek.'}];
+    {k:'final',t:'Velké finále',d:'Rozhoduje rychlost a body jsou dvojnásobné.'}];
   // témata, ze kterých vybírá vítěz kola
   const TOPICS={'Zeměpis a svět':['Zeměpis','Svět','Památky'],'Věda a vesmír':['Věda','Vesmír','Obory','Objevy','Tělo'],'Historie a mýty':['Historie','Mytologie'],'Film a seriály':['Film','Český film','Seriály'],'Hudba':['Hudba','Česká hudba','Klasická hudba'],'Knihy a umění':['Knihy','Umění','Kultura'],'Zvířata a příroda':['Zvířata','Příroda'],'Jídlo':['Jídlo'],'Sport a hry':['Sport','Hry'],'Česko':['Česko'],'Technika a auta':['Technika','Auta','Doprava','Značky'],'Pohádky':['Pohádky'],'Slova a čísla':['Slova','Čísla','Angličtina','Peníze'],'Zajímavosti':['Zajímavosti','Fobie']};
   const PQ={v:['Vlajky','Který stát má tuhle vlajku?'],m:['Obrysy států','Který stát má tenhle obrys?'],z:['Zaostřování','Co je na obrázku?']},PALL='Od každého trochu';
@@ -2560,9 +2563,9 @@ function tv(){
   // vstup z mobilu, klávesnice i USB ovladačů Buzz
   function add(id,n,src,v){const tv=list().map(p=>p.v);if(!avOk(v)||tv.includes(v))v=freeAv(tv);if(kicked.has(id)||P.size>=8)return;const used=list().map(p=>p.c);P.set(id,{id,n,src,v,c:[0,1,2,3,4,5,6,7].find(i=>!used.includes(i)),s:0,seen:Date.now(),ans:null,ms:0,bet:50,t:stat()});snd.join();pub();foot();if(S.ph==='lobby')ctl()}
   function press(id,t,i,ms,v){const p=P.get(id);if(!p||v!==undefined&&v!==S.v)return;const el=performance.now()-t0;ms=Number.isFinite(ms)?Math.min(el,Math.max(el-700,ms)):el;
-    if(t==='b'){if(S.ph==='buzz'&&!S.lock.includes(id)&&!bz.some(x=>x.id===id))bz.push({id,ms,w:performance.now()});return}
+    if(t==='b'){if(S.ph==='intro'&&p.ans===null){p.ans=0;snd.lock();foot()}if(S.ph==='buzz'&&!S.lock.includes(id)&&!bz.some(x=>x.id===id))bz.push({id,ms,w:performance.now()});return}
     if(!(Number.isInteger(i)&&i>=0&&i<(['steal','who'].includes(S.ph)?8:4))||p.ans!==null)return;
-    if(S.ph==='open'||S.ph==='bet'||(['pick','steal','bomb'].includes(S.ph)&&S.who===id||S.ph==='who')&&i<S.a.length||S.ph==='banswer'&&S.who===id&&!S.out.includes(i)){p.ans=i;p.ms=ms;snd.lock();foot()}}
+    if(S.ph==='open'||S.ph==='bet'||S.ph==='intro'||(['pick','steal','bomb'].includes(S.ph)&&S.who===id||S.ph==='who')&&i<S.a.length||S.ph==='banswer'&&S.who===id&&!S.out.includes(i)){p.ans=i;p.ms=ms;snd.lock();foot()}}
   function onMsg(m){let o;try{o=JSON.parse(m)}catch{return}if(!o||typeof o.id!=='string'||!/^[a-z0-9]{10}$/.test(o.id))return;const p=P.get(o.id);if(p)p.seen=Date.now();
     if(o.t==='hi'){const n=String(o.n||'').trim().slice(0,12);if(!n)return;if(!p)add(o.id,n,'m',o.a);else{p.n=n;if(p.v!==o.a&&avOk(o.a)&&!list().some(x=>x.v===o.a)){p.v=o.a;foot()}}pub()}
     else if(o.t==='a'||o.t==='b')press(o.id,o.t,o.i,o.ms,o.v)}
@@ -2615,8 +2618,10 @@ function tv(){
       dr();say(w.n+' vybírá téma.');timer.max=12000;await wait(12000,()=>w.ans!==null||!P.has(w.id),timer());if(w.ans!==null)i=w.ans;dr(i);await wait(1500)}
     played.add(a[i]);return a[i]}
 
+  // pravidla zůstanou, dokud všichni nedají Rozumím, nejdéle 20 vteřin
+  async function ready(){st.insertAdjacentHTML('beforeend','<p class="msg">Až to bude jasné, dejte na mobilu Rozumím.</p><div class="tm rdy"><i></i></div>');const i=$('.tm i');await wait(20000,()=>everyone()&&performance.now()-t0>1500,l=>{i.style.width=l/200+'%'})}
   async function play(){if(running||!P.size)return;running=true;paused=false;gone=new Set();played=new Set();S.tp='';boss=null;for(const p of P.values()){p.s=0;p.t=stat()}bar();let tp='';
-    const RS=ROUNDS.filter(R=>R.k!=='bomb'||P.size>1);let first=null;for(const R of RS){S.rt=R.t;S.rd=R.d;S.tp=tp;const qs=R.k==='bomb'?[]:(R.k==='pic'?pickPic:pick)(cfg.n,tp);qs.forEach(q=>{if(q.img)new Image().src=q.img});for(const p of P.values())p.s0=p.s;set('intro');st.innerHTML=`<div class="say">${R.k==='buzz'?dot:''}<h2>${R.t}</h2>${tp?`<p class="tp">Téma: ${tp}</p>`:''}<p class="lead">${R.d}</p></div>`;snd.roll();setTimeout(snd.intro,1000);say(R.t+'. '+(tp?'Téma: '+tp+'. ':'')+R.d);await wait(7500);
+    const RS=ROUNDS.filter(R=>R.k!=='bomb'||P.size>1);let first=null;for(const R of RS){S.rt=R.t;S.rd=R.d;S.tp=tp;const qs=R.k==='bomb'?[]:(R.k==='pic'?pickPic:pick)(cfg.n,tp);qs.forEach(q=>{if(q.img)new Image().src=q.img});for(const p of P.values())p.s0=p.s;set('intro');st.innerHTML=`<div class="say">${R.k==='buzz'?dot:''}<h2>${R.t}</h2>${tp?`<p class="tp">Téma: ${tp}</p>`:''}<p class="lead">${R.d}</p></div>`;snd.roll();setTimeout(snd.intro,1000);say(R.t+'. '+(tp?'Téma: '+tp+'. ':'')+R.d);await ready();
       if(R.k==='bomb')await bombs(first);else for(let i=0;i<cfg.n;i++)await (R.k==='buzz'?buzzQ:normQ)(qs.shift(),R.k);
       if(R.k!=='final'){set('score');board('Průběžné pořadí');await wait(5500);const nx=RS[RS.indexOf(R)+1];if(nx.k==='bomb'){tp='';const w=best(),v=sorted().filter(p=>p!==w).slice(0,w?.src==='g'?4:8);first=w&&v.length?(v.length>1?await choose(w,v,esc(w.n)+' vybírá','Kdo dostane bombu jako první?',{b:1}):v[0]):null}else tp=await topic(nx)}}
     const w=board('Konec hry',true);set('end',{st:Object.fromEntries(list().map(p=>[p.id,{ok:p.t.ok,ms:p.t.ms}]))});running=false;paused=false;bar();snd.win();say(w.length>1?'Je to remíza!':'Vyhrává '+w[0].n+'!')}
@@ -2659,7 +2664,7 @@ function tv(){
 
   // samostatná hra: všichni hlasují, body má ten, kdo se trefí do většiny
   async function playWho(){if(running||P.size<3)return;running=true;paused=false;boss=null;S.tp='';for(const p of P.values()){p.s=0;p.t={...stat(),vt:0,hit:0,miss:0}}bar();
-    S.rt='Kdo z nás';S.rd='Vyber na mobilu, koho otázka vystihuje nejlíp. Klidně i sebe. Kdo hlasuje jako většina, má 100 bodů.';set('intro');st.innerHTML=`<div class="say"><h2>Kdo z nás</h2><p class="lead">${S.rd}</p></div>`;snd.roll();setTimeout(snd.intro,1000);say('Kdo z nás. '+S.rd);await wait(8000);
+    S.rt='Kdo z nás';S.rd='Hlasuj, na koho se otázka hodí nejvíc. Kdo se trefí do většiny, má 100 bodů.';set('intro');st.innerHTML=`<div class="say"><h2>Kdo z nás</h2><p class="lead">${S.rd}</p></div>`;snd.roll();setTimeout(snd.intro,1000);say('Kdo z nás. '+S.rd);await ready();
     const N={2:6,4:12,6:20}[cfg.n],all=KDO.filter(k=>k[0]===0||cfg.lvl==='adult').map(k=>k[1]),used=new Set(store.get('bz-kdo')||[]);let f=shuffle(all.filter(k=>!used.has(k)));if(f.length<N){const old=shuffle(all.filter(k=>used.has(k)));used.clear();f=[...f,...old]}f=f.slice(0,N);
     for(const [n,q] of f.entries()){if(!P.size)break;used.add(q);store.set('bz-kdo',[...used]);const l=list(),a=l.map(p=>p.id);
       set('who',{q,a});const head=`<div class="meta"><span>Kdo z nás</span><span>${n+1} z ${f.length}</span></div><h2 class="q">${esc(q)}</h2>`;st.innerHTML=head+'<p class="msg">Hlasujte na mobilu</p><div class="tm"><i></i></div>';say(q);timer.max=20000;await wait(20000,everyone,timer());
