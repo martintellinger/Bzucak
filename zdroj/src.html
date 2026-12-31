@@ -291,7 +291,7 @@ function tv(){
     {k:'bet',t:'Sázka na jistotu',d:'Každá otázka je z jiného tématu. Uvidíš téma a obtížnost a vsadíš si. Trefa sázku přidá, chyba ji vezme.'},
     {k:'steal',t:'Okrádačka',d:'Buď nejrychlejší se správnou odpovědí a seber někomu až 300 bodů.'},
     {k:'bomb',t:'Bomba',d:'Bomba koluje dokola. Kdo ji má, odpovídá a správnou odpovědí ji pošle dalšímu. Komu bouchne, ztrácí 300 bodů.'},
-    {k:'buzz',t:'Bzučák',d:'Kdo ví, zmáčkne červené tlačítko. Správně +300, špatně −150.'},
+    {k:'buzz',t:'Bzučák',d:'Kdo ví, zmáčkne červené tlačítko. Správně +300 bodů, špatně −150.'},
     {k:'final',t:'Velké finále',d:'Rozhoduje rychlost a body jsou dvojnásobné.'}];
   // témata, ze kterých vybírá vítěz kola
   const TOPICS={'Zeměpis a svět':['Zeměpis','Svět','Památky'],'Věda a vesmír':['Věda','Vesmír','Obory','Objevy','Tělo'],'Historie a mýty':['Historie','Mytologie'],'Film a seriály':['Film','Český film','Seriály'],'Hudba':['Hudba','Česká hudba','Klasická hudba'],'Knihy a umění':['Knihy','Umění','Kultura'],'Zvířata a příroda':['Zvířata','Příroda'],'Jídlo':['Jídlo'],'Sport a hry':['Sport','Hry'],'Česko':['Česko'],'Technika a auta':['Technika','Auta','Doprava','Značky'],'Pohádky':['Pohádky'],'Slova a čísla':['Slova','Čísla','Angličtina','Peníze'],'Zajímavosti':['Zajímavosti','Fobie']};
@@ -390,12 +390,16 @@ function tv(){
     mus.gain.setTargetAtTime(!quiet()?.2:S.ph==='lobby'||S.ph==='end'?.3:.5,ac.currentTime,.12); // když moderátor mluví, hudba ustoupí
     const step=S.rt==='Velké finále'?.114:.134;if(!nxt||nxt<ac.currentTime)nxt=ac.currentTime+.03;while(nxt<ac.currentTime+.14){play1(md,beat++,nxt,key,heat,step);nxt+=step}},40);
   // text pro hlas: římské číslice, zkratky a značky slovy (na obrazovce zůstává původní zápis)
+  const den=d=>{const J=['','prvního','druhého','třetího','čtvrtého','pátého','šestého','sedmého','osmého','devátého','desátého','jedenáctého','dvanáctého','třináctého','čtrnáctého','patnáctého','šestnáctého','sedmnáctého','osmnáctého','devatenáctého'];return d<20?J[d]:((d<30?'dvacátého ':'třicátého ')+J[d%10]).trim()};
+  const sum=x=>x===1000?'tisíc':[['','sto','dvě stě','tři sta','čtyři sta','pět set','šest set','sedm set','osm set','devět set'][x/100|0],x%100?'padesát':''].filter(Boolean).join(' ');
   const spk=t=>{const R={I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10},O=[,'','druh','','čtvrt','pát','šest','sedm','osm','devát','desát'];
     return String(t).replace(/([\p{L}]{3,}) (VIII|VII|VI|IV|IX|V|III|II|I|X)\./gu,(_,n,x)=>{const v=R[x],c=/ovi$/.test(n)?3:/em$/.test(n)?2:/^(Alžběta|Marie|Kateřina)$/.test(n)?4:/a$/.test(n)?1:0;
         return n+' '+(v===1?['první','prvního','prvním','prvnímu','první']:v===3?['třetí','třetího','třetím','třetímu','třetí']:['ý','ého','ým','ému','á'].map(e=>O[v]+e))[c]})
       .replace(/T\. G\. /g,'Tomáš Garrigue ').replace(/P\. I\. /g,'Petr Iljič ').replace(/W\. A\. /g,'Wolfgang Amadeus ').replace(/\bsv\. Víta/g,'svatého Víta').replace('R.U.R.','er ú er')
-      .replace('28. září','dvacátého osmého září').replace('21. března','dvacátého prvního března').replace('H₂O','há dvě ó').replace('40:40','čtyřicet čtyřicet').replace('km/s','kilometrů za sekundu').replace('při 25 °C','při pětadvaceti stupních Celsia').replace(/°C/g,'stupňů Celsia')
-      .replace(/(\d) × (\d)/g,'$1 krát $2').replace(/(\d) : (\d)/g,'$1 děleno $2').replace(/(\d) [−-] (\d)/g,'$1 minus $2').replace(/(\d) \+ (\d)/g,'$1 plus $2').replace(/−\s?/g,' minus ').replace(/\+(?=\d)/g,'plus ').replace(/[„“]/g,'').replace(/: /g,', ')};
+      .replace(/(\d{1,2})\. (?=ledna|února|března|dubna|května|června|července|srpna|září|října|listopadu|prosince)/g,(_,d)=>den(+d)+' ').replace('300 000','tři sta tisíc').replace('ze 150','ze sto padesáti').replace('H₂O','há dvě ó').replace('40:40','čtyřicet čtyřicet').replace('km/s','kilometrů za sekundu').replace('při 25 °C','při pětadvaceti stupních Celsia').replace(/°C/g,'stupňů Celsia')
+      .replace(/(\d) × (\d)/g,'$1 krát $2').replace(/(\d) : (\d)/g,'$1 děleno $2').replace(/(\d) [−-] (\d)/g,'$1 minus $2').replace(/(\d) \+ (\d)/g,'$1 plus $2').replace(/−\s?/g,' minus ').replace(/\+(?=\d)/g,'plus ').replace(/[„“]/g,'').replace(/: /g,', ')
+      // částky slovy, ať je hlas neskloňuje po svém (letopočty, velká a desetinná čísla zůstávají)
+      .replace(/(?<![\d,.] ?)\b(50|[1-9][05]0|1000)\b(?![.,]?\d| \d{3})(?!\.\s*\p{Ll})/gu,(_,x)=>sum(+x))};
   let talk=0,talk0=0,cur=null; // dokdy nejdéle moderátor mluví
   const quiet=()=>{const n=performance.now();try{return n>talk||n>talk0+1200&&!speechSynthesis.speaking&&!speechSynthesis.pending}catch{return true}};
   const say=t=>{talk=0;try{speechSynthesis.cancel();if(!cfg.voice)return;const v=speechSynthesis.getVoices().find(v=>/^cs/i.test(v.lang));if(!v)return;const u=cur=new SpeechSynthesisUtterance(spk(t));u.voice=v;u.lang='cs-CZ';u.rate=1;u.onend=u.onerror=()=>{if(cur===u)talk=0};talk0=performance.now();talk=talk0+3000+t.length*120;speechSynthesis.speak(u)}catch{}};
