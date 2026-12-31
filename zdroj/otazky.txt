@@ -1,0 +1,129 @@
+1|Zvířata|Kolik nohou má pavouk?|8|6|10|12
+1|Zvířata|Které zvíře je největší na světě?|Plejtvák obrovský|Slon africký|Žralok obrovský|Žirafa
+1|Zvířata|Jak se jmenuje mládě koně?|Hříbě|Tele|Kůzle|Štěně
+1|Zvířata|Jak se jmenuje mládě krávy?|Tele|Hříbě|Sele|Jehně
+1|Zvířata|Který z těchto ptáků neumí létat?|Tučňák|Labuť|Čáp|Sova
+1|Zvířata|Co jí panda velká skoro pořád?|Bambus|Ryby|Banány|Med
+1|Zvířata|Které zvíře nosí mládě v kapse na břiše?|Klokan|Zebra|Velbloud|Lama
+1|Zvířata|Který suchozemský živočich běhá nejrychleji?|Gepard|Lev|Kůň|Pštros
+1|Zvířata|Z čeho se vylíhne motýl?|Z kukly|Z ulity|Z pupenu|Z hnízda
+1|Zvířata|Kolik ramen má chobotnice?|8|6|10|12
+1|Příroda|Které roční období přichází po zimě?|Jaro|Léto|Podzim|Zase zima
+1|Příroda|Který strom má šišky?|Smrk|Bříza|Dub|Lípa
+1|Příroda|Co roste na dubu?|Žaludy|Kaštany|Bukvice|Šišky
+1|Příroda|Co potřebují zelené rostliny k růstu kromě vody a vzduchu?|Světlo|Cukr|Hudbu|Mléko
+1|Příroda|Která barva je v duze úplně nahoře?|Červená|Modrá|Zelená|Žlutá
+1|Vesmír|Která planeta je nejblíž Slunci?|Merkur|Venuše|Země|Mars
+1|Vesmír|Které planetě se říká rudá planeta?|Mars|Jupiter|Saturn|Neptun
+1|Vesmír|Co je Slunce?|Hvězda|Planeta|Měsíc|Kometa
+1|Vesmír|Co obíhá kolem Země?|Měsíc|Slunce|Mars|Polárka
+1|Česko|Jak se jmenuje hlavní město Česka?|Praha|Brno|Ostrava|Olomouc
+1|Česko|Jaké zvíře je ve velkém státním znaku pro Čechy?|Lev|Orel|Medvěd|Jelen
+1|Česko|Jak se jmenuje nejvyšší hora Česka?|Sněžka|Praděd|Říp|Lysá hora
+1|Česko|Jaké barvy má česká vlajka?|Bílá, červená, modrá|Bílá, červená, zelená|Modrá, žlutá, červená|Bílá, modrá, žlutá
+1|Česko|Která řeka teče Prahou?|Vltava|Morava|Odra|Dyje
+1|Svět|Ve které zemi stojí Eiffelova věž?|Ve Francii|V Itálii|Ve Španělsku|V Anglii
+1|Svět|Na kterém kontinentu leží Egypt?|V Africe|V Asii|V Evropě|V Austrálii
+1|Svět|Ve které zemi najdeš pyramidy v Gíze?|V Egyptě|V Řecku|V Mexiku|V Indii
+1|Svět|Který oceán je největší?|Tichý|Atlantský|Indický|Severní ledový
+1|Svět|Jak se řekne anglicky „děkuji“?|Thank you|Good night|Please|Sorry
+1|Čísla|Kolik je 7 × 8?|56|54|48|63
+1|Čísla|Kolik minut má hodina?|60|100|30|90
+1|Čísla|Kolik stran má šestiúhelník?|6|5|8|7
+1|Čísla|Kolik dní má přestupný rok?|366|365|364|367
+1|Čísla|Kolik je polovina ze 150?|75|70|65|80
+1|Pohádky|Kolik trpaslíků bydlelo se Sněhurkou?|7|5|3|12
+1|Pohádky|Co ztratila Popelka na schodech?|Střevíček|Korunu|Prsten|Čepici
+1|Pohádky|Z čeho byla chaloupka, na kterou narazili Jeníček a Mařenka?|Z perníku|Ze slámy|Z ledu|Ze zlata
+1|Pohádky|Kdo snědl babičku v pohádce o Červené karkulce?|Vlk|Medvěd|Drak|Lišák
+1|Pohádky|Co rostlo Pinocchiovi, když lhal?|Nos|Uši|Vlasy|Nohy
+1|Tělo|Který orgán pumpuje krev?|Srdce|Plíce|Žaludek|Játra
+1|Tělo|Kterým orgánem dýcháme?|Plícemi|Ledvinami|Játry|Žaludkem
+1|Tělo|Kolik prstů mají obě ruce dohromady?|10|8|12|20
+1|Jídlo|Z čeho se vyrábí hranolky?|Z brambor|Z mrkve|Z rýže|Z tykve
+1|Jídlo|Kdo vyrábí med?|Včely|Vosy|Mravenci|Motýli
+1|Jídlo|Z čeho se peče běžný chleba?|Z mouky|Z cukru|Z rýže|Z tvarohu
+1|Sport|Kolik hráčů jednoho týmu je na hřišti ve fotbale?|11|9|10|12
+1|Sport|Čím se hraje lední hokej?|Pukem|Míčkem|Košíčkem|Kroužkem
+1|Sport|Kolik kruhů je na olympijské vlajce?|5|4|6|7
+2|Zeměpis|Jaké je hlavní město Austrálie?|Canberra|Sydney|Melbourne|Perth
+2|Zeměpis|Jaké je hlavní město Kanady?|Ottawa|Toronto|Montreal|Vancouver
+2|Zeměpis|Která řeka protéká Vídní?|Dunaj|Rýn|Labe|Sáva
+2|Zeměpis|Se kterým státem Česko nesousedí?|S Maďarskem|S Polskem|S Rakouskem|S Německem
+2|Zeměpis|Ve kterém městě je Koloseum?|V Římě|V Aténách|V Miláně|V Istanbulu
+2|Zeměpis|Která země má na vlajce javorový list?|Kanada|Švédsko|Norsko|Irsko
+2|Zeměpis|Jak se jmenuje nejvyšší hora světa?|Mount Everest|K2|Mont Blanc|Kilimandžáro
+2|Zeměpis|Na které řece leží Olomouc?|Na Moravě|Na Bečvě|Na Svratce|Na Odře
+2|Zeměpis|Která poušť je největší horkou pouští světa?|Sahara|Gobi|Kalahari|Namib
+2|Zeměpis|Ve kterém městě je Sagrada Família?|V Barceloně|V Madridu|V Lisabonu|V Seville
+2|Historie|Ve kterém roce proběhla sametová revoluce?|1989|1968|1993|1977
+2|Historie|Kdo byl prvním prezidentem Československa?|T. G. Masaryk|Edvard Beneš|Emil Hácha|Klement Gottwald
+2|Historie|Ve kterém roce vznikla samostatná Česká republika?|1993|1989|1990|1995
+2|Historie|Kdo jako první vstoupil na Měsíc?|Neil Armstrong|Buzz Aldrin|Jurij Gagarin|Michael Collins
+2|Historie|Který panovník založil pražskou univerzitu roku 1348?|Karel IV.|Rudolf II.|Václav IV.|Jiří z Poděbrad
+2|Historie|Která loď se potopila v dubnu 1912 po srážce s ledovcem?|Titanic|Lusitania|Bismarck|Britannic
+2|Věda|Jaká je chemická značka zlata?|Au|Ag|Zl|Go
+2|Věda|Který plyn tvoří většinu zemské atmosféry?|Dusík|Kyslík|Oxid uhličitý|Vodík
+2|Věda|Která planeta sluneční soustavy je největší?|Jupiter|Saturn|Neptun|Uran
+2|Věda|Co měří seizmograf?|Otřesy země|Tlak vzduchu|Hloubku moře|Sílu větru
+2|Věda|Při kolika stupních Celsia taje led za běžného tlaku?|0 °C|4 °C|−4 °C|10 °C
+2|Věda|Která částice má záporný náboj?|Elektron|Proton|Neutron|Foton
+2|Věda|Kdo formuloval obecnou teorii relativity?|Albert Einstein|Isaac Newton|Niels Bohr|Nikola Tesla
+2|Kultura|Kdo složil operu Prodaná nevěsta?|Bedřich Smetana|Antonín Dvořák|Leoš Janáček|Bohuslav Martinů
+2|Kultura|Kdo namaloval Monu Lisu?|Leonardo da Vinci|Michelangelo|Raffael|Vincent van Gogh
+2|Kultura|Kdo napsal Babičku?|Božena Němcová|Karolina Světlá|Jan Neruda|Karel Čapek
+2|Kultura|Kdo napsal Osudy dobrého vojáka Švejka?|Jaroslav Hašek|Karel Čapek|Bohumil Hrabal|Franz Kafka
+2|Kultura|Ve které hře se poprvé objevilo slovo robot?|R.U.R.|Bílá nemoc|Matka|Věc Makropulos
+2|Kultura|Kolik strun má běžná kytara?|6|4|5|8
+2|Film|Kdo režíval Titanic z roku 1997?|James Cameron|Steven Spielberg|Ridley Scott|George Lucas
+2|Film|Jak se jmenuje čarodějnická škola Harryho Pottera?|Bradavice|Krásnohůlky|Kruval|Prasinky
+2|Film|Který český film získal Oscara za rok 1996?|Kolja|Obecná škola|Pelíšky|Želary
+2|Film|Kdo hraje hlavní roli ve filmu Forrest Gump?|Tom Hanks|Brad Pitt|Kevin Costner|Robin Williams
+2|Sport|Ve kterém roce vyhráli čeští hokejisté olympiádu v Naganu?|1998|1994|2002|1996
+2|Sport|Kolik bodů má v basketbalu trefa zpoza oblouku?|3|2|1|4
+2|Sport|Kdo získal na olympiádě v Helsinkách tři zlaté medaile v běhu?|Emil Zátopek|Paavo Nurmi|Jan Železný|Roman Šebrle
+2|Sport|Kolik hráčů jednoho týmu je na hřišti v basketbalu?|5|6|7|4
+2|Jídlo|Ze které země pochází sushi, jak ho známe dnes?|Z Japonska|Z Číny|Z Thajska|Z Vietnamu
+2|Jídlo|Co je hlavní surovinou hummusu?|Cizrna|Čočka|Fazole|Lilek
+2|Jídlo|Z čeho se vyrábí tofu?|Ze sóji|Z rýže|Z mléka|Z pšenice
+2|Jídlo|Které koření je na váhu nejdražší?|Šafrán|Vanilka|Skořice|Kardamom
+2|Technika|Co znamená zkratka USB?|Universal Serial Bus|United System Board|Ultra Speed Band|User Storage Base
+2|Technika|Kolik bitů má jeden bajt?|8|10|16|4
+2|Technika|Kdo je spoluzakladatelem Applu?|Steve Jobs|Bill Gates|Larry Page|Jeff Bezos
+2|Příroda|Který savec umí aktivně létat?|Netopýr|Veverka|Plchovec|Vakoveverka
+2|Příroda|Kolik srdcí má chobotnice?|3|1|2|8
+2|Příroda|Který kov je při pokojové teplotě kapalný?|Rtuť|Olovo|Cín|Hliník
+2|Příroda|Jak se jmenuje jediný jedovatý had volně žijící v Česku?|Zmije obecná|Užovka hladká|Užovka obojková|Užovka stromová
+3|Zeměpis|Jaké je hlavní město Nového Zélandu?|Wellington|Auckland|Christchurch|Hamilton
+3|Zeměpis|Jaké je hlavní město Turecka?|Ankara|Istanbul|Izmir|Antalya
+3|Zeměpis|Který stát je rozlohou nejmenší na světě?|Vatikán|Monako|San Marino|Lichtenštejnsko
+3|Zeměpis|Které jezero je nejhlubší na světě?|Bajkal|Tanganika|Titicaca|Ladožské
+3|Zeměpis|Které město je hlavním městem Slovinska?|Lublaň|Záhřeb|Maribor|Skopje
+3|Zeměpis|Ve kterém pohoří leží Praděd?|V Jeseníkách|V Beskydech|V Krkonoších|Na Šumavě
+3|Historie|Ve kterém roce proběhla bitva na Bílé hoře?|1620|1618|1648|1526
+3|Historie|Ve kterém roce byl upálen Jan Hus?|1415|1419|1434|1402
+3|Historie|Ve kterém roce padla Berlínská zeď?|1989|1987|1991|1985
+3|Historie|Která smlouva formálně ukončila válku s Německem roku 1919?|Versailleská|Trianonská|Mnichovská|Vestfálská
+3|Historie|Kdo byl posledním českým králem korunovaným v Praze?|Ferdinand V.|František Josef I.|Karel I.|Leopold II.
+3|Věda|Jaká je chemická značka draslíku?|K|D|Dr|P
+3|Věda|Kolik chromozomů má běžná lidská buňka?|46|23|44|48
+3|Věda|Který vitamin si tělo tvoří v kůži na slunci?|D|C|A|B12
+3|Věda|Jak se jmenuje nejmenší kost v lidském těle?|Třmínek|Kladívko|Kovadlinka|Hrášková kost
+3|Věda|V jakých jednotkách se měří elektrický odpor?|Ohm|Volt|Ampér|Watt
+3|Věda|Kdo je považován za zakladatele genetiky a působil v Brně?|Gregor Mendel|Jan Evangelista Purkyně|Ernst Mach|Kurt Gödel
+3|Kultura|Kdo navrhl Tančící dům s Vladem Miluničem?|Frank Gehry|Zaha Hadid|Jean Nouvel|Norman Foster
+3|Kultura|Kdo získal Nobelovu cenu za literaturu v roce 1984?|Jaroslav Seifert|Milan Kundera|Bohumil Hrabal|Vítězslav Nezval
+3|Kultura|Kdo namaloval Guernicu?|Pablo Picasso|Salvador Dalí|Joan Miró|Henri Matisse
+3|Kultura|Kdo je autorem Slovanské epopeje?|Alfons Mucha|František Kupka|Mikoláš Aleš|Josef Lada
+3|Kultura|Kolik symfonií dokončil Ludwig van Beethoven?|9|5|7|12
+3|Kultura|Které písmo navrhl Max Miedinger v roce 1957?|Helvetica|Futura|Times New Roman|Garamond
+3|Film|Kdo režíroval Přelet nad kukaččím hnízdem?|Miloš Forman|Roman Polanski|Jiří Menzel|Ivan Passer
+3|Film|Který film Jiřího Menzela získal Oscara?|Ostře sledované vlaky|Vesničko má středisková|Postřižiny|Slavnosti sněženek
+3|Sport|Kdo v roce 1996 hodil oštěpem 98,48 metru?|Jan Železný|Jakub Vadlejch|Steve Backley|Johannes Vetter
+3|Sport|Kolik jamek má standardní golfové hřiště?|18|9|16|21
+3|Jídlo|Z jaké rostliny se vyrábí tequila?|Z agáve|Z aloe|Z cukrové třtiny|Z kukuřice
+3|Jídlo|Který sýr patří tradičně do tiramisu?|Mascarpone|Ricotta|Mozzarella|Gorgonzola
+3|Technika|Kdo navrhl World Wide Web?|Tim Berners-Lee|Linus Torvalds|Vint Cerf|Alan Turing
+3|Technika|Jak se jmenuje maskot Linuxu?|Tux|Duke|Clippy|Beastie
+3|Příroda|Které zvíře má otisky prstů velmi podobné lidským?|Koala|Lenochod|Mýval|Vydra
+3|Příroda|Jak se nazývá strach z pavouků?|Arachnofobie|Klaustrofobie|Agorafobie|Ofidiofobie

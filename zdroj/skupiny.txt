@@ -1,0 +1,38 @@
+@2|Zeměpis|Jaké je hlavní město státu {}?
+Portugalsko=Lisabon;Norsko=Oslo;Finsko=Helsinky;Rumunsko=Bukurešť;Bulharsko=Sofie;Chorvatsko=Záhřeb;Estonsko=Tallinn;Lotyšsko=Riga;Litva=Vilnius;Island=Reykjavík;Irsko=Dublin
+@3|Zeměpis|Jaké je hlavní město státu {}?
+Mongolsko=Ulánbátar;Peru=Lima;Keňa=Nairobi;Maroko=Rabat;Vietnam=Hanoj;Pákistán=Islámábád;Brazílie=Brasília;Kuba=Havana;Nepál=Káthmándú;Etiopie=Addis Abeba;Nigérie=Abuja;Ekvádor=Quito
+@2|Peníze|Jakou měnu používá {}?
+Polsko=Zlotý;Japonsko=Jen;Indie=Rupie;Velká Británie=Libra;Švýcarsko=Frank;Maďarsko=Forint;Turecko=Lira;Rusko=Rubl;Čína=Jüan;Thajsko=Baht;Jihoafrická republika=Rand;Izrael=Šekel;Jižní Korea=Won;Vietnam=Dong
+@3|Věda|Který prvek má chemickou značku {}?
+Fe=Železo;Ag=Stříbro;Cu=Měď;Pb=Olovo;Sn=Cín;Hg=Rtuť;Na=Sodík;He=Helium;Ca=Vápník;W=Wolfram;U=Uran;Si=Křemík
+@2|Knihy|Kdo napsal knihu {}?
+Válka s mloky=Karel Čapek;Rozmarné léto=Vladislav Vančura;Ostře sledované vlaky=Bohumil Hrabal;Nesnesitelná lehkost bytí=Milan Kundera;Proměna=Franz Kafka;Kytice=Karel Jaromír Erben;Máj=Karel Hynek Mácha;Hoši od Bobří řeky=Jaroslav Foglar;Broučci=Jan Karafiát;Saturnin=Zdeněk Jirotka;Spalovač mrtvol=Ladislav Fuks;Zbabělci=Josef Škvorecký;Bylo nás pět=Karel Poláček;Staré pověsti české=Alois Jirásek;Ferda Mravenec=Ondřej Sekora;Lovci mamutů=Eduard Štorch;Povídky malostranské=Jan Neruda
+@2|Knihy|Kdo je autorem díla {}?
+Hamlet=William Shakespeare;1984=George Orwell;Malý princ=Antoine de Saint-Exupéry;Vojna a mír=Lev Tolstoj;Zločin a trest=Fjodor Dostojevskij;Pán prstenů=J. R. R. Tolkien;Stařec a moře=Ernest Hemingway;Tři mušketýři=Alexandre Dumas;Bídníci=Victor Hugo;Don Quijote=Miguel de Cervantes;Božská komedie=Dante Alighieri;Frankenstein=Mary Shelley;Drákula=Bram Stoker;Obraz Doriana Graye=Oscar Wilde;Pýcha a předsudek=Jane Austen;Osvícení=Stephen King;Šifra mistra Leonarda=Dan Brown;Na západní frontě klid=Erich Maria Remarque;Jméno růže=Umberto Eco;Sto roků samoty=Gabriel García Márquez;Velký Gatsby=F. Scott Fitzgerald;Stopařův průvodce Galaxií=Douglas Adams;Egypťan Sinuhet=Mika Waltari
+@3|Umění|Kdo namaloval dílo {}?
+Hvězdná noc=Vincent van Gogh;Výkřik=Edvard Munch;Polibek=Gustav Klimt;Zrození Venuše=Sandro Botticelli;Noční hlídka=Rembrandt;Dívka s perlou=Jan Vermeer;Perzistence paměti=Salvador Dalí;Imprese, východ slunce=Claude Monet;Zahrada pozemských rozkoší=Hieronymus Bosch;Stvoření Adama=Michelangelo
+@2|Film|Kdo režíroval film {}?
+Pulp Fiction=Quentin Tarantino;Počátek=Christopher Nolan;Jurský park=Steven Spielberg;Gladiátor=Ridley Scott;Psycho=Alfred Hitchcock;Kmotr=Francis Ford Coppola;Taxikář=Martin Scorsese;2001: Vesmírná odysea=Stanley Kubrick;Pán prstenů: Společenstvo Prstenu=Peter Jackson;Sedm=David Fincher;Grandhotel Budapešť=Wes Anderson;Střihoruký Edward=Tim Burton;Avatar=James Cameron
+@2|Český film|Kdo režíroval film {}?
+Pelíšky=Jan Hřebejk;Kolja=Jan Svěrák;Slavnosti sněženek=Jiří Menzel;Limonádový Joe=Oldřich Lipský;Tři oříšky pro Popelku=Václav Vorlíček;Amadeus=Miloš Forman;Markéta Lazarová=František Vláčil;Sedmikrásky=Věra Chytilová;Jára Cimrman ležící, spící=Ladislav Smoljak
+@3|Klasická hudba|Kdo složil dílo {}?
+Čtvero ročních dob=Antonio Vivaldi;Kouzelná flétna=W. A. Mozart;Labutí jezero=P. I. Čajkovskij;Carmen=Georges Bizet;Aida=Giuseppe Verdi;Její pastorkyňa=Leoš Janáček;Lazebník sevillský=Gioacchino Rossini;Tosca=Giacomo Puccini;Bolero=Maurice Ravel;Má vlast=Bedřich Smetana;Prsten Nibelungův=Richard Wagner;Na krásném modrém Dunaji=Johann Strauss ml.;Uherské rapsodie=Franz Liszt;Rusalka=Antonín Dvořák
+@2|Hudba|Která kapela proslavila skladbu {}?
+Bohemian Rhapsody=Queen;Smells Like Teen Spirit=Nirvana;Hotel California=Eagles;Stairway to Heaven=Led Zeppelin;(I Can't Get No) Satisfaction=The Rolling Stones;Yesterday=The Beatles;Dancing Queen=ABBA;Another Brick in the Wall=Pink Floyd;Highway to Hell=AC/DC;Smoke on the Water=Deep Purple;Enter Sandman=Metallica;Losing My Religion=R.E.M.;Wonderwall=Oasis;Personal Jesus=Depeche Mode;With or Without You=U2;Africa=Toto;The Final Countdown=Europe;Creep=Radiohead;Californication=Red Hot Chili Peppers;Viva la Vida=Coldplay;Every Breath You Take=The Police;Livin' on a Prayer=Bon Jovi;Sweet Child o' Mine=Guns N' Roses
+@2|Česká hudba|Kdo proslavil písničku {}?
+Jožin z bažin=Ivan Mládek;Holubí dům=Jiří Schelinger;Modlitba pro Martu=Marta Kubišová;Lady Carneval=Karel Gott;Sladké mámení=Helena Vondráčková;Bratříčku, zavírej vrátka=Karel Kryl;Darmoděj=Jaromír Nohavica;Želva=Olympic;Pohoda=Kabát;Snadné je žít=Mig 21;Medvídek=Lucie
+@2|Památky|Ve kterém městě najdeš: {}?
+Akropole=Atény;Big Ben=Londýn;Braniborská brána=Berlín;Socha Krista Spasitele=Rio de Janeiro;Socha Malé mořské víly=Kodaň;Burdž Chalífa=Dubaj;Modrá mešita=Istanbul;Chrám Vasila Blaženého=Moskva;Most Golden Gate=San Francisco;Zámek Schönbrunn=Vídeň;Muzeum Louvre=Paříž;Muzeum Prado=Madrid;Atomium=Brusel;Věže Petronas=Kuala Lumpur
+@2|Česko|Ve kterém městě najdeš: {}?
+Sloup Nejsvětější Trojice na seznamu UNESCO=Olomouc;Dolní oblast Vítkovice=Ostrava;Pivovar Prazdroj=Plzeň;Kostnice v Sedlci=Kutná Hora;Pramen Vřídlo=Karlovy Vary;Hlavní závod a muzeum Škoda Auto=Mladá Boleslav;Vysílač a hotel Ještěd=Liberec;Závodiště Velké pardubické=Pardubice;Vila Tugendhat=Brno;Baťův mrakodrap=Zlín
+@3|Fobie|Čeho se bojí člověk, který trpí: {}?
+klaustrofobie=Stísněných prostor;akrofobie=Výšek;ofidiofobie=Hadů;kynofobie=Psů;nyktofobie=Tmy;aviofobie=Létání;trypofobie=Shluků děr;hemofobie=Krve;koulrofobie=Klaunů;triskaidekafobie=Čísla 13
+@3|Obory|Čím se zabývá {}?
+ornitologie=Ptáky;entomologie=Hmyzem;ichtyologie=Rybami;herpetologie=Plazy a obojživelníky;mykologie=Houbami;speleologie=Jeskyněmi;numismatika=Mincemi;vexilologie=Vlajkami;heraldika=Erby;etymologie=Původem slov;enologie=Vínem;kampanologie=Zvony;dendrologie=Dřevinami
+@2|Značky|Ze které země pochází značka {}?
+IKEA=Švédsko;LEGO=Dánsko;Nokia=Finsko;Samsung=Jižní Korea;Nintendo=Japonsko;Ferrari=Itálie;Rolex=Švýcarsko;Philips=Nizozemsko;Zara=Španělsko;BMW=Německo;Dacia=Rumunsko;Red Bull=Rakousko
+@2|Auta|Která země má na autech mezinárodní označení {}?
+E=Španělsko;H=Maďarsko;HR=Chorvatsko;CH=Švýcarsko;S=Švédsko;SLO=Slovinsko;DK=Dánsko;GR=Řecko;P=Portugalsko;LV=Lotyšsko
+@2|Objevy|S kým je spojený vynález nebo objev: {}?
+dynamit=Alfred Nobel;lodní šroub=Josef Ressel;měkké kontaktní čočky=Otto Wichterle;evropský knihtisk=Johannes Gutenberg;penicilin=Alexander Fleming;periodická tabulka prvků=Dmitrij Mendělejev;radium=Marie Curie;čtyři krevní skupiny=Jan Janský;paprsky X=Wilhelm Röntgen;očkování proti vzteklině=Louis Pasteur
