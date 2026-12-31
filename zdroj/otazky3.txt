@@ -1,0 +1,228 @@
+1|Příroda|Který strom je národním stromem Česka?|Lípa|Dub|Buk|Smrk
+1|Příroda|Která houba je smrtelně jedovatá?|Muchomůrka zelená|Hřib smrkový|Liška obecná|Bedla vysoká
+1|Příroda|Která květina kvete jako jedna z prvních na jaře?|Sněženka|Slunečnice|Astra|Chryzantéma
+1|Příroda|Který z těchto stromů nemá jehlice?|Buk|Smrk|Borovice|Jedle
+2|Příroda|Který náš jehličnan má jehlice po dvou ve svazečku?|Borovice lesní|Smrk ztepilý|Jedle bělokorá|Tis červený
+3|Příroda|Která část tisu není jedovatá?|Červená dužnina|Semena|Jehlice|Kůra
+1|Příroda|Která rostlina při dotyku pálí?|Kopřiva|Jitrocel|Sedmikráska|Jetel
+1|Příroda|Jak se šíří semínka odkvetlé pampelišky?|Větrem|Vodou|Kutálením|Pod zemí
+2|Příroda|List které rostliny se tradičně přikládá na drobné odřeniny?|Jitrocel|Kopřiva|Bodlák|Vlčí mák
+1|Příroda|Jakou barvu mají květy vlčího máku?|Červenou|Modrou|Bílou|Fialovou
+1|Příroda|U které rostliny hledáme čtyřlístek pro štěstí?|U jetele|U mechu|U kapradí|U kopřivy
+2|Příroda|Která rostlina chytá a tráví hmyz?|Rosnatka|Kopretina|Vřes|Konvalinka
+2|Příroda|Který strom dorůstá největší výšky na světě?|Sekvoj vždyzelená|Smrk ztepilý|Baobab|Dub letní
+2|Příroda|Která rostlina patří k nejrychleji rostoucím na světě?|Bambus|Kaktus|Tis|Olivovník
+2|Příroda|Co je lišejník?|Soužití houby a řasy|Druh mechu|Druh trávy|Mladé kapradí
+2|Příroda|Čím se rozmnožují houby?|Výtrusy|Semeny|Pecičkami|Vajíčky
+2|Příroda|Který plyn uvolňují rostliny při fotosyntéze?|Kyslík|Dusík|Metan|Vodík
+2|Příroda|Jak se jmenuje zelené barvivo v listech?|Chlorofyl|Hemoglobin|Melanin|Keratin
+1|Příroda|Podle čeho se pozná stáří pokáceného stromu?|Podle letokruhů|Podle barvy kůry|Podle listů|Podle vůně
+2|Příroda|Která květina způsobila v Nizozemsku v 17. století finanční horečku?|Tulipán|Růže|Orchidej|Narcis
+2|Příroda|Z čeho se získává šafrán?|Z krokusu|Z lilie|Ze slunečnice|Z vlčího máku
+1|Příroda|Který nerost je nejtvrdší?|Diamant|Mramor|Mastek|Sůl
+3|Příroda|Který nerost je na Mohsově stupnici nejměkčí?|Mastek|Sádrovec|Kalcit|Křemen
+2|Příroda|Který český drahokam je tmavě červený?|Granát|Vltavín|Opál|Jantar
+2|Příroda|Jakou barvu má vltavín?|Zelenou|Červenou|Modrou|Fialovou
+3|Příroda|Co stálo za vznikem vltavínů?|Dopad meteoritu|Výbuch sopky|Tání ledovce|Zemětřesení
+2|Příroda|Z čeho vznikl jantar?|Z pryskyřice|Z lávy|Z korálů|Z písku
+1|Příroda|Co teče ze sopky při výbuchu?|Láva|Ropa|Voda|Olej
+2|Příroda|Co měří Richterova stupnice?|Zemětřesení|Rychlost větru|Teplotu|Tvrdost kamenů
+3|Příroda|Jak se jmenuje stupnice pro sílu větru?|Beaufortova|Richterova|Mohsova|Celsiova
+2|Příroda|Který mrak přináší bouřky?|Kumulonimbus|Cirrus|Stratus|Cirrostratus
+1|Příroda|Co se objeví, když slunce svítí do deště?|Duha|Mlha|Námraza|Polární záře
+2|Příroda|Jak se jmenuje teplý suchý vítr v Alpách?|Fén|Monzun|Pasát|Blizard
+2|Příroda|Co hlavně způsobuje příliv a odliv?|Měsíc|Vítr|Sopky|Déšť
+1|Příroda|V kterém moři člověk leží na hladině jako na matraci?|V Mrtvém|V Baltském|V Černém|V Severním
+2|Příroda|Který vodopád je nejvyšší na světě?|Salto Ángel|Niagarský|Viktoriin|Rýnský
+3|Příroda|Ve které vrstvě atmosféry je ozonová vrstva?|Ve stratosféře|V troposféře|V mezosféře|V exosféře
+3|Příroda|Co je to endemit?|Druh žijící jen na jednom území|Vyhynulý druh|Jedovatá rostlina|Noční živočich
+2|Příroda|Jak se jmenuje krápník, který roste od stropu dolů?|Stalaktit|Stalagmit|Stalagnát|Travertin
+1|Příroda|Která bylina voní po mentolu a dává se do čaje?|Máta|Kopr|Pažitka|Petržel
+1|Příroda|Na čem rostou hrozny?|Na vinné révě|Na jabloni|Na smrku|V zemi
+1|Příroda|Co z toho roste pod zemí?|Brambory|Rajčata|Hrášek|Okurky
+1|Příroda|Co z toho je houba?|Žampion|Květák|Ředkvička|Pórek
+1|Příroda|List kterého stromu je na kanadské vlajce?|Javoru|Dubu|Lípy|Buku
+3|Příroda|Co z toho je z pohledu botaniky bobule?|Banán|Jahoda|Malina|Třešeň
+2|Zvířata|Který z těchto živočichů má největší oči?|Krakatice obrovská|Slon|Sova|Velbloud
+2|Zvířata|Který pták má největší rozpětí křídel?|Albatros stěhovavý|Orel skalní|Čáp bílý|Volavka popelavá
+2|Zvířata|Který živočich je ve střemhlavém letu nejrychlejší na světě?|Sokol stěhovavý|Orel mořský|Vlaštovka|Netopýr
+1|Zvířata|Který pták podle pověry nosí děti?|Čáp|Vrána|Labuť|Holub
+1|Zvířata|Který pták klade vejce do cizích hnízd?|Kukačka|Sýkora|Vrabec|Kos
+1|Zvířata|Který městský pták je černý a má žlutý zobák?|Kos|Straka|Sýkora|Holub
+1|Zvířata|Který pták má podle rčení rád lesklé věci?|Straka|Čáp|Vrabec|Slavík
+2|Zvířata|Která sova je v Česku největší?|Výr velký|Kulíšek nejmenší|Puštík obecný|Sova pálená
+2|Zvířata|Který pták dokáže létat celé měsíce bez přistání?|Rorýs|Kos|Káně|Datel
+1|Zvířata|Které zvíře má parohy?|Jelen|Kráva|Koza|Nosorožec
+2|Zvířata|Jak se jmenuje samice jelena?|Laň|Srna|Bachyně|Klisna
+1|Zvířata|Jak se jmenuje samec prasete?|Kanec|Beran|Hřebec|Kohout
+1|Zvířata|Jak se jmenuje samec koně?|Hřebec|Kanec|Beran|Býk
+1|Zvířata|Jak se jmenuje samice psa?|Fena|Lvice|Klisna|Laň
+2|Zvířata|Která kočkovitá šelma žije volně na Šumavě?|Rys|Levhart|Puma|Gepard
+1|Zvířata|Které zvíře žije ve smečkách a vrátilo se do českých lesů?|Vlk|Tygr|Hyena|Klokan
+1|Zvířata|Který brouk má kusadla podobná parohům?|Roháč|Beruška|Chroust|Mandelinka
+1|Zvířata|Který hmyz v létě večer svítí?|Světluška|Komár|Moucha|Čmelák
+2|Zvířata|Kterým smyslem se netopýři hlavně orientují ve tmě?|Sluchem|Zrakem|Čichem|Chutí
+2|Zvířata|Jak se jmenuje největší žijící ještěr?|Varan komodský|Leguán zelený|Chameleon|Gekon
+1|Zvířata|Které zvíře mění barvu kůže?|Chameleon|Krokodýl|Želva|Hroch
+2|Zvířata|Která ryba se při ohrožení nafoukne?|Čtverzubec|Kapr|Losos|Úhoř
+2|Zvířata|Která ryba skáče proti proudu na místo tření?|Losos|Kapr|Sumec|Candát
+2|Zvířata|Která ryba je největší na světě?|Žralok obrovský|Žralok bílý|Rejnok|Mečoun
+1|Zvířata|Kolik ramen má mořská hvězdice nejčastěji?|5|4|6|8
+2|Zvířata|Které zvíře prospí většinu dne na eukalyptu?|Koala|Lenochod|Panda|Vačice
+1|Zvířata|Které zvíře je pověstné svou pomalostí a visí na stromě?|Lenochod|Opice|Veverka|Rys
+2|Zvířata|Který drobný živočich přežil i pobyt ve vesmírném vakuu?|Želvuška|Šváb|Blecha|Komár
+2|Zvířata|Které z těchto zvířat je člověku nejblíž příbuzné?|Šimpanz|Gorila|Orangutan|Makak
+1|Zvířata|Kolik hrbů má dromedár?|1|2|3|Žádný
+2|Zvířata|Kde ve volné přírodě žijí lemuři?|Na Madagaskaru|V Brazílii|V Indii|V Austrálii
+2|Zvířata|Který z těchto hadů je nejdelší?|Krajta mřížkovaná|Kobra královská|Zmije obecná|Chřestýš
+2|Zvířata|Který český had má za hlavou žluté půlměsíčky?|Užovka obojková|Zmije obecná|Užovka hladká|Užovka podplamatá
+1|Zvířata|Co jí mravenečník?|Mravence a termity|Listí|Ryby|Ovoce
+2|Zvířata|Které české plemeno psa patří k nejmenším na světě?|Pražský krysařík|Český teriér|Český fousek|Chodský pes
+1|Zvířata|Které plemeno psa má bílou srst a černé puntíky?|Dalmatin|Labrador|Boxer|Kolie
+2|Zvířata|Jak se jmenuje kočičí plemeno bez srsti?|Sphynx|Perská|Siamská|Ragdoll
+3|Zvířata|Jakou barvu má jazyk žirafy?|Tmavě fialovou|Zelenou|Bílou|Žlutou
+2|Zvířata|Kolik očí má většina pavouků?|8|2|4|100
+2|Zvířata|Který pták je symbolem Nového Zélandu?|Kivi|Emu|Tukan|Pelikán
+2|Zvířata|Který vyhynulý pták žil na ostrově Mauricius?|Dodo|Moa|Archeopteryx|Alka velká
+1|Zvířata|Který dinosaurus měl tři rohy?|Triceratops|Tyrannosaurus|Stegosaurus|Velociraptor
+1|Zvířata|Který dinosaurus byl dravec s krátkými předními nohami?|Tyrannosaurus|Triceratops|Brachiosaurus|Stegosaurus
+1|Zvířata|Které zvíře doby ledové mělo chobot a dlouhou srst?|Mamut|Zubr|Jeskynní lev|Sob
+1|Tělo|Kolik základních smyslů má člověk?|5|3|4|10
+2|Tělo|Který orgán čistí krev a tvoří moč?|Ledviny|Plíce|Žaludek|Srdce
+2|Tělo|Který orgán je největší uvnitř těla?|Játra|Srdce|Slinivka|Žaludek
+2|Tělo|Která část oka má barvu, podle které máme oči modré nebo hnědé?|Duhovka|Rohovka|Čočka|Sítnice
+2|Tělo|Co dává krvi červenou barvu?|Hemoglobin|Chlorofyl|Vápník|Melanin
+2|Tělo|Kde má člověk Achillovu šlachu?|U paty|V koleni|V rameni|Na krku
+2|Tělo|Ve které části těla jsou nejmenší kosti?|V uchu|V nose|V ruce|V chodidle
+2|Tělo|Kterým svalem hlavně dýcháme?|Bránicí|Bicepsem|Trapézem|Lýtkem
+2|Tělo|Kolik dutin má lidské srdce?|4|2|3|6
+2|Tělo|Které barvivo dává kůži její odstín?|Melanin|Chlorofyl|Inzulin|Kofein
+2|Tělo|Z čeho jsou hlavně vlasy a nehty?|Z keratinu|Z vápníku|Z tuku|Z cukru
+2|Tělo|Co spojuje svaly s kostmi?|Šlachy|Nervy|Cévy|Žlázy
+1|Tělo|Na kterém prstu se nosí snubní prsten?|Na prsteníku|Na palci|Na ukazováku|Na malíku
+2|Tělo|Kterou nemoc námořníků způsoboval nedostatek vitaminu C?|Kurděje|Malárii|Neštovice|Žloutenku
+1|Tělo|Čím je spojená hlava s tělem?|Krkem|Loktem|Kolenem|Kotníkem
+1|Osobnosti|Kdo je slavný český hokejista s číslem 68?|Jaromír Jágr|Dominik Hašek|Martin Ručinský|Patrik Eliáš
+1|Osobnosti|Kdo vyhrál na jedné olympiádě na lyžích i na snowboardu?|Ester Ledecká|Eva Samková|Šárka Strachová|Martina Sáblíková
+1|Osobnosti|Komu se říkalo Božský Kája?|Karlu Gottovi|Karlu Krylovi|Karlu Černochovi|Karlu Čapkovi
+1|Osobnosti|Kdo vymyslel Mickey Mouse?|Walt Disney|Stan Lee|Zdeněk Miler|George Lucas
+1|Osobnosti|Kdo nakreslil Krtečka?|Zdeněk Miler|Josef Lada|Adolf Born|Walt Disney
+1|Osobnosti|Který mořeplavec doplul roku 1492 do Ameriky?|Kryštof Kolumbus|Marco Polo|James Cook|Vasco da Gama
+2|Osobnosti|Která egyptská královna je spojená s Caesarem a Antoniem?|Kleopatra|Nefertiti|Hatšepsut|Nefertari
+2|Osobnosti|Čí výprava jako první obeplula svět?|Magalhãesova|Kolumbova|Cookova|Drakeova
+2|Osobnosti|Kdo jako první dosáhl jižního pólu?|Roald Amundsen|Robert Scott|Ernest Shackleton|James Cook
+2|Osobnosti|Kdo s Tenzingem Norgayem poprvé vystoupil na Mount Everest?|Edmund Hillary|Reinhold Messner|Josef Rakoncaj|Radek Jaroš
+2|Osobnosti|Kdo jako první vylezl na všech 14 osmitisícovek?|Reinhold Messner|Edmund Hillary|Radek Jaroš|Josef Rakoncaj
+2|Osobnosti|Který Čech vylezl na všech 14 osmitisícovek bez kyslíku z lahve?|Radek Jaroš|Josef Rakoncaj|Adam Ondra|Emil Holub
+2|Osobnosti|Kteří Češi projeli kus světa v Tatře 87?|Hanzelka a Zikmund|Voskovec a Werich|Laurin a Klement|Smoljak a Svěrák
+2|Osobnosti|Který český cestovatel zkoumal jih Afriky?|Emil Holub|Miroslav Zikmund|Jan Welzl|Jára Cimrman
+2|Osobnosti|Který Čech patří k nejlepším lezcům světa?|Adam Ondra|Roman Šebrle|Jakub Vágner|Lukáš Krpálek
+1|Osobnosti|Který vynálezce je spojený se žárovkou a fonografem?|Thomas Alva Edison|Nikola Tesla|James Watt|Alfred Nobel
+1|Osobnosti|Po kterém vynálezci se jmenuje známá značka elektromobilů?|Po Teslovi|Po Edisonovi|Po Wattovi|Po Voltovi
+2|Osobnosti|Kdo je spojený s vynálezem telefonu?|Alexander Graham Bell|Guglielmo Marconi|Samuel Morse|James Watt
+1|Osobnosti|Komu podle legendy spadlo na hlavu jablko?|Isaacu Newtonovi|Albertu Einsteinovi|Galileu Galileimu|Mikuláši Koperníkovi
+2|Osobnosti|Kdo popsal vývoj druhů přírodním výběrem?|Charles Darwin|Gregor Mendel|Louis Pasteur|Isaac Newton
+2|Osobnosti|Která žena získala Nobelovu cenu za fyziku i chemii?|Marie Curie-Skłodowska|Jane Goodallová|Ada Lovelace|Matka Tereza
+2|Osobnosti|Která žena se proslavila výzkumem šimpanzů?|Jane Goodallová|Marie Curie-Skłodowska|Amelia Earhartová|Frida Kahlo
+2|Osobnosti|Která letkyně zmizela roku 1937 nad Tichým oceánem?|Amelia Earhartová|Valentina Těreškovová|Jane Goodallová|Mata Hari
+2|Osobnosti|Kdo byla první žena ve vesmíru?|Valentina Těreškovová|Sally Rideová|Amelia Earhartová|Světlana Savická
+2|Osobnosti|Který fyzik napsal Stručnou historii času?|Stephen Hawking|Albert Einstein|Niels Bohr|Carl Sagan
+2|Osobnosti|Který Čech získal Nobelovu cenu za chemii?|Jaroslav Heyrovský|Otto Wichterle|Antonín Holý|Jan Janský
+2|Osobnosti|Který český chemik stál u vzniku léků proti HIV?|Antonín Holý|Otto Wichterle|Jaroslav Heyrovský|Jan Janský
+2|Osobnosti|Kdo vedl nenásilný boj za nezávislost Indie?|Mahátma Gándhí|Dalajlama|Nelson Mandela|Martin Luther King
+2|Osobnosti|Kdo strávil 27 let ve vězení a pak vedl Jihoafrickou republiku?|Nelson Mandela|Kofi Annan|Barack Obama|Mahátma Gándhí
+2|Osobnosti|Která řeholnice pomáhala chudým v Kalkatě?|Matka Tereza|Anežka Česká|Johanka z Arku|Florence Nightingalová
+2|Osobnosti|Která dívka vedla francouzské vojsko a skončila na hranici?|Johanka z Arku|Marie Antoinetta|Edith Piaf|Coco Chanel
+2|Osobnosti|Která princezna z Walesu zahynula roku 1997 v Paříži?|Diana|Kate|Anna|Grace
+2|Osobnosti|Kdo vedl Británii po většinu druhé světové války?|Winston Churchill|Neville Chamberlain|Margaret Thatcherová|Tony Blair
+1|Osobnosti|Který francouzský císař prohrál u Waterloo?|Napoleon Bonaparte|Ludvík XIV.|Karel Veliký|Julius Caesar
+2|Osobnosti|Který americký prezident byl zastřelen roku 1963 v Dallasu?|John F. Kennedy|Abraham Lincoln|Ronald Reagan|Richard Nixon
+2|Osobnosti|Která gymnastka má sedm zlatých olympijských medailí?|Věra Čáslavská|Dana Zátopková|Jarmila Kratochvílová|Barbora Špotáková
+1|Osobnosti|Který fotbalista vyhrál s Argentinou mistrovství světa 2022?|Lionel Messi|Cristiano Ronaldo|Neymar|Kylian Mbappé
+1|Osobnosti|Který fotbalista má přezdívku CR7?|Cristiano Ronaldo|Lionel Messi|David Beckham|Zinédine Zidane
+2|Osobnosti|Který tenista vyhrál čtrnáctkrát Roland Garros?|Rafael Nadal|Roger Federer|Novak Djoković|Ivan Lendl
+2|Osobnosti|Která Češka vyhrála Wimbledon v letech 2011 a 2014?|Petra Kvitová|Karolína Plíšková|Barbora Krejčíková|Markéta Vondroušová
+2|Osobnosti|Která tenistka narozená v Praze vyhrála Wimbledon devětkrát?|Martina Navrátilová|Hana Mandlíková|Jana Novotná|Petra Kvitová
+1|Osobnosti|Který basketbalista proslavil číslo 23 v Chicago Bulls?|Michael Jordan|Kobe Bryant|Shaquille O'Neal|Stephen Curry
+2|Osobnosti|Který Němec je sedminásobný mistr světa formule 1?|Michael Schumacher|Sebastian Vettel|Nico Rosberg|Ralf Schumacher
+2|Osobnosti|Který boxer se dřív jmenoval Cassius Clay?|Muhammad Ali|Mike Tyson|Joe Frazier|George Foreman
+2|Osobnosti|Která rychlobruslařka má tři olympijská zlata?|Martina Sáblíková|Kateřina Neumannová|Ester Ledecká|Eva Samková
+2|Osobnosti|Který výtvarník maloval plechovky polévky a Marilyn?|Andy Warhol|Salvador Dalí|Pablo Picasso|Banksy
+2|Osobnosti|Která malířka je známá autoportréty se srostlým obočím?|Frida Kahlo|Toyen|Coco Chanel|Zdenka Braunerová
+2|Osobnosti|Který umělec maluje v noci po zdech a tají svou totožnost?|Banksy|Andy Warhol|David Černý|Keith Haring
+2|Osobnosti|Kdo vytvořil miminka na Žižkovské věži?|David Černý|Olbram Zoubek|Josef Václav Myslbek|Alfons Mucha
+2|Osobnosti|Která herečka se narodila jako Norma Jeane?|Marilyn Monroe|Audrey Hepburnová|Elizabeth Taylorová|Grace Kellyová
+1|Osobnosti|Který komik nosil buřinku, hůlku a malý knírek?|Charlie Chaplin|Buster Keaton|Vlasta Burian|Mr. Bean
+2|Osobnosti|Kdo tvořil slavnou dvojici s Janem Werichem?|Jiří Voskovec|Jaroslav Ježek|Vlasta Burian|Jiří Suchý
+2|Osobnosti|Kterému herci se říkalo král komiků?|Vlastovi Burianovi|Oldřichu Novému|Janu Werichovi|Jaroslavu Marvanovi
+1|Osobnosti|Kdo zpívá Shake It Off?|Taylor Swift|Katy Perry|Ariana Grande|Rihanna
+1|Osobnosti|Kdo je nazýván králem rokenrolu?|Elvis Presley|Michael Jackson|Freddie Mercury|John Lennon
+2|Osobnosti|Který skladatel psal symfonie, i když ztrácel sluch?|Ludwig van Beethoven|Antonio Vivaldi|Johann Strauss|Fryderyk Chopin
+2|Osobnosti|Který skladatel koncertoval po Evropě už jako malý chlapec?|W. A. Mozart|Leoš Janáček|Antonín Dvořák|Antonio Vivaldi
+1|Osobnosti|Kdo založil slavnou obuvnickou firmu ve Zlíně?|Tomáš Baťa|Emil Škoda|Václav Klement|Emil Kolben
+1|Osobnosti|Kdo založil firmu SpaceX?|Elon Musk|Jeff Bezos|Bill Gates|Mark Zuckerberg
+2|Osobnosti|Kdo založil Amazon?|Jeff Bezos|Elon Musk|Steve Jobs|Larry Page
+1|Osobnosti|Komu se říká učitel národů?|Janu Amosi Komenskému|Janu Husovi|Karlu Čapkovi|Aloisi Jiráskovi
+1|Osobnosti|Kdo byl upálen v Kostnici roku 1415?|Jan Hus|Jan Žižka|Jan Nepomucký|Jan Lucemburský
+1|Osobnosti|Který husitský vojevůdce nosil pásku přes oko?|Jan Žižka|Prokop Holý|Jan Želivský|Jiří z Poděbrad
+2|Osobnosti|Která panovnice zavedla povinnou školní docházku?|Marie Terezie|Alžběta I.|Marie Antoinetta|Kateřina Veliká
+3|Osobnosti|Který český král navrhoval mírovou unii panovníků?|Jiří z Poděbrad|Václav IV.|Rudolf II.|Karel IV.
+1|Osobnosti|Který český prezident byl zároveň dramatikem?|Václav Havel|Václav Klaus|Miloš Zeman|Petr Pavel
+2|Osobnosti|Který rybář z televize loví obří ryby po celém světě?|Jakub Vágner|Radek Jaroš|Adam Ondra|Zdeněk Pohlreich
+2|Osobnosti|Který kuchař v pořadu Ano, šéfe! napravoval restaurace?|Zdeněk Pohlreich|Roman Vaněk|Jiří Babica|Ladislav Hruška
+1|Seriály|Jak se jmenuje chlapec, který velí Tlapkové patrole?|Ryder|Chase|Marshall|Rocky
+1|Seriály|Kdo je Scooby-Doo?|Pes|Kocour|Medvěd|Duch
+1|Seriály|Kdo bydlí v ananasu na dně moře?|Spongebob|Nemo|Ariel|Krteček
+1|Seriály|Kdo je nejlepší kamarád Spongeboba?|Patrik|Nemo|Garfield|Pikachu
+1|Seriály|Jakou barvu mají Simpsonovi?|Žlutou|Modrou|Zelenou|Růžovou
+1|Seriály|Jak se jmenuje táta v Simpsonových?|Homer|Bart|Ned|Vočko
+1|Seriály|Jak se jmenuje žlutý Pokémon s bleskovým ocasem?|Pikachu|Charmander|Bulbasaur|Squirtle
+1|Seriály|Který kocour marně honí myš Jerryho?|Tom|Garfield|Silvestr|Mikeš
+1|Seriály|Jak se jmenuje líný kamarád Včelky Máji?|Vilík|Ferda|Pytlík|Bobík
+1|Pohádky|Jak se jmenuje jediná holka ve Čtyřlístku?|Fifinka|Bobík|Pinďa|Myšpulín
+2|Seriály|Kdo v Městečku South Park pořád umírá?|Kenny|Kyle|Stan|Cartman
+2|Seriály|Ke komu chodí Homer Simpson na pivo?|K Vočkovi|K Nedovi|Ke Šášovi|K panu Burnsovi
+2|Seriály|Jakou přezdívku si dal Walter White v Perníkovém tátovi?|Heisenberg|Einstein|Tesla|Newton
+2|Seriály|Který jihokorejský seriál je o smrtících dětských hrách?|Hra na oliheň|Papírový dům|Temnota|Černé zrcadlo
+2|Seriály|Podle čeho mají přezdívky lupiči v Papírovém domě?|Podle měst|Podle barev|Podle zvířat|Podle planet
+2|Seriály|Jak se jmenuje dívka se zvláštními schopnostmi ve Stranger Things?|Jedenáctka|Sedmička|Trinity|Wednesday
+2|Seriály|Ve kterém městečku se odehrává Stranger Things?|Hawkins|Springfield|Riverdale|Twin Peaks
+2|Seriály|Jak se jmenuje hlavní hrdina Zaklínače?|Geralt|Aragorn|Ragnar|Jon Sníh
+2|Seriály|Z čeho je vyrobený Železný trůn ve Hře o trůny?|Z mečů|Z kostí|Z děl|Ze zvonů
+2|Seriály|Která herečka hrála Daenerys ve Hře o trůny?|Emilia Clarke|Emma Watson|Sophie Turner|Lena Headey
+2|Seriály|O co se opírá doktor House?|O hůl|O berle|O deštník|O sestru
+2|Seriály|Kdo hrál doktora House?|Hugh Laurie|George Clooney|Patrick Dempsey|Rowan Atkinson
+1|Seriály|Ve kterém městě žijí Přátelé?|V New Yorku|V Los Angeles|V Chicagu|V Bostonu
+2|Seriály|Jaké povolání má Ross z Přátel?|Paleontolog|Kuchař|Herec|Zubař
+2|Seriály|Jak se jmenuje Sheldonův spolubydlící v Teorii velkého třesku?|Leonard|Howard|Rajesh|Stuart
+2|Seriály|Který detektiv nosí pomačkaný baloňák a má ještě jednu otázku?|Columbo|Hercule Poirot|Kojak|Sherlock Holmes
+2|Seriály|Který seriál je o plavčících v Kalifornii?|Pobřežní hlídka|Beverly Hills|Dallas|Miami Vice
+2|Seriály|Kdo hrál Walkera, texaského rangera?|Chuck Norris|David Hasselhoff|Tom Selleck|Don Johnson
+2|Seriály|Jak se jmenuje mluvící auto v seriálu Knight Rider?|KITT|Herbie|Blesk McQueen|ALF
+2|Seriály|Který chlupatý mimozemšťan měl zálusk na kočky?|ALF|E. T.|Spock|Yoda
+2|Seriály|Kteří agenti vyšetřují Akta X?|Mulder a Scullyová|Starsky a Hutch|Holmes a Watson|Laurel a Hardy
+2|Seriály|Jak se jmenuje slavná loď ve Star Treku?|Enterprise|Millennium Falcon|Nautilus|Černá perla
+2|Seriály|Jak se jmenuje malý zelený společník Mandaloriana?|Grogu|Yoda|Chewbacca|R2-D2
+3|Seriály|Jak se jmenuje stroj času v seriálu Doctor Who?|TARDIS|DeLorean|Enterprise|KITT
+2|Seriály|Kdo hraje Sherlocka v moderním seriálu BBC?|Benedict Cumberbatch|Martin Freeman|Hugh Grant|Daniel Craig
+3|Seriály|Která rodina žije na panství Downton?|Crawleyovi|Sopránovi|Bridgertonovi|Ewingovi
+1|Seriály|Jak se jmenuje ponurá dcera Addamsových?|Wednesday|Morticia|Hermiona|Sabrina
+2|Seriály|Která rodina bohatne na ropě v seriálu Dallas?|Ewingovi|Crawleyovi|Sopránovi|Simpsonovi
+2|Seriály|Jaké příjmení má seriálový mafián Tony z New Jersey?|Soprano|Corleone|Montana|Capone
+3|Seriály|Z kterého roku přiletí Návštěvníci v českém seriálu?|2484|2001|3000|2050
+2|Seriály|Jak se jmenuje zlý čaroděj v seriálu Arabela?|Rumburak|Vigo|Rumcajs|Gargamel
+2|Seriály|Kdo hrál Rumburaka?|Jiří Lábus|Oldřich Kaiser|Bolek Polívka|Josef Dvořák
+2|Seriály|Jak se jmenuje dívka z vesmíru v seriálu Spadla z oblakov?|Majka|Arabela|Saxana|Libuše
+1|Seriály|Na co si poklepe Pan Tau, když chce čarovat?|Na buřinku|Na nos|Na kufr|Na boty
+2|Seriály|Kdo hrál Pana Tau?|Otto Šimánek|Jan Werich|Vladimír Menšík|Jiří Sovák
+2|Seriály|Kdo hrál doktora Štrosmajera v Nemocnici na kraji města?|Miloš Kopecký|Josef Abrhám|Josef Vinklář|Jiří Sovák
+2|Seriály|Které slovo dokončí hlášku: „Kdyby hloupost nadnášela, budete se tady vznášet jako…“|Holubička|Balon|Vlaštovka|Motýlek
+2|Seriály|Kdo hrál Bohouše Císaře v Chalupářích?|Josef Kemr|Jiří Sovák|Vladimír Menšík|Rudolf Hrušínský
+2|Seriály|Který seriál sleduje rodinu Dvořákových od šedesátých let?|Vyprávěj|Ulice|Comeback|Sanitka
+2|Seriály|Který český seriál běží na Nově od roku 2005 skoro každý všední den?|Ulice|Vyprávěj|Comeback|Sanitka
+2|Seriály|Který sport je hlavní v seriálu Okresní přebor?|Fotbal|Hokej|Tenis|Nohejbal
+2|Seriály|Který seriál je o štamgastech ze severu Čech?|Most!|Ulice|Dobrá čtvrť|Vyprávěj
+2|Seriály|Ve kterém městě se odehrávají Četnické humoresky?|V Brně|V Praze|V Plzni|V Ostravě
+2|Seriály|Kdo hrál radu Vacátka v Hříšných lidech města pražského?|Jaroslav Marvan|Josef Vinklář|Josef Bláha|František Filipovský
+2|Seriály|Kdo hrál majora Zemana?|Vladimír Brabec|Rudolf Jelínek|Radoslav Brzobohatý|Miloš Kopecký
+2|Seriály|Kdo hrál Ozzáka v sitcomu Comeback?|Martin Dejdar|Tomáš Matonoha|Bolek Polívka|Michal Suchánek

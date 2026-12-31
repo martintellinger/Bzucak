@@ -1,0 +1,38 @@
+# úroveň|skupina|název|tempo|nástroj|noty (tón+oktáva:délka v dobách, - = pomlka). Jen díla volná po 70 letech a lidovky.
+1|p|Skákal pes|132|box|G4:1 G4:1 E4:2 G4:1 G4:1 E4:2 G4:1 G4:1 A4:1 G4:1 F4:2 D4:2 F4:1 F4:1 D4:2 F4:1 F4:1 D4:2 F4:1 F4:1 G4:1 F4:1 E4:2 C4:2
+1|p|Kočka leze dírou|126|box|C4:1 D4:1 E4:1 F4:1 G4:2 G4:2 A4:1 A4:1 G4:2 A4:1 A4:1 G4:2 F4:1 F4:1 F4:1 F4:1 E4:2 E4:2 D4:1 D4:1 G4:2 F4:1 F4:1 F4:1 F4:1 E4:2 E4:2 D4:1 D4:1 C4:2
+1|p|Ovčáci, čtveráci|126|box|C4:1 E4:1 G4:2 C4:1 E4:1 G4:2 E4:.5 E4:.5 D4:.5 E4:.5 F4:1 D4:1 E4:.5 E4:.5 D4:.5 E4:.5 F4:1 D4:1 E4:1 D4:1 C4:2
+1|p|Bratře Kubo|126|box|C4:1 D4:1 E4:1 C4:1 C4:1 D4:1 E4:1 C4:1 E4:1 F4:1 G4:2 E4:1 F4:1 G4:2 G4:.5 A4:.5 G4:.5 F4:.5 E4:1 C4:1 G4:.5 A4:.5 G4:.5 F4:.5 E4:1 C4:1
+1|p|Tichá noc|96|box|G4:1.5 A4:.5 G4:1 E4:3 G4:1.5 A4:.5 G4:1 E4:3 D5:2 D5:1 B4:3 C5:2 C5:1 G4:3
+1|p|Rolničky|184|box|E4:1 E4:1 E4:2 E4:1 E4:1 E4:2 E4:1 G4:1 C4:1.5 D4:.5 E4:4 F4:1 F4:1 F4:1.5 F4:.5 F4:1 E4:1 E4:1 E4:.5 E4:.5 E4:1 D4:1 D4:1 E4:1 D4:2 G4:2
+1|p|Hodně štěstí, zdraví|116|piano|C4:.75 C4:.25 D4:1 C4:1 F4:1 E4:2 C4:.75 C4:.25 D4:1 C4:1 G4:1 F4:2 C4:.75 C4:.25 C5:1 A4:1 F4:1 E4:1 D4:1
+1|p|We Wish You a Merry Christmas|150|box|G4:1 C5:1 C5:.5 D5:.5 C5:.5 B4:.5 A4:1 A4:1 A4:1 D5:1 D5:.5 E5:.5 D5:.5 C5:.5 B4:1 G4:1 G4:1 E5:1 E5:.5 F5:.5 E5:.5 D5:.5 C5:1 A4:1 G4:.5 G4:.5 A4:1 D5:1 B4:1 C5:2
+2|p|Valčík na rozloučenou|96|piano|C4:1 F4:1.5 F4:.5 F4:1 A4:1 G4:1.5 F4:.5 G4:1 A4:1 F4:1.5 F4:.5 A4:1 C5:1 D5:3 D5:1 C5:1.5 A4:.5 A4:1 F4:1 G4:1.5 F4:.5 G4:1
+2|p|Greensleeves|150|piano|A4:1 C5:2 D5:1 E5:1.5 F5:.5 E5:1 D5:2 B4:1 G4:1.5 A4:.5 B4:1 C5:2 A4:1 A4:1.5 G#4:.5 A4:1 B4:2 G#4:1 E4:2
+2|p|Marseillaisa|116|brass|D4:.25 D4:.5 D4:.25 G4:1 G4:1 A4:1 A4:1 D5:1.5 B4:.5 G4:.75 G4:.25 B4:.75 G4:.25 E4:1 C5:2 A4:.75 F#4:.25 G4:2
+1|k|Óda na radost, Beethoven|132|piano|E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 E4:1.5 D4:.5 D4:2 E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 D4:1.5 C4:.5 C4:2
+1|k|Pro Elišku, Beethoven|140|piano|E5:.5 D#5:.5 E5:.5 D#5:.5 E5:.5 B4:.5 D5:.5 C5:.5 A4:1.5 C4:.5 E4:.5 A4:.5 B4:1.5 E4:.5 G#4:.5 B4:.5 C5:1.5 E4:.5 E5:.5 D#5:.5 E5:.5 D#5:.5 E5:.5 B4:.5 D5:.5 C5:.5 A4:1.5 C4:.5 E4:.5 A4:.5 B4:1.5 E4:.5 C5:.5 B4:.5 A4:2
+1|k|Osudová symfonie, Beethoven|216|str|-:1 G4:1 G4:1 G4:1 D#4:5 -:1 F4:1 F4:1 F4:1 D4:6 -:1 G4:1 G4:1 G4:1 D#4:1 G#4:1 G#4:1 G#4:1 G4:1 D#5:1 D#5:1 D#5:1 C5:4
+2|k|Malá noční hudba, Mozart|132|str|G4:1 -:.5 D4:.5 G4:1 -:.5 D4:.5 G4:.5 D4:.5 G4:.5 B4:.5 D5:2 C5:1 -:.5 A4:.5 C5:1 -:.5 A4:.5 C5:.5 A4:.5 F#4:.5 A4:.5 D4:2
+2|k|Turecký pochod, Mozart|132|piano|B4:.25 A4:.25 G#4:.25 A4:.25 C5:1 D5:.25 C5:.25 B4:.25 C5:.25 E5:1 F5:.25 E5:.25 D#5:.25 E5:.25 B5:.25 A5:.25 G#5:.25 A5:.25 B5:.25 A5:.25 G#5:.25 A5:.25 C6:1
+2|k|Vltava, Smetana|168|str|B3:.5 E4:1 F#4:.5 G4:1 A4:.5 B4:1.5 B4:1.5 C5:1.5 C5:1.5 B4:3 A4:1 A4:.5 A4:1.5 G4:1 G4:.5 G4:1.5 F#4:1.5 F#4:1.5 E4:3
+2|k|Novosvětská symfonie, Dvořák|66|str|E4:.75 G4:.25 G4:1 E4:.75 D4:.25 C4:1 D4:.75 E4:.25 G4:.75 E4:.25 D4:2 E4:.75 G4:.25 G4:1 E4:.75 D4:.25 C4:1 D4:.75 E4:.25 D4:.75 C4:.25 C4:2
+3|k|Humoreska, Dvořák|92|piano|F4:.375 G4:.125 F4:.375 G4:.125 A4:.375 C5:.125 D5:.375 C5:.125 F5:.375 E5:.125 G5:.375 F5:.125 E5:.375 G5:.125 F5:.375 D5:.125 C5:.375 C5:.125 D5:.375 C5:.125 F5:.375 D5:.125 C5:.375 A4:.125 G4:2
+2|k|Toreador z Carmen, Bizet|108|brass|C5:1 D5:.75 C5:.25 A4:1 A4:1 A4:.75 G4:.25 A4:.75 A#4:.25 A4:2 A#4:1 G4:.75 C5:.25 A4:2 F4:1 D4:.75 G4:.25 C4:2
+2|k|Svatební pochod z Lohengrina, Wagner|84|brass|G4:1 C5:.75 C5:.25 C5:2 G4:1 D5:.75 B4:.25 C5:2 G4:1 C5:.75 F5:.25 F5:1 E5:.75 D5:.25 C5:1 B4:.75 C5:.25 D5:2
+2|k|Vilém Tell, Rossini|152|brass|C5:.25 C5:.25 C5:.5 C5:.25 C5:.25 C5:.5 C5:.25 C5:.25 F5:.5 G5:.5 A5:.5 C5:.25 C5:.25 C5:.5 C5:.25 C5:.25 F5:.5 A5:.25 A5:.25 G5:.5 E5:.5 C5:.5 C5:.25 C5:.25 C5:.5 C5:.25 C5:.25 C5:.5 C5:.25 C5:.25 F5:.5 G5:.5 A5:.5 F5:.25 A5:.25 C6:1.5 A#5:.25 A5:.25 G5:.5 F5:.5 A5:.5 F5:1
+2|k|Na krásném modrém Dunaji, Strauss|176|str|D4:1 D4:1 F#4:1 A4:1 A4:2 A5:1 A5:1 -:1 F#5:1 F#5:1 -:1 D4:1 D4:1 F#4:1 A4:1 A4:2 A5:1 A5:1 -:1 G5:1 G5:1 -:1 C#4:1 C#4:1 E4:1 B4:1 B4:2 B5:1 B5:1 -:1 G5:1 G5:1
+2|k|Labutí jezero, Čajkovskij|84|str|F#5:2 B4:.5 C#5:.5 D5:.5 E5:.5 F#5:1.5 D5:.5 F#5:1.5 D5:.5 F#5:1.5 B4:.5 D5:.5 B4:.5 G4:.5 D5:.5 B4:3
+2|k|Jaro ze Čtvera ročních dob, Vivaldi|108|str|C5:.5 E5:.5 E5:.5 E5:.5 D5:.25 C5:.25 G5:1.5 G5:.25 F5:.25 E5:.5 E5:.5 E5:.5 D5:.25 C5:.25 G5:1.5 G5:.25 F5:.25 E5:.5 F5:.25 G5:.25 F5:.5 E5:.5 D5:1
+2|k|V síni krále hor, Grieg|138|str|B3:.5 C#4:.5 D4:.5 E4:.5 F#4:.5 D4:.5 F#4:1 F4:.5 C#4:.5 F4:1 E4:.5 C4:.5 E4:1 B3:.5 C#4:.5 D4:.5 E4:.5 F#4:.5 D4:.5 F#4:.5 B4:.5 A4:.5 F#4:.5 D4:.5 F#4:.5 A4:2
+2|k|Jitro z Peera Gynta, Grieg|138|flute|B4:.5 G#4:.5 F#4:.5 E4:.5 F#4:.5 G#4:.5 B4:.5 G#4:.5 F#4:.5 E4:.5 F#4:.25 G#4:.25 F#4:.25 G#4:.25 B4:.5 G#4:.5 B4:.5 C#5:.5 G#4:.5 C#5:.5 B4:.5 G#4:.5 F#4:.5 E4:1.5
+2|k|Ukolébavka, Brahms|92|box|E4:.5 E4:.5 G4:2 E4:.5 E4:.5 G4:2 E4:.5 G4:.5 C5:1 B4:1 A4:1 A4:1 G4:1 D4:.5 E4:.5 F4:1 D4:1 D4:.5 E4:.5 F4:2 D4:.5 F4:.5 B4:.5 A4:.5 G4:1 B4:1 C5:2
+2|k|La donna è mobile, Verdi|168|brass|E5:1 E5:1 E5:1 G5:.75 F5:.25 D5:2 D5:1 D5:1 D5:1 F5:.75 E5:.25 C5:2
+2|k|Smuteční pochod, Chopin|60|piano|A#3:1 A#3:.75 A#3:.25 A#3:1 C#4:.75 C4:.25 C4:.75 A#3:.25 A#3:.75 A3:.25 A#3:2
+2|k|Toccata d moll, Bach|72|organ|A5:.12 G5:.12 A5:1.8 -:.4 G5:.2 F5:.2 E5:.2 D5:.2 C#5:.6 D5:1.6 -:.4 A4:.12 G4:.12 A4:1.8 -:.4 E4:.4 F4:.4 C#4:.4 D4:1.6
+2|k|Kankán, Offenbach|152|brass|C5:2 D5:.5 F5:.5 E5:.5 D5:.5 G5:1 G5:1 G5:.5 A5:.5 E5:.5 F5:.5 D5:1 D5:1 D5:.5 F5:.5 E5:.5 D5:.5 C5:.5 C6:.5 B5:.5 A5:.5 G5:.5 F5:.5 E5:.5 D5:.5 C5:1
+2|k|Měsíční sonáta, Beethoven|168|piano|G#3:.67 C#4:.67 E4:.67 G#3:.67 C#4:.67 E4:.67 G#3:.67 C#4:.67 E4:.67 G#3:.67 C#4:.67 E4:.67 A3:.67 C#4:.67 E4:.67 A3:.67 C#4:.67 E4:.67 A3:.67 D4:.67 F#4:.67 A3:.67 D4:.67 F#4:.67 G#3:.67 C4:.67 F#4:.67 G#3:.67 C#4:.67 E4:.67 G#3:.67 C#4:.67 D#4:.67 F#3:.67 C4:.67 D#4:.67 E3:2
+3|k|Gymnopédie, Satie|84|piano|-:1 F#5:1 A5:1 G5:1 F#5:1 C#5:1 B4:1 C#5:1 D5:1 A4:3
+3|k|Kánon D dur, Pachelbel|84|str|F#5:2 E5:2 D5:2 C#5:2 B4:2 A4:2 B4:2 C#5:2 D5:1 F#5:1 A5:1 G5:1 F#5:1 D5:1 F#5:1 E5:1
+2|k|The Entertainer, Joplin|84|piano|D4:.25 D#4:.25 E4:.25 C5:.5 E4:.25 C5:.5 E4:.25 C5:1.25 C5:.25 D5:.25 D#5:.25 E5:.25 C5:.25 D5:.25 E5:.5 B4:.25 D5:.5 C5:1
+2|k|Let čmeláka, Rimskij-Korsakov|160|str|E6:.25 D#6:.25 D6:.25 C#6:.25 D6:.25 C#6:.25 C6:.25 B5:.25 C6:.25 B5:.25 A#5:.25 A5:.25 G#5:.25 G5:.25 F#5:.25 F5:.25 E5:.25 D#5:.25 D5:.25 C#5:.25 D5:.25 C#5:.25 C5:.25 B4:.25 E5:.25 D#5:.25 D5:.25 C#5:.25 D5:.25 C#5:.25 C5:.25 B4:.25 E5:.25 D#5:.25 D5:.25 C#5:.25 C5:.25 F5:.25 E5:.25 D#5:.25 E5:.25 D#5:.25 D5:.25 C#5:.25 C5:.25 C#5:.25 D5:.25 D#5:.25
