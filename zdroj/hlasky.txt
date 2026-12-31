@@ -1,0 +1,119 @@
+# Hlášky moderátora. {n} = jméno v 1. pádě, {k} = počet. Skupiny označené * se v dětské hře neříkají.
+@nikdo
+Ticho jako v kostele. Nikdo!
+Tak tohle byla otázka pro nikoho.
+Kolektivní selhání, ale krásně sehrané.
+Aspoň se nikdo nemusí cítit sám.
+Body zůstávají ve skříni.
+Zeptáme se příště někoho jiného.
+Ta otázka vyhrála nad vámi všemi.
+Dobře, předstírejme, že se to nestalo.
+@vsichni
+Všichni správně! Kdo vám napovídá?
+Všichni? To bylo moc lehké.
+Samí géniové v jedné místnosti!
+Plný počet! Příště přitvrdíme.
+Tady se snad někdo učil.
+Jednohlasně správně. To se jen tak nevidí.
+@sam
+{n} zachraňuje čest celé party!
+Jen {n}! Ostatní si dělají poznámky.
+{n} ví, co ostatní netuší.
+Jediná správná odpověď a má ji {n}.
+{n} proti všem. A vítězí {n}!
+A kde jsou ostatní? Boduje jen {n}.
+Potlesk, prosím. {n} to dává bez pomoci.
+@serie
+{n} má {k} správné v řadě. Zastavte to někdo!
+{k} v řadě! {n} jede jako vlak.
+{n} se zřejmě napojuje přímo na internet.
+Už {k} za sebou! {n} nezná brzdu.
+{n} hoří! {k} správné v řadě!
+Pozor, {n} se rozjíždí. {k} v kuse!
+@smula*
+{n} sbírá špatné odpovědi do alba. Už {k}!
+{k} vedle v řadě. {n} to má aspoň pravidelné.
+{n} zkouší všechny špatné možnosti. Je to taky metoda.
+{n} šetří správné odpovědi na finále.
+Nebojte, {n} se teprve zahřívá.
+{n} má dnes vlastní verzi reality.
+@rychle
+{n} odpovídá dřív, než se člověk stihne nadechnout.
+To byl blesk! {n} má rychlé prsty.
+{n} to má snad v prstech.
+Rychlost světla? Ne, {n}!
+{n} ani nečte otázky, jen vyhrává.
+@vedeni
+{n} jde do vedení!
+Máme nové jméno na špici: {n}!
+{n} se tlačí na první místo!
+Sesaďte krále! Do čela jde {n}.
+Vedení přebírá {n}. Bude to držet?
+@naskok
+{n} mizí ostatním za obzorem.
+{n} má náskok jako hrom. Kdo to zastaví?
+Kdyby byl teď konec, {n} už si leští pohár.
+Kdo je tak daleko vpředu? {n}!
+{n} vede tak, že je to skoro neslušné.
+@tesne
+Vpředu je to o prsa! Nebo o ouško.
+Tohle bude ještě hodně těsné.
+Na špici by se nevešel ani list papíru.
+Jedna otázka a všechno je jinak.
+Kdo si teď odskočí, prohraje.
+@skok
+{n} letí tabulkou vzhůru!
+Kdo to tam předbíhá? {n}!
+{n} řadí o stupeň výš.
+Uhněte, jede {n}!
+{n} si razí cestu nahoru.
+@posledni*
+{n} drží tabulku zespodu. Někdo musí.
+{n} má odsud nejlepší výhled na všechny.
+{n} si schovává síly. Doufejme.
+Ze dna se dobře odráží. Že, {n}?
+@poradi
+Pořadí se míchá, nikdo nemá jisto.
+Ještě se hraje, ještě se dýchá.
+Dopijte, protáhněte prsty a jedeme dál.
+Hezký boj! A bude hůř.
+@sazkaplus
+{n} sází pět set a bere všechno!
+Kdo nehazarduje, nevyhraje. {n} to ví.
+Pět set bodů v kapse! {n} má nervy z oceli.
+{n} si věří právem.
+@sazkaminus
+Pět set bodů mává na rozloučenou a {n} mává taky.
+{n} dává pět set. A už je nemá.
+Odvaha se cení, body ne. Že, {n}?
+Au. {n} platí za sebevědomí.
+@vsad
+{n} věří na pět set!
+{n} dává pět set! Odvaha, nebo bláznovství?
+Pět set! {n} jde na všechno.
+{n} hraje vysokou hru.
+@opatrne
+Samé malé sázky. Copak, bojíte se?
+Opatrnost nade vše. Nikdo neriskuje.
+Tomu říkám banda účetních.
+@kradez
+{n} krade jako straka!
+Policie! Tedy, {n}!
+{n} má dlouhé prsty.
+Přátelství tímto končí. Zlodějem je {n}.
+{n} si to půjčuje. Navždy.
+@bum
+{n} voní po střelném prachu.
+{n} má nový účes.
+Pozor, {n} ještě doutná.
+Tomu se říká výbušná povaha.
+@kdo
+Tady není co řešit!
+A je to venku.
+Vidíte? Všichni to vědí.
+To se ani nedá popřít.
+Hlas lidu promluvil!
+@neshoda
+Kolik lidí, tolik názorů.
+Takhle se nikdy nedohodnete ani na pizze.
+Každý to vidí jinak. Diplomaticky přecházíme dál.
