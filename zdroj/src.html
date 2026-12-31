@@ -20,7 +20,8 @@ button.go{background:var(--loud);color:var(--on);font-size:20px;padding:14px 32p
 button.go:disabled{background:var(--fill);color:var(--soft);cursor:default}
 .k{flex:none;display:grid;place-items:center;width:1.75em;height:1.75em;border-radius:50%;font:500 1em/1 var(--head)}
 .c0 .k{background:#3b6fd8;color:#fff}.c1 .k{background:#f08a2c;color:#0b0b0b}.c2 .k{background:#00883c;color:#fff}.c3 .k{background:#f6cf45;color:#0b0b0b}
-.av{flex:none;display:grid;place-items:center;width:1.9em;height:1.9em;border-radius:50%;color:#fff;font:500 1em/1 var(--head)}
+.av{flex:none;display:block;position:relative;overflow:hidden;width:2.2em;height:2.2em;border-radius:50%;background:#ebebeb}.av img{position:absolute;height:auto;max-width:none}
+.full{display:block;width:clamp(120px,19vh,220px);height:auto}
 .dot{display:block;flex:none;border-radius:50%;background:#e5203a}
 /* televize */
 #tv{min-height:100vh;display:flex;flex-direction:column}
@@ -56,6 +57,9 @@ button.go:disabled{background:var(--fill);color:var(--soft);cursor:default}
 .say{text-align:center;display:grid;justify-items:center;gap:2.4vh}
 .say h2{font-size:clamp(44px,6.6vw,112px);letter-spacing:-.04em}
 .say .lead{font-size:clamp(22px,2.1vw,36px)}
+.tp{font:500 clamp(24px,2.4vw,42px)/1.2 var(--head);letter-spacing:-.02em}
+.wins{display:flex;justify-content:center;gap:2vw}.wins .full{width:clamp(140px,25vh,300px)}
+.say .q{font-size:clamp(32px,4.2vw,74px);padding:0}
 .say .dot{width:clamp(72px,8vw,130px);height:clamp(72px,8vw,130px)}
 .meta{display:flex;justify-content:space-between;font-size:clamp(17px,1.4vw,24px);color:var(--soft)}
 .q{font-size:clamp(32px,4.2vw,74px);text-align:center;text-wrap:balance;padding:2vh 0}
@@ -82,8 +86,14 @@ button.go:disabled{background:var(--fill);color:var(--soft);cursor:default}
 .mid h1.up{color:var(--okt)}
 .mid .dot{width:64px;height:64px}
 .pq{font-size:clamp(20px,5.8vw,30px);line-height:1.2;text-align:center;text-wrap:balance;padding:6px 6px 10px}
-.mid input{font:500 20px Inter,sans-serif;text-align:center;width:min(320px,100%);height:56px;padding:0 14px;border:1px solid var(--fill2);border-radius:14px;color:var(--ink);background:var(--card);user-select:text;-webkit-user-select:text}
-.mid button.go{width:100%}
+.mid .full{width:min(44vw,24vh)}
+.join{flex:1;min-height:0;display:flex;flex-direction:column;gap:14px}
+.join .top{display:flex;align-items:center;gap:16px}.join .top>div:last-child{flex:1}#me{flex:none;width:112px;height:112px}#me .full{width:100%}
+.join label{display:block;color:var(--soft);font-size:16px;margin-bottom:6px}
+.join input{font:500 18px Inter,sans-serif;width:100%;height:52px;padding:0 16px;border:1px solid var(--fill2);border-radius:14px;color:var(--ink);background:var(--card);user-select:text;-webkit-user-select:text}
+.grid{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:10px;grid-auto-rows:max-content;align-content:start;padding:12px;border-radius:24px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.grid button{padding:0;min-height:0;border-radius:50%;background:none;touch-action:pan-y}.grid .av{width:100%;height:0;padding-top:100%}
+.grid [aria-checked=true]{box-shadow:0 0 0 2px var(--card),0 0 0 5px var(--ink)}.grid :disabled{opacity:.25;cursor:default}
 #buzz{margin:auto;width:min(78vw,50vh);flex:none;aspect-ratio:1;border-radius:50%;background:#e5203a;color:#fff;font:500 clamp(38px,12vw,60px) var(--head);letter-spacing:-.03em;box-shadow:0 20px 48px rgba(229,32,58,.28),0 3px 10px rgba(0,0,0,.08);transition:transform .08s}
 #buzz:active{transform:scale(.95);background:#c8152d}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -100,8 +110,10 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const store={get(k,s=localStorage){try{return JSON.parse(s.getItem(k))}catch{return null}},set(k,v,s=localStorage){try{s.setItem(k,JSON.stringify(v))}catch{}}};
 const rnd=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>'abcdefghjkmnpqrstuvwxyz23456789'[b%31]).join('');
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const PC=['#b3123a','#1b4fb0','#6a3aa8','#8a4200','#a3157f','#3d5a12','#33475b','#7a1f1f'];
-const av=p=>`<span class="av" style="background:${PC[p.c]}">${esc([...p.n][0].toUpperCase())}</span>`;
+// postavičky z mUčeníčka: [soubor, jméno, výřez obličeje – střed x, střed y, strana v % obrázku]
+const AV=[['bublinka','Bublinka',54,44,66],['hvezdicka','Hvězdička',54,45,66],['lavik','Lávík',58,40,64],['axik','Axík',55,38,64],['dinokid','Dinokid',57,42,64],['zvejka','Žvejka',60,32,62],['pixel','Pixel',56,44,60],['jiskra','Jiskra',59,45,64],['zubacek','Zubáček',56,42,62],['korunka','Korunka',56,39,66],['duhacek','Duháček',66,37,58],['ninjik','Ninjík',56,42,64],['rokac','Rokáč',51,41,62],['kosmik','Kosmík',52,39,62],['mrazek','Mrázek',57,46,62],['siska','Šiška',60,48,62],['pipina','Pipina',50,23,46],['kudrlinka','Kudrlinka',49,32,66],['liza','Líza',40,24,50],['usacek','Ušáček',50,33,62],['gagalka','Gágalka',56,17,40],['supinka','Šupinka',64,46,64],['bu','Bů',70,24,52],['buclik','Buclík',49,25,56],['chroupik','Chroupík',50,36,62],['hudrlinka','Hudrlinka',48,22,44],['prasak','Prasák',56,27,62],['oreo','Oreo',51,23,48],['izzy','Izzy',46,25,56],['redulin','Redulin',64,27,52],['chundelka','Chundelka',52,22,44],['pohodar','Pohodář',64,33,58]];
+const avOk=v=>AV.some(a=>a[0]===v),freeAv=t=>{const f=AV.filter(a=>!t.includes(a[0]));return (f[Math.floor(Math.random()*f.length)]||AV[0])[0]};
+const face=v=>{const [id,n,x,y,z]=AV.find(a=>a[0]===v)||AV[0];return`<span class="av"><img src="avatary/${id}.webp" alt="" style="width:${1e4/z}%;left:${(z/2-x)/z*100}%;top:${(z/2-y)/z*100}%"></span>`},av=p=>face(p.v),full=v=>`<img class="full" src="avatary/${v}.webp" alt="">`;
 const link=location.hash.match(/^#h=([a-z0-9]{8})(\d)$/);
 addEventListener('hashchange',()=>location.reload());
 const awake=async()=>{try{await navigator.wakeLock?.request('screen')}catch{}};
@@ -111,32 +123,38 @@ link?phone(link[1],+link[2]):tv();
 function phone(code,b){
   let au;const pip=()=>{try{const o=au.createOscillator(),v=au.createGain(),t=au.currentTime;o.type='sawtooth';o.frequency.value=150;v.gain.setValueAtTime(.25,t);v.gain.exponentialRampToValueAtTime(.001,t+.35);o.connect(v).connect(au.destination);o.start();o.stop(t+.35)}catch{}};
   let id=store.get('bz-id');if(!id){id=rnd(10);store.set('bz-id',id)}
-  let name=store.get('bz-name')||'',joined=false,S=null,at=0,sent=null,last=0,conn=false;
+  let name=store.get('bz-name')||'',mine=store.get('bz-av'),chg=0,edit=false,joined=false,S=null,at=0,sent=null,last=0,conn=false;
   app.innerHTML='<main id="ph"><header id="hd"></header><div id="pad"></div></main>';
   const c=mqtt.connect(BROKERS[b],{reconnectPeriod:1500,connectTimeout:8000,clean:true}),T='bzucak/'+code;
   const send=o=>c.connected&&c.publish(T+'/c',JSON.stringify({id,...o}),{qos:1});
-  const hi=()=>joined&&send({t:'hi',n:name});
+  const hi=()=>joined&&send({t:'hi',n:name,a:mine});
   c.on('connect',()=>{conn=true;c.subscribe(T+'/s',()=>hi());draw()});
   c.on('close',()=>{conn=false;head()});
   c.on('message',(_,m)=>{let s;try{s=JSON.parse(m)}catch{return}
     last=Date.now();const was=S&&me();if(!S||s.v!==S.v){at=performance.now();sent=null}
-    const ch=!S||s.v!==S.v||!was!==!s.p.some(p=>p.id===id);S=s;ch?draw():head();
+    const ch=!S||s.v!==S.v||!was!==!s.p.some(p=>p.id===id);S=s;const m0=me();if(m0&&joined&&!edit&&m0.v!==mine&&Date.now()-chg>5000&&avOk(m0.v)){mine=m0.v;store.set('bz-av',mine)}ch||edit||!joined?draw():head();
     if(ch&&s.ph==='reveal'&&me()&&s.d?.[id])navigator.vibrate?.(s.d[id]>0?[60,40,60]:250)});
   setInterval(()=>{hi();head()},4000);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden){c.connected?hi():c.reconnect()}});
-  const me=()=>S?.p.find(p=>p.id===id);
+  const me=()=>S?.p.find(p=>p.id===id),taken=()=>(S?.p||[]).filter(p=>p.id!==id).map(p=>p.v);
+  function mark(){const t=taken(),h=full(mine);if($('#me').dataset.v!==mine){$('#me').dataset.v=mine;$('#me').innerHTML=h}document.querySelectorAll('[data-av]').forEach(b=>{b.disabled=t.includes(b.dataset.av);b.setAttribute('aria-checked',b.dataset.av===mine)})}
   function head(){const m=me(),h=$('#hd');
     h.innerHTML=!conn?'<span>Připojuji se…</span>':joined&&last&&Date.now()-last>9000?'<span>Hra na televizi neodpovídá</span>':m?`${av(m)}<span>${esc(m.n)}</span><span class="s">${m.s} b.</span>`:'<span></span>'}
   const mid=(h,p='',c='')=>`<div class="mid"><h1 class="${c}">${h}</h1><p>${p}</p></div>`;
   function draw(){head();const P=$('#pad'),m=me();
-    if(!joined){if($('#nm'))return;P.innerHTML=`<form class="mid"><span class="dot"></span><h1>Bzučák</h1><label for="nm">Jak ti máme říkat?</label><input id="nm" maxlength="12" autocomplete="off" value="${esc(name)}" placeholder="Přezdívka"><button class="go">Hrát</button></form>`;
-      P.firstChild.onsubmit=e=>{e.preventDefault();const n=$('#nm').value.trim().slice(0,12);if(!n)return $('#nm').focus();name=n;store.set('bz-name',n);joined=true;try{au??=new (window.AudioContext||window.webkitAudioContext)();au.resume()}catch{}awake();hi();draw()};return}
+    if(edit&&S?.ph!=='lobby')edit=false;
+    if(!joined||edit){const t=taken();if(!avOk(mine)||t.includes(mine))mine=freeAv(t);
+      if(!$('#nm')){P.innerHTML=`<form class="join"><div class="top"><div id="me"></div><div><label for="nm">Jak ti máme říkat?</label><input id="nm" maxlength="12" autocomplete="off" value="${esc(name)}" placeholder="Přezdívka"></div></div><div class="grid" role="radiogroup" aria-label="Postavička">${AV.map(a=>`<button type="button" role="radio" data-av="${a[0]}" aria-label="${a[1]}">${face(a[0])}</button>`).join('')}</div><button class="go">${edit?'Hotovo':'Hrát'}</button></form>`;
+        P.firstChild.onclick=e=>{const b=e.target.closest('[data-av]');if(b&&!b.disabled){mine=b.dataset.av;mark()}};
+        P.firstChild.onsubmit=e=>{e.preventDefault();const n=$('#nm').value.trim().slice(0,12);if(!n)return $('#nm').focus();name=n;store.set('bz-name',n);store.set('bz-av',mine);chg=Date.now();joined=true;edit=false;P.innerHTML='';try{au??=new (window.AudioContext||window.webkitAudioContext)();au.resume()}catch{}awake();hi();draw()}}
+      mark();return}
     if(!S||!m){P.innerHTML=S?.full||S?.k?.includes(id)?mid('Tady to nepůjde','Hra je plná, nebo tě někdo odebral.'):mid('Moment…','Hlásím tě do hry.');return}
     const btn=(l,dis=()=>false)=>l.map((x,i)=>`<button class="a c${i}" data-i="${i}" ${dis(i)?'disabled style="opacity:.25"':''}><span class="k">${'ABCD'[i]}</span>${esc(x)}</button>`).join('');
     const pq=()=>`<h2 class="pq">${esc(S.q)}</h2>`;
     const f={
-      lobby:()=>mid('Jsi ve hře','Čekáme na ostatní. Sleduj televizi.'),
-      intro:()=>mid(esc(S.rt),esc(S.rd)),
+      lobby:()=>`<div class="mid">${full(m.v)}<h1>Jsi ve hře</h1><p>Čekáme na ostatní. Sleduj televizi.</p><button id="ed">Změnit postavičku</button></div>`,
+      pick:()=>S.who===id?'<p class="msg">Vyber téma dalšího kola</p>'+btn(S.a):mid('Téma vybírá '+esc(S.p.find(p=>p.id===S.who)?.n||''),'Další kolo: '+esc(S.nx)),
+      intro:()=>mid(esc(S.rt),(S.tp?'Téma: '+esc(S.tp)+'<br>':'')+esc(S.rd)),
       read:()=>`<div class="mid"><h1 class="big">${esc(S.q)}</h1><p>Odpovědi přijdou za chvilku.</p></div>`,
       bet:()=>`<p class="msg">Kolik vsadíš? Téma: ${esc(S.cat)}</p>`+btn(['50 bodů','100 bodů','250 bodů','500 bodů']),
       open:()=>pq()+btn(S.a),
@@ -144,13 +162,14 @@ function phone(code,b){
       banswer:()=>S.who===id?pq()+btn(S.a,i=>S.out.includes(i)):mid('Odpovídá '+esc(S.p.find(p=>p.id===S.who)?.n||''),'Když to splete, můžeš bzučet.'),
       reveal:()=>{const d=S.d[id]||0;return mid(d>0?'Správně! +'+d:d<0?'Vedle! '+d:S.ok?.includes(id)?'Správně!':'Bez bodů','Správná odpověď: '+esc(S.a[S.r]),d>0||S.ok?.includes(id)?'up':'')},
       score:()=>mid(rank()+'. místo',m.s+' bodů'),
-      end:()=>mid(rank()===1?'Vyhráváš!':rank()+'. místo',m.s+' bodů')};
+      end:()=>`<div class="mid">${full(m.v)}<h1>${rank()===1?'Vyhráváš!':rank()+'. místo'}</h1><p>${m.s} bodů</p></div>`};
     P.innerHTML=(f[S.ph]||f.lobby)()}
   const rank=()=>1+S.p.filter(p=>p.s>me().s).length;
-  $('#pad').addEventListener('pointerdown',e=>{const x=e.target.closest('button');if(!x||!S||!me()||sent!==null)return;const t=Math.round(performance.now()-at);
+  $('#pad').addEventListener('pointerdown',e=>{const x=e.target.closest('button');if(!x||!joined||edit||!S||!me()||sent!==null)return;const t=Math.round(performance.now()-at);
     if(x.id==='buzz'){sent=1;pip();send({t:'b',v:S.v,ms:t});navigator.vibrate?.(80);x.textContent='…'}
     else if(x.dataset.i&&!x.disabled){sent=+x.dataset.i;send({t:'a',v:S.v,i:sent,ms:t});navigator.vibrate?.(40);
       document.querySelectorAll('#pad .a').forEach(y=>y.classList.toggle('sel',y===x));document.querySelectorAll('#pad .a').forEach(y=>{if(y!==x)y.style.opacity=.25})}});
+  $('#pad').addEventListener('click',e=>{if(e.target.closest('#ed')){edit=true;draw()}});
   draw();
 }
 
@@ -161,6 +180,9 @@ function tv(){
     {k:'bet',t:'Sázka na jistotu',d:'Uvidíš jen téma a vsadíš si. Správně body získáš, špatně ztratíš.'},
     {k:'buzz',t:'Bzučák',d:'Kdo ví, zmáčkne červené tlačítko. Správně +300, špatně −150.'},
     {k:'final',t:'Velké finále',d:'Rozhoduje rychlost a všechno je za dvojnásobek.'}];
+  // témata, ze kterých vybírá vítěz kola
+  const TOPICS={'Zeměpis a svět':['Zeměpis','Svět','Památky'],'Věda a vesmír':['Věda','Vesmír','Obory','Objevy','Tělo'],'Historie a mýty':['Historie','Mytologie'],'Film a seriály':['Film','Český film','Seriály'],'Hudba':['Hudba','Česká hudba','Klasická hudba'],'Knihy a umění':['Knihy','Umění','Kultura'],'Zvířata a příroda':['Zvířata','Příroda'],'Jídlo':['Jídlo'],'Sport a hry':['Sport','Hry'],'Česko':['Česko'],'Technika a auta':['Technika','Auta','Doprava','Značky'],'Pohádky':['Pohádky'],'Slova a čísla':['Slova','Čísla','Angličtina','Peníze'],'Zajímavosti':['Zajímavosti','Fobie']};
+  let gone=new Set(),played=new Set();
   const cfg={lvl:'mix',n:4,voice:true,music:true,...store.get('bz-cfg')};
   let code=store.get('bz-code',sessionStorage);if(!code){code=rnd(8);store.set('bz-code',code,sessionStorage)}
   const P=new Map(),kicked=new Set();let c=null,bi=-1,net='try';
@@ -168,8 +190,8 @@ function tv(){
   const list=()=>[...P.values()],online=()=>list().filter(p=>p.src!=='m'||Date.now()-p.seen<13000);
   app.innerHTML='<main id="tv"><section id="stage"></section><section id="pl"></section><nav id="bar"></nav></main>';
   const st=$('#stage');
-  const pub=()=>c?.connected&&c.publish('bzucak/'+code+'/s',JSON.stringify({...S,full:P.size>=8,k:[...kicked],p:list().map(p=>({id:p.id,n:p.n,c:p.c,s:p.s}))}));
-  const set=(ph,o={})=>{S={v:S.v+1,ph,rt:S.rt,rd:S.rd,...o};t0=performance.now();for(const p of P.values()){p.ans=null;p.ms=0}pub();foot()};
+  const pub=()=>c?.connected&&c.publish('bzucak/'+code+'/s',JSON.stringify({...S,full:P.size>=8,k:[...kicked],p:list().map(p=>({id:p.id,n:p.n,c:p.c,s:p.s,v:p.v}))}));
+  const set=(ph,o={})=>{S={v:S.v+1,ph,rt:S.rt,rd:S.rd,tp:S.tp,...o};t0=performance.now();for(const p of P.values()){p.ans=null;p.ms=0}pub();foot()};
   setInterval(()=>{pub();foot()},2000);
 
   // zvuk
@@ -189,13 +211,13 @@ function tv(){
   try{speechSynthesis.getVoices()}catch{}
 
   // vstup z mobilu, klávesnice i USB ovladačů Buzz
-  function add(id,n,src){if(kicked.has(id)||P.size>=8)return;const used=list().map(p=>p.c);P.set(id,{id,n,src,c:PC.findIndex((_,i)=>!used.includes(i)),s:0,seen:Date.now(),ans:null,ms:0,bet:50});snd.join();pub();foot();if(S.ph==='lobby')ctl()}
+  function add(id,n,src,v){const tv=list().map(p=>p.v);if(!avOk(v)||tv.includes(v))v=freeAv(tv);if(kicked.has(id)||P.size>=8)return;const used=list().map(p=>p.c);P.set(id,{id,n,src,v,c:[0,1,2,3,4,5,6,7].find(i=>!used.includes(i)),s:0,seen:Date.now(),ans:null,ms:0,bet:50});snd.join();pub();foot();if(S.ph==='lobby')ctl()}
   function press(id,t,i,ms,v){const p=P.get(id);if(!p||v!==undefined&&v!==S.v)return;const el=performance.now()-t0;ms=Number.isFinite(ms)?Math.min(el,Math.max(el-700,ms)):el;
     if(t==='b'){if(S.ph==='buzz'&&!S.lock.includes(id)&&!bz.some(x=>x.id===id))bz.push({id,ms,w:performance.now()});return}
     if(!(Number.isInteger(i)&&i>=0&&i<4)||p.ans!==null)return;
-    if(S.ph==='open'||S.ph==='bet'||S.ph==='banswer'&&S.who===id&&!S.out.includes(i)){p.ans=i;p.ms=ms;snd.lock();foot()}}
+    if(S.ph==='open'||S.ph==='bet'||S.ph==='pick'&&S.who===id&&i<S.a.length||S.ph==='banswer'&&S.who===id&&!S.out.includes(i)){p.ans=i;p.ms=ms;snd.lock();foot()}}
   function onMsg(m){let o;try{o=JSON.parse(m)}catch{return}if(!o||typeof o.id!=='string'||!/^[a-z0-9]{10}$/.test(o.id))return;const p=P.get(o.id);if(p)p.seen=Date.now();
-    if(o.t==='hi'){const n=String(o.n||'').trim().slice(0,12);if(!n)return;if(!p)add(o.id,n,'m');else if(p.n!==n)p.n=n;pub()}
+    if(o.t==='hi'){const n=String(o.n||'').trim().slice(0,12);if(!n)return;if(!p)add(o.id,n,'m',o.a);else{p.n=n;if(p.v!==o.a&&avOk(o.a)&&!list().some(x=>x.v===o.a)){p.v=o.a;foot()}}pub()}
     else if(o.t==='a'||o.t==='b')press(o.id,o.t,o.i,o.ms,o.v)}
   addEventListener('keydown',e=>{if(e.repeat)return;if(P.has('kb')&&S.ph!=='lobby'){if(e.code==='Space'){e.preventDefault();return press('kb','b')}const m=e.code.match(/^(?:Digit|Numpad)([1-4])$/);if(m)return press('kb','a',m[1]-1)}
     if(running&&e.key==='ArrowRight')skip=true;if(running&&e.key.toLowerCase()==='p'){paused=!paused;bar()}});
@@ -225,17 +247,25 @@ function tv(){
   const wait=(ms,until,tick)=>new Promise(r=>{let left=ms,l=performance.now();skip=false;const h=setInterval(()=>{const n=performance.now();if(!paused)left-=n-l;l=n;tick?.(Math.max(0,left));if(left<=0||skip||until?.()){clearInterval(h);skip=false;r(left>0)}},40)});
   function timer(){let s=99;return l=>{const i=$('.tm i');if(i)i.style.width=100*l/timer.max+'%';const k=Math.ceil(l/1000);if(k<s&&k<=4&&k>0)snd.tick();s=k}}
   function show(q,o={}){st.innerHTML=`<div class="meta"><span>${esc(S.rt)}</span><span>${esc(q.c)}</span></div><h2 class="q">${esc(q.q)}</h2><div class="ans" style="${o.hide?'visibility:hidden':''}">${q.a.map((x,i)=>`<div class="a c${i} ${o.r===i?'yes':''} ${o.r!==undefined&&o.r!==i||o.out?.includes(i)?'no':''}"><span class="k">${'ABCD'[i]}</span>${esc(x)}</div>`).join('')}</div><div class="tm" style="${o.t?'':'visibility:hidden'}"><i></i></div><p class="msg">${o.m||''}</p>`}
-  function pick(n){const L={mix:[1,2],kids:[1],adult:[2,3]}[cfg.lvl];let used=new Set(store.get('bz-used')||[]);const all=QS.filter(q=>L.includes(q[0]));let f=all.filter(q=>!used.has(q[2]));if(f.length<n){all.forEach(q=>used.delete(q[2]));f=all}
-    const r=shuffle(f).slice(0,n);r.forEach(q=>used.add(q[2]));store.set('bz-used',[...used]);return r.map(q=>{const a=shuffle(q.slice(3));return{c:q[1],q:q[2],a,r:a.indexOf(q[3])}})}
+  const pool=tp=>{const L={mix:[1,2],kids:[1],adult:[2,3]}[cfg.lvl];return QS.filter(q=>L.includes(q[0])&&!gone.has(q[2])&&(!tp||TOPICS[tp].includes(q[1])))};
+  // nejdřív otázky, které tu ještě nebyly, pak teprve ty starší; v jedné hře se nic neopakuje
+  function pick(n,tp){const used=new Set(store.get('bz-used')||[]),all=pool(tp),f=all.filter(q=>!used.has(q[2])),old=shuffle(all.filter(q=>used.has(q[2])));if(f.length<n)all.forEach(q=>used.delete(q[2]));
+    const r=[...shuffle(f),...old].slice(0,n);if(r.length<n)r.push(...shuffle(pool().filter(q=>!r.includes(q))).slice(0,n-r.length));r.forEach(q=>{used.add(q[2]);gone.add(q[2])});store.set('bz-used',[...used]);return r.map(q=>{const a=shuffle(q.slice(3));return{c:q[1],q:q[2],a,r:a.indexOf(q[3])}})}
+  // téma vybírá, kdo v kole získal nejvíc; při shodě ten, kdo je celkově níž
+  async function topic(nx){let l=Object.keys(TOPICS).filter(t=>pool(t).length>=cfg.n);const nw=l.filter(t=>!played.has(t));if(nw.length>=2)l=nw;const a=shuffle(l).slice(0,4);if(!a.length)return'';
+    const w=shuffle(online()).sort((x,y)=>(y.s-(y.s0||0))-(x.s-(x.s0||0))||x.s-y.s)[0];let i=Math.floor(Math.random()*a.length);
+    if(w&&a.length>1){set('pick',{who:w.id,a,nx});const dr=r=>{st.innerHTML=`<div class="say">${full(w.v)}<h2 class="q">${esc(w.n)} vybírá téma</h2></div><div class="ans">${a.map((x,k)=>`<div class="a c${k} ${r===k?'yes':r!==undefined?'no':''}"><span class="k">${'ABCD'[k]}</span>${x}</div>`).join('')}</div><div class="tm" style="${r===undefined?'':'visibility:hidden'}"><i></i></div>`};
+      dr();say(w.n+' vybírá téma.');timer.max=12000;await wait(12000,()=>w.ans!==null||!P.has(w.id),timer());if(w.ans!==null)i=w.ans;dr(i);await wait(1500)}
+    played.add(a[i]);return a[i]}
 
-  async function play(){if(running||!P.size)return;running=true;paused=false;for(const p of P.values())p.s=0;const qs=pick(cfg.n*ROUNDS.length);bar();
-    for(const R of ROUNDS){S.rt=R.t;S.rd=R.d;set('intro');st.innerHTML=`<div class="say">${R.k==='buzz'?dot:''}<h2>${R.t}</h2><p class="lead">${R.d}</p></div>`;snd.roll();setTimeout(snd.intro,1000);say(R.t+'. '+R.d);await wait(7500);
+  async function play(){if(running||!P.size)return;running=true;paused=false;gone=new Set();played=new Set();S.tp='';for(const p of P.values())p.s=0;bar();let tp='';
+    for(const R of ROUNDS){S.rt=R.t;S.rd=R.d;S.tp=tp;const qs=pick(cfg.n,tp);for(const p of P.values())p.s0=p.s;set('intro');st.innerHTML=`<div class="say">${R.k==='buzz'?dot:''}<h2>${R.t}</h2>${tp?`<p class="tp">Téma: ${tp}</p>`:''}<p class="lead">${R.d}</p></div>`;snd.roll();setTimeout(snd.intro,1000);say(R.t+'. '+(tp?'Téma: '+tp+'. ':'')+R.d);await wait(7500);
       for(let i=0;i<cfg.n;i++)await (R.k==='buzz'?buzzQ:normQ)(qs.shift(),R.k);
-      if(R.k!=='final'){set('score');board('Průběžné pořadí');await wait(5500)}}
+      if(R.k!=='final'){set('score');board('Průběžné pořadí');await wait(5500);tp=await topic(ROUNDS[ROUNDS.indexOf(R)+1].t)}}
     const w=board('Konec hry',true);set('end');running=false;paused=false;bar();snd.win();say(w.length>1?'Je to remíza!':'Vyhrává '+w[0].n+'!')}
   const sorted=()=>list().sort((a,b)=>b.s-a.s);
-  function board(t,end){const l=sorted(),w=l.filter(p=>p.s===l[0].s);st.innerHTML=`<div class="say"><h2>${end?(w.length>1?'Remíza!':'Vyhrává '+esc(w[0].n)+'!'):t}</h2></div><div class="sb">${l.map(p=>`<div><span class="r">${1+l.filter(x=>x.s>p.s).length}.</span>${av(p)}<span class="n">${esc(p.n)}</span><span>${p.s}</span></div>`).join('')}</div>${end?'<p style="text-align:center"><button class="go" id="ag">Hrát znovu</button></p>':''}`;
-    if(end)$('#ag').onclick=()=>{for(const p of P.values())p.s=0;S.rt=S.rd='';set('lobby');lobby()};return w}
+  function board(t,end){const l=sorted(),w=l.filter(p=>p.s===l[0].s);st.innerHTML=`<div class="say">${end?`<div class="wins">${w.slice(0,4).map(p=>full(p.v)).join('')}</div>`:''}<h2>${end?(w.length>1?'Remíza!':'Vyhrává '+esc(w[0].n)+'!'):t}</h2></div><div class="sb">${l.map(p=>`<div><span class="r">${1+l.filter(x=>x.s>p.s).length}.</span>${av(p)}<span class="n">${esc(p.n)}</span><span>${p.s}</span></div>`).join('')}</div>${end?'<p style="text-align:center"><button class="go" id="ag">Hrát znovu</button></p>':''}`;
+    if(end)$('#ag').onclick=()=>{for(const p of P.values())p.s=0;S.rt=S.rd=S.tp='';set('lobby');lobby()};return w}
   const everyone=()=>{const o=online();return o.length>0&&o.every(p=>p.ans!==null)};
   const readMs=q=>1200+q.q.length*45;
   async function reveal(q,d,ok){for(const p of P.values()){const n=Math.max(0,p.s+(d[p.id]||0));d[p.id]=n-p.s;p.s=n}
