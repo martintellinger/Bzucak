@@ -79,7 +79,7 @@ body.hot{background:#e5203a}body.hot #tv,body.hot #ph{color:#fff;--soft:#fff;--b
 .bombs{width:clamp(80px,13vh,160px);height:auto;flex:none;animation:tick .5s ease-in-out infinite alternate}.spark{animation:spark .18s infinite alternate}@keyframes tick{from{transform:rotate(-5deg)}to{transform:rotate(5deg) scale(1.05)}}@keyframes spark{to{opacity:.45;r:6px}}
 .votes{display:flex;justify-content:center;align-items:flex-end;flex-wrap:wrap;gap:2vh 3vw}.votes div{display:grid;justify-items:center;gap:.6vh;font-size:clamp(18px,1.6vw,28px);opacity:.6}.votes b{font-weight:500}.votes span{color:var(--soft)}.votes .full{width:clamp(70px,12vh,140px)}
 .votes .win{opacity:1;font-size:clamp(24px,2.4vw,42px)}.votes .win .full{width:clamp(110px,21vh,260px)}
-@media(max-height:800px) and (min-width:801px){.opt{min-height:54px}.set{margin-top:2.4vh}.act{margin-top:2vh}.lobby .lead{margin-top:.6vh}}
+@media(max-height:800px) and (min-width:801px){.say:has(.wins){gap:.8vh}.say:has(.wins) h2{font-size:56px}.say .wins .full{width:96px}.opt{min-height:54px}.set{margin-top:2.4vh}.act{margin-top:2vh}.lobby .lead{margin-top:.6vh}}
 .heist{display:flex;justify-content:center;gap:10vw}.heist div{display:grid;justify-items:center;gap:1.2vh;font-size:clamp(22px,2vw,36px)}.heist .full{width:clamp(150px,30vh,340px)}
 .heist b{font-weight:500}.heist i{font:500 clamp(32px,3.6vw,64px)/1 var(--head);color:var(--bad)}.heist i.up{color:var(--okt)}
 .fin{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;width:min(1280px,100%);margin:0 auto;align-items:start}
