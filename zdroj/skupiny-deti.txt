@@ -1,0 +1,20 @@
+@0|Angličtina|Co znamená anglicky „{}“?
+cat=Kočka;horse=Kůň;bird=Pták;fish=Ryba;house=Dům;tree=Strom;school=Škola;book=Kniha;milk=Mléko;bread=Chleba;water=Voda;sun=Slunce;moon=Měsíc;car=Auto;ball=Míč;window=Okno;chair=Židle;shoe=Bota;hand=Ruka;flower=Květina
+@0|Angličtina|Jak se anglicky řekne „{}“?
+červená=Red;modrá=Blue;zelená=Green;černá=Black;bílá=White;růžová=Pink;hnědá=Brown;oranžová=Orange
+@0|Čísla|Kolik je {}?
+6 × 7=42;8 × 4=32;9 × 3=27;7 × 5=35;6 × 6=36;8 × 8=64;9 × 9=81;7 × 7=49;48 + 26=74;90 − 45=45;72 : 8=9;56 : 7=8;63 : 9=7;35 + 35=70;81 − 19=62;5 × 12=60;4 × 25=100;30 : 5=6;17 + 16=33;50 − 28=22
+@0|Zvířata|Které zvíře dělá „{}“?
+mňau=Kočka;haf haf=Pes;bú=Kráva;bé=Ovce;kykyryký=Kohout;kvák kvák=Žába;chro chro=Prase;íá íá=Osel;bzzz=Včela;sss=Had
+@0|Zvířata|Kde má domov {}?
+pes na zahradě=V boudě;včela=V úlu;kůň=Ve stáji;kráva=V kravíně;slepice=V kurníku;liška=V noře;mravenec=V mraveništi;medvěd=V brlohu;pavouk=V pavučině;hlemýžď=V ulitě
+@0|Zvířata|Čí mládě je {}?
+kotě=Kočky;štěně=Psa;kůzle=Kozy;kuře=Slepice;house=Husy;kolouch=Jelena;slůně=Slona;lvíče=Lva;káčátko=Kachny;vlče=Vlka;medvídě=Medvěda
+@0|Slova|Jaký je opak slova {}?
+velký=Malý;teplý=Studený;rychlý=Pomalý;vysoký=Nízký;světlý=Tmavý;starý=Mladý;mokrý=Suchý;těžký=Lehký;tvrdý=Měkký;veselý=Smutný;plný=Prázdný;hlučný=Tichý;dlouhý=Krátký;široký=Úzký
+@0|Tělo|Čím člověk {}?
+vidí=Očima;slyší=Ušima;čichá=Nosem;žvýká=Zuby;kope do míče=Nohou;píše=Rukou
+@0|Svět|Hlavní město: {}?
+Slovensko=Bratislava;Polsko=Varšava;Německo=Berlín;Francie=Paříž;Itálie=Řím;Rakousko=Vídeň;Velká Británie=Londýn;Španělsko=Madrid;Řecko=Atény;Maďarsko=Budapešť
+@0|Slova|Kdo {}?
+peče chleba=Pekař;léčí zvířata=Veterinář;staví zdi=Zedník;hasí požáry=Hasič;stříhá vlasy=Kadeřník;opravuje auta=Automechanik;vaří v restauraci=Kuchař;učí děti ve škole=Učitel;nosí dopisy=Pošťák;opravuje zuby=Zubař;šije šaty=Krejčí;vyrábí skříně ze dřeva=Truhlář;prodává léky=Lékárník;řídí letadlo=Pilot;řídí vlak=Strojvedoucí

@@ -1,0 +1,82 @@
+0|Příroda|Které roční období je nejteplejší?|Léto|Zima|Jaro|Podzim
+0|Příroda|Kdy opadává listí ze stromů?|Na podzim|Na jaře|V létě|O Vánocích
+0|Příroda|Co padá z mraků, když je hodně zima?|Sníh|Písek|Listí|Prach
+0|Příroda|Z jakého stromu jsou kaštany?|Z jírovce|Z dubu|Z břízy|Ze smrku
+0|Příroda|Který strom má bílou kůru?|Bříza|Dub|Smrk|Lípa
+0|Příroda|Co slyšíme po blesku?|Hrom|Zvonek|Ozvěnu|Písničku
+0|Příroda|Jak se říká vodě padající ze skály?|Vodopád|Rybník|Potok|Pramen
+0|Příroda|Z čeho vyroste slunečnice?|Ze semínka|Z kamínku|Z vajíčka|Z peříčka
+0|Příroda|Jaká je zralá borůvka?|Modrá|Červená|Žlutá|Bílá
+0|Příroda|Co má růže na stonku?|Trny|Šupiny|Peří|Kuličky
+0|Zvířata|Které zvíře dává mléko?|Kráva|Slepice|Had|Žába
+0|Zvířata|Které zvíře má chobot?|Slon|Žirafa|Lev|Zebra
+0|Zvířata|Které zvíře má černobílé pruhy?|Zebra|Tygr|Žirafa|Leopard
+0|Zvířata|Co snáší slepice?|Vejce|Mléko|Med|Vlnu
+0|Zvířata|Z čeho stříháme vlnu?|Z ovce|Z krávy|Z prasete|Z koně
+0|Zvířata|Které zvíře spí v zimě v noře nebo v listí?|Ježek|Kočka|Pes|Kůň
+0|Zvířata|Kdo v noci houká?|Sova|Vrabec|Slepice|Labuť
+0|Zvířata|Které zvíře se pověsí hlavou dolů, když spí?|Netopýr|Ježek|Zajíc|Krtek
+0|Zvířata|Který brouk má červená křídla s černými tečkami?|Beruška|Roháč|Chroust|Světluška
+0|Zvířata|Které zvíře kope chodby a dělá hromádky hlíny?|Krtek|Veverka|Zajíc|Srna
+0|Zvířata|Čím dýchá ryba?|Žábrami|Plícemi|Ploutvemi|Šupinami
+0|Zvířata|Co má velbloud na zádech?|Hrb|Krunýř|Bodliny|Křídla
+0|Zvířata|Kolik nohou má pes?|4|2|6|8
+0|Zvířata|Které zvíře si dělá zásoby oříšků?|Veverka|Liška|Vlk|Jelen
+0|Zvířata|Čím je tělo ptáka pokryté?|Peřím|Šupinami|Vlnou|Bodlinami
+0|Vesmír|Na které planetě žijeme?|Na Zemi|Na Marsu|Na Venuši|Na Jupiteru
+0|Vesmír|Kdy je na obloze nejlíp vidět Měsíc?|V noci|V poledne|Při bouřce|Při dešti
+0|Vesmír|Jak se jmenuje oblek pro člověka ve vesmíru?|Skafandr|Kombinéza|Pláštěnka|Brnění
+0|Čísla|Kolik dní má týden?|7|5|10|12
+0|Čísla|Který den je po pátku?|Sobota|Neděle|Čtvrtek|Pondělí
+0|Čísla|Který měsíc je první v roce?|Leden|Březen|Prosinec|Září
+0|Čísla|Kolik rohů má čtverec?|4|3|5|6
+0|Čísla|Kolik kol má jízdní kolo?|2|3|4|1
+0|Čísla|Kolik vteřin má minuta?|60|100|30|24
+0|Čísla|Jak se jmenuje tvar míče?|Koule|Krychle|Kužel|Válec
+0|Čísla|Kolik stran má krychle?|6|4|8|12
+0|Čísla|Které číslo je sudé?|8|5|7|9
+0|Čísla|Které číslo je liché?|7|4|10|12
+0|Slova|Jak se jmenuje první písmeno abecedy?|A|B|Z|O
+0|Slova|Které písmeno je v abecedě poslední?|Ž|Y|X|Š
+0|Slova|Které slovo se rýmuje se slovem kočka?|Vločka|Pes|Kotě|Myš
+0|Slova|Které slovo se rýmuje se slovem les?|Pes|Strom|Houba|Kos
+0|Slova|Co píšeme na konec otázky?|Otazník|Čárku|Vykřičník|Dvojtečku
+0|Pohádky|Kolik hlav má drak, na kterého šel Honza na sedmkrát?|7|1|2|100
+0|Pohádky|Kolik bylo v pohádce prasátek, kterým foukal vlk na domečky?|3|2|5|7
+0|Pohádky|Co snědla Sněhurka?|Otrávené jablko|Perníček|Hrušku|Koláč
+0|Pohádky|Jak dlouho spala Šípková Růženka?|100 let|1 rok|Týden|10 let
+0|Pohádky|Kdo tahal řepu jako první?|Dědek|Babka|Myška|Kočka
+0|Pohádky|Co říkal Otesánek pořád dokola?|Že má hlad|Že je unavený|Že mu je zima|Že se bojí
+0|Pohádky|Které zvíře je Krteček?|Krtek|Myš|Ježek|Králík
+0|Pohádky|Jakou barvu má Šmoula?|Modrou|Zelenou|Žlutou|Fialovou
+0|Pohádky|Co má na hlavě Červená karkulka?|Čepeček|Korunu|Klobouk|Šátek s hvězdami
+0|Pohádky|V čem jela Popelka na ples?|V kočáře|V autě|Na sáňkách|V loďce
+0|Tělo|Kolik prstů máš na jedné ruce?|5|4|6|10
+0|Tělo|Kolik očí má člověk?|2|1|3|4
+0|Tělo|Čím si čistíme zuby?|Kartáčkem|Hřebenem|Houbou|Štětcem
+0|Tělo|Kde máme koleno?|Na noze|Na ruce|Na hlavě|Na zádech
+0|Jídlo|Které ovoce je dlouhé a žluté?|Banán|Jahoda|Švestka|Borůvka
+0|Jídlo|Z čeho je sýr?|Z mléka|Z mouky|Z brambor|Z ovoce
+0|Jídlo|Jakou barvu má mrkev?|Oranžovou|Modrou|Fialovou|Bílou
+0|Jídlo|Čím jíme polévku?|Lžící|Vidličkou|Nožem|Hůlkou
+0|Jídlo|Která zelenina nás při krájení rozpláče?|Cibule|Okurka|Rajče|Mrkev
+0|Jídlo|Z čeho se dělá popcorn?|Z kukuřice|Z rýže|Z brambor|Z hrachu
+0|Jídlo|Jaké jídlo jí Čech tradičně na Štědrý den?|Kapra|Pizzu|Hamburger|Špagety
+0|Doprava|Kde jezdí metro většinou?|Pod zemí|Po vodě|Ve vzduchu|Po poli
+0|Doprava|Na jakou barvu semaforu můžeš jít?|Na zelenou|Na červenou|Na modrou|Na bílou
+0|Doprava|Co si dáš na hlavu, když jedeš na kole?|Helmu|Klobouk|Čelenku|Korunu
+0|Doprava|Na jaké číslo voláš policii?|158|150|155|111
+0|Doprava|Co jezdí po kolejích?|Vlak|Autobus|Letadlo|Loď
+0|Sport|Do čeho se hází míč v basketbalu?|Do koše|Do brány|Do sítě na ryby|Do jamky
+0|Sport|Na čem se jezdí po sněhu z kopce?|Na lyžích|Na bruslích|Na veslech|Na koloběžce
+0|Sport|Co potřebuješ na tenis?|Raketu|Hokejku|Pádlo|Pálku na baseball
+0|Sport|Jakou medaili dostane vítěz?|Zlatou|Stříbrnou|Bronzovou|Dřevěnou
+0|Hry|Jaký tvar má hrací kostka?|Krychle|Koule|Jehlan|Válec
+0|Hry|Co porazí nůžky ve hře kámen, nůžky, papír?|Kámen|Papír|Nůžky|Nic
+0|Hry|Kolik figurek má každý hráč v Člověče, nezlob se?|4|2|6|8
+0|Česko|Kdo nosí v Česku dárky na Vánoce?|Ježíšek|Santa Claus|Děda Mráz|Zajíček
+0|Česko|Kdo chodí 5. prosince s čertem a andělem?|Mikuláš|Ježíšek|Král|Vodník
+0|Česko|Jak se jmenuje pták na znaku Moravy?|Orlice|Sova|Čáp|Holubice
+0|Svět|Kde je víc vody než pevniny?|Na Zemi|Na Měsíci|Na poušti|Na Marsu
+0|Svět|Co je hodně na poušti?|Písku|Vody|Stromů|Sněhu
+0|Svět|Na kterém kontinentu leží Česko?|V Evropě|V Asii|V Africe|V Austrálii
