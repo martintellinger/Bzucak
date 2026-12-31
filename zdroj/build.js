@@ -9,6 +9,6 @@ const qs=rows.map((l,i)=>{const p=l.split('|');if(p.length!==7||new Set(p.slice(
 const s=new Set();for(const q of qs){if(s.has(q[2]))throw Error('duplicita: '+q[2]);s.add(q[2])}
 const lib=f=>fs.readFileSync(f,'utf8').replace(/<\/script/gi,'<\\/script');
 let h=fs.readFileSync('src.html','utf8');
-h=h.replace('/*MQTT*/',()=>lib('node_modules/mqtt/dist/mqtt.min.js')).replace('/*QR*/',()=>lib('node_modules/qrcode-generator/qrcode.js')).replace('/*QS*/[]',()=>JSON.stringify(qs).replace(/</g,'\\u003c'));
+h=h.replace('/*MQTT*/',()=>lib('node_modules/mqtt/dist/mqtt.min.js')).replace('/*QR*/',()=>lib('node_modules/qrcode-generator/qrcode.js')).replace('/*PICS*/[]',()=>JSON.stringify(JSON.parse(fs.readFileSync('obrazky.json','utf8')))).replace('/*QS*/[]',()=>JSON.stringify(qs).replace(/</g,'\\u003c'));
 fs.writeFileSync('out/index.html',h);fs.writeFileSync('all.txt',qs.map(q=>q.join('|')).join('\n'));
 console.log('celkem',qs.length,'úrovně',[1,2,3].map(l=>qs.filter(q=>q[0]===l).length),'nejdelší',Math.max(...qs.map(q=>q[2].length)));
