@@ -104,10 +104,10 @@
 1|Tělo|Čím je spojená hlava s tělem?|Krkem|Loktem|Kolenem|Kotníkem
 1|Osobnosti|Kdo je slavný český hokejista s číslem 68?|Jaromír Jágr|Dominik Hašek|Martin Ručinský|Patrik Eliáš
 1|Osobnosti|Kdo vyhrál na jedné olympiádě na lyžích i na snowboardu?|Ester Ledecká|Eva Samková|Šárka Strachová|Martina Sáblíková
-1|Osobnosti|Komu se říkalo Božský Kája?|Karlu Gottovi|Karlu Krylovi|Karlu Černochovi|Karlu Čapkovi
+2|Osobnosti|Komu se říkalo Božský Kája?|Karlu Gottovi|Karlu Krylovi|Karlu Černochovi|Karlu Čapkovi
 1|Osobnosti|Kdo vymyslel Mickey Mouse?|Walt Disney|Stan Lee|Zdeněk Miler|George Lucas
 1|Osobnosti|Kdo nakreslil Krtečka?|Zdeněk Miler|Josef Lada|Adolf Born|Walt Disney
-1|Osobnosti|Který mořeplavec doplul roku 1492 do Ameriky?|Kryštof Kolumbus|Marco Polo|James Cook|Vasco da Gama
+2|Osobnosti|Který mořeplavec doplul roku 1492 do Ameriky?|Kryštof Kolumbus|Marco Polo|James Cook|Vasco da Gama
 2|Osobnosti|Která egyptská královna je spojená s Caesarem a Antoniem?|Kleopatra|Nefertiti|Hatšepsut|Nefertari
 2|Osobnosti|Čí výprava jako první obeplula svět?|Magalhãesova|Kolumbova|Cookova|Drakeova
 2|Osobnosti|Kdo jako první dosáhl jižního pólu?|Roald Amundsen|Robert Scott|Ernest Shackleton|James Cook
@@ -117,10 +117,10 @@
 2|Osobnosti|Kteří Češi projeli kus světa v Tatře 87?|Hanzelka a Zikmund|Voskovec a Werich|Laurin a Klement|Smoljak a Svěrák
 2|Osobnosti|Který český cestovatel zkoumal jih Afriky?|Emil Holub|Miroslav Zikmund|Jan Welzl|Jára Cimrman
 2|Osobnosti|Který Čech patří k nejlepším lezcům světa?|Adam Ondra|Roman Šebrle|Jakub Vágner|Lukáš Krpálek
-1|Osobnosti|Který vynálezce je spojený se žárovkou a fonografem?|Thomas Alva Edison|Nikola Tesla|James Watt|Alfred Nobel
+2|Osobnosti|Který vynálezce je spojený se žárovkou a fonografem?|Thomas Alva Edison|Nikola Tesla|James Watt|Alfred Nobel
 1|Osobnosti|Po kterém vynálezci se jmenuje známá značka elektromobilů?|Po Teslovi|Po Edisonovi|Po Wattovi|Po Voltovi
 2|Osobnosti|Kdo je spojený s vynálezem telefonu?|Alexander Graham Bell|Guglielmo Marconi|Samuel Morse|James Watt
-1|Osobnosti|Komu podle legendy spadlo na hlavu jablko?|Isaacu Newtonovi|Albertu Einsteinovi|Galileu Galileimu|Mikuláši Koperníkovi
+2|Osobnosti|Komu podle legendy spadlo na hlavu jablko?|Isaacu Newtonovi|Albertu Einsteinovi|Galileu Galileimu|Mikuláši Koperníkovi
 2|Osobnosti|Kdo popsal vývoj druhů přírodním výběrem?|Charles Darwin|Gregor Mendel|Louis Pasteur|Isaac Newton
 2|Osobnosti|Která žena získala Nobelovu cenu za fyziku i chemii?|Marie Curie-Skłodowska|Jane Goodallová|Ada Lovelace|Matka Tereza
 2|Osobnosti|Která žena se proslavila výzkumem šimpanzů?|Jane Goodallová|Marie Curie-Skłodowska|Amelia Earhartová|Frida Kahlo
@@ -135,7 +135,7 @@
 2|Osobnosti|Která dívka vedla francouzské vojsko a skončila na hranici?|Johanka z Arku|Marie Antoinetta|Edith Piaf|Coco Chanel
 2|Osobnosti|Která princezna z Walesu zahynula roku 1997 v Paříži?|Diana|Kate|Anna|Grace
 2|Osobnosti|Kdo vedl Británii po většinu druhé světové války?|Winston Churchill|Neville Chamberlain|Margaret Thatcherová|Tony Blair
-1|Osobnosti|Který francouzský císař prohrál u Waterloo?|Napoleon Bonaparte|Ludvík XIV.|Karel Veliký|Julius Caesar
+2|Osobnosti|Který francouzský císař prohrál u Waterloo?|Napoleon Bonaparte|Ludvík XIV.|Karel Veliký|Julius Caesar
 2|Osobnosti|Který americký prezident byl zastřelen roku 1963 v Dallasu?|John F. Kennedy|Abraham Lincoln|Ronald Reagan|Richard Nixon
 2|Osobnosti|Která gymnastka má sedm zlatých olympijských medailí?|Věra Čáslavská|Dana Zátopková|Jarmila Kratochvílová|Barbora Špotáková
 1|Osobnosti|Který fotbalista vyhrál s Argentinou mistrovství světa 2022?|Lionel Messi|Cristiano Ronaldo|Neymar|Kylian Mbappé
@@ -143,7 +143,7 @@
 2|Osobnosti|Který tenista vyhrál čtrnáctkrát Roland Garros?|Rafael Nadal|Roger Federer|Novak Djoković|Ivan Lendl
 2|Osobnosti|Která Češka vyhrála Wimbledon v letech 2011 a 2014?|Petra Kvitová|Karolína Plíšková|Barbora Krejčíková|Markéta Vondroušová
 2|Osobnosti|Která tenistka narozená v Praze vyhrála Wimbledon devětkrát?|Martina Navrátilová|Hana Mandlíková|Jana Novotná|Petra Kvitová
-1|Osobnosti|Který basketbalista proslavil číslo 23 v Chicago Bulls?|Michael Jordan|Kobe Bryant|Shaquille O'Neal|Stephen Curry
+2|Osobnosti|Který basketbalista proslavil číslo 23 v Chicago Bulls?|Michael Jordan|Kobe Bryant|Shaquille O'Neal|Stephen Curry
 2|Osobnosti|Který Němec je sedminásobný mistr světa formule 1?|Michael Schumacher|Sebastian Vettel|Nico Rosberg|Ralf Schumacher
 2|Osobnosti|Který boxer se dřív jmenoval Cassius Clay?|Muhammad Ali|Mike Tyson|Joe Frazier|George Foreman
 2|Osobnosti|Která rychlobruslařka má tři olympijská zlata?|Martina Sáblíková|Kateřina Neumannová|Ester Ledecká|Eva Samková
@@ -152,22 +152,22 @@
 2|Osobnosti|Který umělec maluje v noci po zdech a tají svou totožnost?|Banksy|Andy Warhol|David Černý|Keith Haring
 2|Osobnosti|Kdo vytvořil miminka na Žižkovské věži?|David Černý|Olbram Zoubek|Josef Václav Myslbek|Alfons Mucha
 2|Osobnosti|Která herečka se narodila jako Norma Jeane?|Marilyn Monroe|Audrey Hepburnová|Elizabeth Taylorová|Grace Kellyová
-1|Osobnosti|Který komik nosil buřinku, hůlku a malý knírek?|Charlie Chaplin|Buster Keaton|Vlasta Burian|Mr. Bean
+2|Osobnosti|Který komik nosil buřinku, hůlku a malý knírek?|Charlie Chaplin|Buster Keaton|Vlasta Burian|Mr. Bean
 2|Osobnosti|Kdo tvořil slavnou dvojici s Janem Werichem?|Jiří Voskovec|Jaroslav Ježek|Vlasta Burian|Jiří Suchý
 2|Osobnosti|Kterému herci se říkalo král komiků?|Vlastovi Burianovi|Oldřichu Novému|Janu Werichovi|Jaroslavu Marvanovi
-1|Osobnosti|Kdo zpívá Shake It Off?|Taylor Swift|Katy Perry|Ariana Grande|Rihanna
-1|Osobnosti|Kdo je nazýván králem rokenrolu?|Elvis Presley|Michael Jackson|Freddie Mercury|John Lennon
+2|Osobnosti|Kdo zpívá Shake It Off?|Taylor Swift|Katy Perry|Ariana Grande|Rihanna
+2|Osobnosti|Kdo je nazýván králem rokenrolu?|Elvis Presley|Michael Jackson|Freddie Mercury|John Lennon
 2|Osobnosti|Který skladatel psal symfonie, i když ztrácel sluch?|Ludwig van Beethoven|Antonio Vivaldi|Johann Strauss|Fryderyk Chopin
 2|Osobnosti|Který skladatel koncertoval po Evropě už jako malý chlapec?|W. A. Mozart|Leoš Janáček|Antonín Dvořák|Antonio Vivaldi
-1|Osobnosti|Kdo založil slavnou obuvnickou firmu ve Zlíně?|Tomáš Baťa|Emil Škoda|Václav Klement|Emil Kolben
-1|Osobnosti|Kdo založil firmu SpaceX?|Elon Musk|Jeff Bezos|Bill Gates|Mark Zuckerberg
+2|Osobnosti|Kdo založil slavnou obuvnickou firmu ve Zlíně?|Tomáš Baťa|Emil Škoda|Václav Klement|Emil Kolben
+2|Osobnosti|Kdo založil firmu SpaceX?|Elon Musk|Jeff Bezos|Bill Gates|Mark Zuckerberg
 2|Osobnosti|Kdo založil Amazon?|Jeff Bezos|Elon Musk|Steve Jobs|Larry Page
-1|Osobnosti|Komu se říká učitel národů?|Janu Amosi Komenskému|Janu Husovi|Karlu Čapkovi|Aloisi Jiráskovi
-1|Osobnosti|Kdo byl upálen v Kostnici roku 1415?|Jan Hus|Jan Žižka|Jan Nepomucký|Jan Lucemburský
-1|Osobnosti|Který husitský vojevůdce nosil pásku přes oko?|Jan Žižka|Prokop Holý|Jan Želivský|Jiří z Poděbrad
+2|Osobnosti|Komu se říká učitel národů?|Janu Amosi Komenskému|Janu Husovi|Karlu Čapkovi|Aloisi Jiráskovi
+2|Osobnosti|Kdo byl upálen v Kostnici roku 1415?|Jan Hus|Jan Žižka|Jan Nepomucký|Jan Lucemburský
+2|Osobnosti|Který husitský vojevůdce nosil pásku přes oko?|Jan Žižka|Prokop Holý|Jan Želivský|Jiří z Poděbrad
 2|Osobnosti|Která panovnice zavedla povinnou školní docházku?|Marie Terezie|Alžběta I.|Marie Antoinetta|Kateřina Veliká
 3|Osobnosti|Který český král navrhoval mírovou unii panovníků?|Jiří z Poděbrad|Václav IV.|Rudolf II.|Karel IV.
-1|Osobnosti|Který český prezident byl zároveň dramatikem?|Václav Havel|Václav Klaus|Miloš Zeman|Petr Pavel
+2|Osobnosti|Který český prezident byl zároveň dramatikem?|Václav Havel|Václav Klaus|Miloš Zeman|Petr Pavel
 2|Osobnosti|Který rybář z televize loví obří ryby po celém světě?|Jakub Vágner|Radek Jaroš|Adam Ondra|Zdeněk Pohlreich
 2|Osobnosti|Který kuchař v pořadu Ano, šéfe! napravoval restaurace?|Zdeněk Pohlreich|Roman Vaněk|Jiří Babica|Ladislav Hruška
 1|Seriály|Jak se jmenuje chlapec, který velí Tlapkové patrole?|Ryder|Chase|Marshall|Rocky
@@ -192,7 +192,7 @@
 2|Seriály|Která herečka hrála Daenerys ve Hře o trůny?|Emilia Clarke|Emma Watson|Sophie Turner|Lena Headey
 2|Seriály|O co se opírá doktor House?|O hůl|O berle|O deštník|O sestru
 2|Seriály|Kdo hrál doktora House?|Hugh Laurie|George Clooney|Patrick Dempsey|Rowan Atkinson
-1|Seriály|Ve kterém městě žijí Přátelé?|V New Yorku|V Los Angeles|V Chicagu|V Bostonu
+2|Seriály|Ve kterém městě žijí Přátelé?|V New Yorku|V Los Angeles|V Chicagu|V Bostonu
 2|Seriály|Jaké povolání má Ross z Přátel?|Paleontolog|Kuchař|Herec|Zubař
 2|Seriály|Jak se jmenuje Sheldonův spolubydlící v Teorii velkého třesku?|Leonard|Howard|Rajesh|Stuart
 2|Seriály|Který detektiv nosí pomačkaný baloňák a má ještě jednu otázku?|Columbo|Hercule Poirot|Kojak|Sherlock Holmes
@@ -213,7 +213,7 @@
 2|Seriály|Jak se jmenuje zlý čaroděj v seriálu Arabela?|Rumburak|Vigo|Rumcajs|Gargamel
 2|Seriály|Kdo hrál Rumburaka?|Jiří Lábus|Oldřich Kaiser|Bolek Polívka|Josef Dvořák
 2|Seriály|Jak se jmenuje dívka z vesmíru v seriálu Spadla z oblakov?|Majka|Arabela|Saxana|Libuše
-1|Seriály|Na co si poklepe Pan Tau, když chce čarovat?|Na buřinku|Na nos|Na kufr|Na boty
+2|Seriály|Na co si poklepe Pan Tau, když chce čarovat?|Na buřinku|Na nos|Na kufr|Na boty
 2|Seriály|Kdo hrál Pana Tau?|Otto Šimánek|Jan Werich|Vladimír Menšík|Jiří Sovák
 2|Seriály|Kdo hrál doktora Štrosmajera v Nemocnici na kraji města?|Miloš Kopecký|Josef Abrhám|Josef Vinklář|Jiří Sovák
 2|Seriály|Které slovo dokončí hlášku: „Kdyby hloupost nadnášela, budete se tady vznášet jako…“|Holubička|Balon|Vlaštovka|Motýlek

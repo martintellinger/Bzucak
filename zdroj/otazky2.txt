@@ -19,7 +19,7 @@
 1|Příroda|Na které straně obzoru vychází slunce?|Na východě|Na západě|Na severu|Na jihu
 1|Vesmír|Která planeta je známá výraznými prstenci?|Saturn|Mars|Venuše|Merkur
 1|Vesmír|Kolik planet má sluneční soustava?|8|7|10|12
-1|Vesmír|Jak se jmenuje první člověk ve vesmíru?|Jurij Gagarin|Neil Armstrong|Vladimír Remek|Buzz Aldrin
+2|Vesmír|Jak se jmenuje první člověk ve vesmíru?|Jurij Gagarin|Neil Armstrong|Vladimír Remek|Buzz Aldrin
 1|Čísla|Kolik je 9 × 6?|54|56|45|63
 1|Čísla|Kolik je 100 minus 37?|63|73|67|53
 1|Čísla|Kolik hodin má den a noc dohromady?|24|12|20|48
@@ -37,7 +37,7 @@
 1|Pohádky|Kdo bydlí v pařezové chaloupce?|Křemílek a Vochomůrka|Pat a Mat|Bob a Bobek|Štaflík a Špagetka
 1|Pohádky|Jak se jmenují dva kutilové, kteří vše popletou?|Pat a Mat|Bob a Bobek|Lolek a Bolek|Tom a Jerry
 1|Pohádky|Kdo je dřevěný kamarád Spejbla?|Hurvínek|Kašpárek|Pinocchio|Rákosníček
-1|Pohádky|Čím se čaruje v seriálu Arabela?|Prstenem|Hůlkou|Koštětem|Lampou
+2|Pohádky|Čím se čaruje v seriálu Arabela?|Prstenem|Hůlkou|Koštětem|Lampou
 1|Pohádky|Jak se jmenuje sněhulák v Ledovém království?|Olaf|Sven|Kristoff|Hans
 1|Pohádky|Jaké zvíře je Simba?|Lev|Tygr|Medvěd|Gepard
 1|Pohádky|Jaká ryba je Nemo?|Klaun očkatý|Kapr|Žralok|Rejnok
@@ -56,7 +56,7 @@
 1|Doprava|Na jaké číslo voláš záchranku?|155|150|158|156
 1|Doprava|Na jaké číslo voláš hasiče?|150|155|158|156
 1|Hry|Kolik polí má šachovnice?|64|48|81|100
-1|Hry|Jaký je součet teček na protilehlých stranách kostky?|7|6|8|5
+2|Hry|Jaký je součet teček na protilehlých stranách kostky?|7|6|8|5
 1|Hry|Kterým číslem se v Člověče, nezlob se nasazuje figurka?|6|1|3|5
 2|Seriály|Kdo hrál doktora Sovu v Nemocnici na kraji města?|Ladislav Chudík|Miloš Kopecký|Josef Abrhám|Josef Vinklář
 2|Seriály|Který kněz řeší zločiny v seriálu podle G. K. Chestertona?|Otec Brown|Otec Dowling|Otec Ted|Otec Ralph

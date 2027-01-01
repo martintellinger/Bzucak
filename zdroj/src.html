@@ -50,6 +50,8 @@ button.go:disabled{background:var(--fill);color:var(--soft);cursor:default}
 .seg button{background:transparent;color:var(--soft);font-size:16px;padding:6px 16px;min-height:40px}
 .seg button.on{background:var(--card);color:var(--ink);box-shadow:0 0 0 .5px rgba(0,0,0,.07),0 1px 2px rgba(0,0,0,.14)}
 @media(prefers-color-scheme:dark){.seg button.on{background:#585858}}
+.opt #rd{font-size:16px;padding:6px 18px;min-height:44px}
+.rds{width:min(560px,92vw);max-height:94vh;overflow:auto;border:0;border-radius:24px;padding:24px 28px;background:var(--card);color:var(--ink);box-shadow:var(--sh-m)}.rds::backdrop{background:rgba(0,0,0,.45)}.rds h2{font-size:28px;margin-bottom:8px}.rds .opt{min-height:50px;cursor:pointer}.rds .opt+.opt{border-top:1px solid var(--line)}.rds footer{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:14px}.rds footer button{min-height:52px;font-size:17px;padding:10px 22px}
 .sw{width:52px;height:30px;min-height:0;padding:0;position:relative;background:var(--fill2)}
 .sw::before{content:"";position:absolute;inset:-9px}
 .sw::after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
@@ -229,7 +231,7 @@ function phone(code,b){
     if(ch&&['reveal','stolen','boom','whor'].includes(s.ph)&&me()&&s.d?.[id])navigator.vibrate?.(s.ph==='boom'&&s.who===id?[700]:s.d[id]>0?[60,40,60]:250)});
   setInterval(()=>{hi();head()},4000);
   // zaostřování běží na mobilu stejně jako na televizi
-  const pblur=()=>{const i=$('#pad .pic.z img');if(!i||S.ph!=='open')return;const x=Math.max(0,S.zx-(S.pz?0:(performance.now()-rcv)/15000));i.style.filter=x>.01?`blur(${(.29*i.clientHeight*x**1.25).toFixed(1)}px)`:''};setInterval(pblur,80);
+  const pblur=()=>{const i=$('#pad .pic.z img');if(!i||S.ph!=='open')return;const x=Math.max(0,S.zx-(S.pz?0:(performance.now()-rcv)/(S.lm||15000)));i.style.filter=x>.01?`blur(${(.29*i.clientHeight*x**1.25).toFixed(1)}px)`:''};setInterval(pblur,80);
   // kdo je na tahu a nic nedělá, tomu telefon zabzučí
   setInterval(()=>{if(!S||!joined||sent!==null||!me()||nudge===S.v)return;const t=performance.now()-at,solo=['bomb','pick','steal','banswer'].includes(S.ph)&&S.who===id;if(solo&&t>4500||['open','bet','who','intro'].includes(S.ph)&&t>8000){nudge=S.v;navigator.vibrate?.([120,80,120]);if(solo)pip()}},500);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden){c.connected?hi():c.reconnect()}});
@@ -254,7 +256,7 @@ function phone(code,b){
     const pq=()=>`<h2 class="pq">${esc(S.q)}</h2>`;
     const f={
       lobby:()=>`<div class="mid">${full(m.v)}<h1>Jsi ve hře</h1><p>Čekáme na ostatní. Sleduj televizi.</p><button id="ed">Změnit postavičku</button></div>`,
-      steal:()=>S.who===id?`<p class="msg">${S.b?'Komu dáš bombu?':'Komu sebereš body?'}</p>`+hint(S.b?'Bude s ní začínat.':'Vezmeš mu až 300 bodů.')+ppl(1):S.b?mid(who(S.who)+' vybírá','Kdo dostane bombu jako první?'):mid(who(S.who)+' krade','Snad si nevybere tebe.'),
+      steal:()=>S.who===id?`<p class="msg">${S.b?'Komu dáš bombu?':'Komu sebereš body?'}</p>`+hint(S.b?'Bude s ní začínat.':`Vezmeš mu až ${S.am} bodů.`)+ppl(1):S.b?mid(who(S.who)+' vybírá','Kdo dostane bombu jako první?'):mid(who(S.who)+' krade','Snad si nevybere tebe.'),
       bpass:()=>S.who===id?fig('shake','Máš bombu!',(S.tr?'Zkouška nanečisto. ':'')+'Hned přijde otázka.'):bwait(),
       bomb:()=>S.who===id?'<p class="now">Máš bombu, odpovídej!</p>'+pq()+btn(S.a):bwait(),
       bmiss:()=>S.who===id?fig('shake','Vedle!','Správně: '+esc(S.r)+'<br>Bombu máš pořád. Přijde další otázka.'):bwait(),
@@ -270,7 +272,7 @@ function phone(code,b){
       cut:()=>`<div class="mid">${full(m.v,'dance')}${S.step?`<p>${esc(S.step)}</p>`:''}<h1>${esc(S.rt)}</h1></div>`,
       open:()=>S.img?pq()+ppic()+`<div class="two">${btn(S.a)}</div>`:pq()+(S.mel?hint('Poslouchej televizi.'):'')+btn(S.a),
       buzz:()=>S.lock.includes(id)?mid('Teď ostatní','V téhle otázce už nehraješ.'):pq()+hint('Zmáčkni, jakmile znáš odpověď.')+'<button id="buzz">BZUK!</button>',
-      banswer:()=>S.who===id?pq()+hint('Rychle, máš 8 vteřin!')+btn(S.a,i=>S.out.includes(i)):mid('Odpovídá '+esc(S.p.find(p=>p.id===S.who)?.n||''),'Když to splete, můžeš bzučet.'),
+      banswer:()=>S.who===id?pq()+hint(`Rychle, máš ${S.sec} vteřin!`)+btn(S.a,i=>S.out.includes(i)):mid('Odpovídá '+esc(S.p.find(p=>p.id===S.who)?.n||''),'Když to splete, můžeš bzučet.'),
       reveal:()=>{const d=S.d[id]||0,g=d>0||S.ok?.includes(id),b=S.bad?.includes(id);return fig(g?'jump':b?'shake':'',d>0?'Správně! +'+d:d<0?'Vedle! −'+-d:g?'Správně!':b?'Vedle':'Bez bodů','Správná odpověď: '+esc(S.a[S.r])+(S.lead===id?'<br><b>Jdeš do vedení!</b>':''),g?'up':'').replace(/<\/div>$/,S.img?ppic()+'</div>':'</div>')},
       score:()=>mid(rank()+'. místo',m.s+' bodů'),
       drum:()=>mid('A vítězem se stává…','Drž si klobouk!'),
@@ -293,16 +295,20 @@ function tv(){
     {k:'pic',t:'Co je na obrázku',d:'Obrázek uvidíš na televizi i na mobilu. Rozhoduje rychlost.'},
     {k:'mel',t:'Co to hraje',d:'Poslouchej televizi a poznej melodii. Čím dřív, tím víc bodů.'},
     {k:'bet',t:'Sázka na jistotu',d:'Každá otázka je z jiného tématu. Uvidíš téma a obtížnost a vsadíš si. Trefa sázku přidá, chyba ji vezme.'},
-    {k:'steal',t:'Okrádačka',d:'Buď nejrychlejší se správnou odpovědí a seber někomu až 300 bodů.'},
-    {k:'bomb',t:'Bomba',d:'Bomba koluje dokola. Kdo ji má, odpovídá a správnou odpovědí ji pošle dalšímu. Komu bouchne, ztrácí 300 bodů.'},
-    {k:'buzz',t:'Bzučák',d:'Kdo ví, zmáčkne červené tlačítko. Správně +300 bodů, špatně −150.'},
+    {k:'steal',t:'Okrádačka',d:'Buď nejrychlejší se správnou odpovědí a seber někomu až 300 bodů.',kd:'Buď nejrychlejší se správnou odpovědí a seber někomu až 100 bodů.'},
+    {k:'bomb',t:'Bomba',d:'Bomba koluje dokola. Kdo ji má, odpovídá a správnou odpovědí ji pošle dalšímu. Komu bouchne, ztrácí 300 bodů.',kd:'Bomba koluje dokola. Kdo ji má, odpovídá a správnou odpovědí ji pošle dalšímu. Komu bouchne, ztrácí 100 bodů.'},
+    {k:'buzz',t:'Bzučák',d:'Kdo ví, zmáčkne červené tlačítko. Správně +300 bodů, špatně −150.',kd:'Kdo ví, zmáčkne červené tlačítko. Správně +300 bodů, za chybu se nic neztrácí.'},
     {k:'final',t:'Velké finále',d:'Rozhoduje rychlost a body jsou dvojnásobné.'}];
   // témata, ze kterých vybírá vítěz kola
   const TOPICS={'Zeměpis a svět':['Zeměpis','Svět','Památky'],'Věda a vesmír':['Věda','Vesmír','Obory','Objevy'],'Historie a mýty':['Historie','Mytologie'],'Film':['Film','Český film'],'Seriály':['Seriály'],'Slavné osobnosti':['Osobnosti'],'Hudba':['Hudba','Česká hudba','Klasická hudba'],'Knihy a umění':['Knihy','Umění','Kultura'],'Zvířata':['Zvířata'],'Příroda a tělo':['Příroda','Tělo'],'Jídlo':['Jídlo'],'Sport a hry':['Sport','Hry'],'Česko':['Česko'],'Technika a auta':['Technika','Auta','Doprava','Značky'],'Pohádky':['Pohádky'],'Slova a čísla':['Slova','Čísla','Angličtina','Peníze'],'Zajímavosti':['Zajímavosti','Fobie']};
   const PQ={v:['Vlajky','Který stát má tuhle vlajku?'],m:['Obrysy států','Který stát má tenhle obrys?'],z:['Zaostřování','Co je na obrázku?']},PALL='Od každého trochu';
   const stat=()=>({ok:0,bad:0,ms:Infinity,st:0}),rec=(p,ok,ms)=>{p.ser=ok?(p.ser||0)+1:0;p.mis=ok?0:(p.mis||0)+1;if(ok){p.t.ok++;p.t.ms=Math.min(p.t.ms,ms)}else p.t.bad++};let boss=null;
   let gone=new Set(),played=new Set();
-  const cfg={g:'quiz',lvl:'mix',n:4,voice:true,music:true,...store.get('bz-cfg')};
+  const cfg={g:'quiz',lvl:'mix',n:4,voice:true,music:true,off:[],...store.get('bz-cfg')};
+  // dětská hra (kolem 3. třídy): víc času, menší ztráty a bez kol na rychlost a sázení
+  const kid=()=>cfg.lvl==='kids',LOSS=()=>kid()?100:300,KOFF=['fast','bet','steal'],rule=R=>kid()&&R.kd||R.d;
+  if(kid()&&!store.get('bz-cfg')?.off)cfg.off=[...KOFF]; // dříve uložená dětská hra
+  const actv=()=>ROUNDS.filter(R=>!cfg.off.includes(R.k)),mins=()=>Math.max(3,Math.round((15+actv().reduce((t,R)=>t+34+(R.k==='bomb'?Math.max(2,cfg.n-1)*(kid()?75:55)+25:cfg.n*({bet:30,steal:30,mel:26}[R.k]||20)*(kid()?1.2:1)),0))/60));
   let code=store.get('bz-code',sessionStorage);if(!code){code=rnd(8);store.set('bz-code',code,sessionStorage)}
   const P=new Map(),kicked=new Set();let c=null,bi=-1,net='try';
   let S={v:Date.now(),ph:'lobby'},t0=0,paused=false,skip=false,bz=[],running=false;
@@ -443,9 +449,14 @@ function tv(){
     st.innerHTML=`<div class="lobby"><div><div class="brand">${dot}<h1>Bzučák</h1></div><p class="lead">Hra pro partu. Naskenuj kód a tvůj mobil je ovladač.</p><div id="ctl"></div></div><div class="qr">${q}</div></div>`;ctl();$('#re')&&($('#re').onclick=()=>{connect();lobby()});bar()}
   function ctl(){const x=$('#ctl');if(!x)return;const o=(k,l)=>l.map(([v,t])=>`<button data-k="${k}" data-v='${JSON.stringify(v)}' aria-pressed="${cfg[k]===v}" class="${cfg[k]===v?'on':''}">${t}</button>`).join('');
     const seg=(t,k,l)=>`<div class="opt"><span>${t}</span><div class="seg" role="group" aria-label="${t}">${o(k,l)}</div></div>`,sw=(t,k)=>`<div class="opt"><span>${t}</span><button class="sw ${cfg[k]?'on':''}" role="switch" aria-checked="${cfg[k]}" aria-label="${t}" data-k="${k}" data-v="${!cfg[k]}"></button></div>`;
-    const who=cfg.g==='who',min=who?3:1,ok=P.size>=min;x.innerHTML=`<div class="set">${seg('Hra','g',[['quiz','Kvíz'],['who','Kdo z nás']])}${seg('Otázky','lvl',[['mix','Mix'],['kids','Děti'],['adult','Dospělí']])}${seg('Délka','n',[[2,'Krátká'],[4,'Normální'],[6,'Dlouhá']])}${sw('Hlas moderátora','voice')}${sw('Hudba','music')}</div><div class="act"><button class="go" id="go" ${ok?'':'disabled'}>${ok?'Začít hru':who&&P.size?'Potřeba aspoň 3 hráči':'Čekáme na hráče'}</button>${P.has('kb')?'':'<button id="kb">Hrát i na klávesnici</button>'}</div>${P.has('kb')?'<p class="lead" style="font-size:17px">Klávesnice: 1–4 odpovědi, mezerník bzučák.</p>':''}`;
-    x.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{cfg[b.dataset.k]=JSON.parse(b.dataset.v);store.set('bz-cfg',cfg);ctl()});
+    const who=cfg.g==='who',min=who?3:1,ok=P.size>=min;x.innerHTML=`<div class="set">${seg('Hra','g',[['quiz','Kvíz'],['who','Kdo z nás']])}${seg('Otázky','lvl',[['mix','Mix'],['kids','Děti'],['adult','Dospělí']])}${seg('Délka','n',[[2,'Krátká'],[4,'Normální'],[6,'Dlouhá']])}${who?'':`<div class="opt"><span>Kola</span><button id="rd">${actv().length} z ${ROUNDS.length}, asi ${mins()} min</button></div>`}${sw('Hlas moderátora','voice')}${sw('Hudba','music')}</div><div class="act"><button class="go" id="go" ${ok?'':'disabled'}>${ok?'Začít hru':who&&P.size?'Potřeba aspoň 3 hráči':'Čekáme na hráče'}</button>${P.has('kb')?'':'<button id="kb">Hrát i na klávesnici</button>'}</div>${P.has('kb')?'<p class="lead" style="font-size:17px">Klávesnice: 1–4 odpovědi, mezerník bzučák.</p>':''}`;
+    x.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{const k=b.dataset.k,v=JSON.parse(b.dataset.v);if(k==='lvl'&&v!==cfg.lvl){if(v==='kids'){cfg.offA=cfg.off;cfg.off=[...KOFF]}else if(kid())cfg.off=cfg.offA||[]}cfg[k]=v;store.set('bz-cfg',cfg);ctl()});
+    if($('#rd'))$('#rd').onclick=rounds;
     $('#go').onclick=()=>{b4();cfg.g==='who'?playWho():play()};const k=$('#kb');if(k)k.onclick=()=>{b4();add('kb','Klávesnice','k')}}
+  // výběr kol
+  function rounds(){const d=document.createElement('dialog');d.className='rds';const dr=()=>{d.innerHTML=`<h2>Která kola chcete hrát?</h2><div>${ROUNDS.map(R=>{const on=!cfg.off.includes(R.k);return`<label class="opt"><span>${R.t}</span><button class="sw ${on?'on':''}" role="switch" aria-checked="${on}" aria-label="${R.t}" data-r="${R.k}"></button></label>`}).join('')}</div><footer><button data-all>${cfg.off.length?'Zapnout všechna':'Nechat jen Rozcvičku a finále'}</button><button class="go" data-ok>Hotovo, asi ${mins()} min</button></footer>`};dr();
+    d.onclick=e=>{const b=e.target.closest('button');if(e.target===d||b?.hasAttribute('data-ok'))return d.close();if(!b)return;if(b.dataset.r){const k=b.dataset.r,o=cfg.off;if(o.includes(k))cfg.off=o.filter(x=>x!==k);else if(actv().length>1)cfg.off=[...o,k]}else cfg.off=cfg.off.length?[]:ROUNDS.map(R=>R.k).filter(k=>k!=='all'&&k!=='final');store.set('bz-cfg',cfg);dr()};
+    d.onclose=()=>{d.remove();ctl()};document.body.append(d);d.showModal()}
   const b4=()=>{ac??=new (window.AudioContext||window.webkitAudioContext)();ac.resume();awake()};
   addEventListener('pointerdown',b4,{once:true});
   function bar(){$('#bar').innerHTML=running?`<button id="pz">${paused?'Pokračovat':'Pauza'}</button><button id="sk">Přeskočit</button>`:'';if(running){$('#pz').onclick=()=>{paused=!paused;bar();pub()};$('#sk').onclick=()=>{skip=true;paused=false;bar()}}document.activeElement?.blur?.()}
@@ -468,7 +479,7 @@ function tv(){
   // Sázka: první téma vybral vítěz, další otázky jsou každá z jiného
   function pickBet(n,tp){const o=shuffle(Object.keys(TOPICS).filter(t=>t!==tp&&pool(t).length)),ts=[...(tp?[tp]:[]),...o].slice(0,n);return ts.map(t=>({...pick(1,t)[0],t}))}
   const diff=q=>(cfg.lvl==='kids'?q.l+1:q.l)||1,DF=[,'lehká','střední','těžká'],dots=k=>`<span class="df">${[1,2,3].map(i=>`<i class="${i<=k?'on':''}"></i>`).join('')}${DF[k]} otázka</span>`;
-  function pickPic(n,tp){const L=LV(),mx=L[L.length-1],used=new Set(store.get('bz-used')||[]),ks=shuffle(Object.keys(PQ).filter(k=>!tp||tp===PALL||PQ[k][0]===tp)),out=[];
+  function pickPic(n,tp){const L=LV(),mx=L[L.length-1],used=new Set(store.get('bz-used')||[]),ks=shuffle(Object.keys(PQ).filter(k=>!(kid()&&k==='m')).filter(k=>!tp||tp===PALL||PQ[k][0]===tp)),out=[];
     for(let i=0;i<n;i++){const k=ks[i%ks.length],all=PICS.filter(x=>x[0]===k&&(k==='z'||L.includes(x[1]))&&!gone.has(x[4]));let f=all.filter(x=>!used.has(x[4]));if(!f.length){all.forEach(x=>used.delete(x[4]));f=all}
       const x=shuffle(f)[0],w=shuffle(PICS.filter(y=>y[0]===k&&y[2]===x[2]&&y!==x)).sort((a,b)=>(a[1]>mx)-(b[1]>mx)).slice(0,3).map(y=>y[3]),a=shuffle([x[3],...w]);
       used.add(x[4]);gone.add(x[4]);out.push({k,c:PQ[k][0],q:PQ[k][1],a,r:a.indexOf(x[3]),img:'obrazky/'+x[4],z:k==='z'})}
@@ -478,7 +489,7 @@ function tv(){
     const r=f.slice(0,n).map(m=>{used.add('♪'+m[2]);gone.add('♪'+m[2]);const a=shuffle([m[2],...shuffle(MEL.filter(x=>x[1]===m[1]&&x!==m)).sort((x,y)=>!L.includes(x[0])-!L.includes(y[0])).slice(0,3).map(x=>x[2])]);return{c:m[1]==='k'?'Klasika':'Písničky',q:'Která melodie to hraje?',a,r:a.indexOf(m[2]),mel:m}});store.set('bz-used',[...used]);return r}
   // téma vybírá, kdo v kole získal nejvíc; při shodě ten, kdo je celkově níž
   const best=()=>shuffle(online()).sort((x,y)=>(y.s-(y.s0||0))-(x.s-(x.s0||0))||x.s-y.s)[0];
-  async function topic(R){const nx=R.t,pc=R.k==='pic';let l=pc?[...Object.values(PQ).map(x=>x[0]),PALL]:Object.keys(TOPICS).filter(t=>pool(t).length>=cfg.n);const nw=l.filter(t=>!played.has(t));if(nw.length>=2)l=nw;const a=pc?l:shuffle(l).slice(0,4);if(!a.length)return'';
+  async function topic(R){const nx=R.t,pc=R.k==='pic';let l=pc?[...Object.keys(PQ).filter(k=>!(kid()&&k==='m')).map(k=>PQ[k][0]),PALL]:Object.keys(TOPICS).filter(t=>pool(t).length>=cfg.n);const nw=l.filter(t=>!played.has(t));if(nw.length>=2)l=nw;const a=pc?l:shuffle(l).slice(0,4);if(!a.length)return'';
     const w=best();let i=Math.floor(Math.random()*a.length);
     if(w&&a.length>1){set('pick',{who:w.id,a,nx});const dr=r=>{st.innerHTML=`<div class="say">${full(w.v)}<h2 class="q">${esc(w.n)} vybírá ${R.k==='bet'?'první ':''}téma</h2></div><div class="ans">${a.map((x,k)=>`<div class="a c${k} ${r===k?'yes':r!==undefined?'no':''}"><span class="k">${'ABCD'[k]}</span>${x}</div>`).join('')}</div><div class="tm" style="${r===undefined?'':'visibility:hidden'}"><i></i></div>`};
       dr();say(w.n+' vybírá téma.');timer.max=12000;await wait(12000,()=>w.ans!==null||!P.has(w.id),timer());if(w.ans!==null)i=w.ans;dr(i);await wait(1500)}
@@ -489,15 +500,15 @@ function tv(){
     await wait(60000,()=>!paused&&quiet()&&(over||everyone()&&performance.now()-t0>1500),l=>{if(q===null&&quiet())q=l;const x=q===null?1:1-(q-l)/20000;over=x<=0;i.style.width=100*Math.max(0,x)+'%';if(everyone()&&m.dataset.k!=='1'){m.dataset.k='1';m.textContent='Všichni připraveni, hned začínáme.'}});
     for(const n of [3,2,1]){m.innerHTML=`<span class="cd">${n}</span>`;snd.tick();await wait(700)}}
   async function play(){if(running||!P.size)return;running=true;paused=false;gone=new Set();played=new Set();S.tp='';boss=null;for(const p of P.values()){p.s=0;p.t=stat()}bar();let tp='';
-    const RS=ROUNDS.filter(R=>R.k!=='bomb'||P.size>1);let first=null;for(const R of RS){const ri=RS.indexOf(R),lab=`Kolo ${ri+1} z ${RS.length}`;steps(ri,RS.length,0,lab);S.rt=R.t;S.rd=R.d;S.tp=tp;const qs=R.k==='bomb'?[]:(R.k==='pic'?pickPic:R.k==='mel'?pickMel:R.k==='bet'?pickBet:pick)(cfg.n,tp);qs.forEach(q=>{if(q.img)new Image().src=q.img});for(const p of P.values())p.s0=p.s;await cut(ri,R.t,lab);const tl=tp?(R.k==='bet'?'První téma: ':'Téma: ')+tp:'';set('intro');st.innerHTML=`<div class="say">${R.k==='buzz'?dot:''}<h2>${R.t}</h2>${tl?`<p class="tp">${tl}</p>`:''}<p class="lead">${R.d}</p></div>`;say(R.t+'. '+(tl?tl+'. ':'')+R.d);await ready();
+    let RS=actv().filter(R=>R.k!=='bomb'||P.size>1);if(!RS.length)RS=[ROUNDS[0]];let first=null;for(const R of RS){const ri=RS.indexOf(R),lab=`Kolo ${ri+1} z ${RS.length}`;steps(ri,RS.length,0,lab);S.rt=R.t;S.rd=rule(R);S.tp=tp;const qs=R.k==='bomb'?[]:(R.k==='pic'?pickPic:R.k==='mel'?pickMel:R.k==='bet'?pickBet:pick)(cfg.n,tp);qs.forEach(q=>{if(q.img)new Image().src=q.img});for(const p of P.values())p.s0=p.s;await cut(ri,R.t,lab);const tl=tp?(R.k==='bet'?'První téma: ':'Téma: ')+tp:'';set('intro');st.innerHTML=`<div class="say">${R.k==='buzz'?dot:''}<h2>${R.t}</h2>${tl?`<p class="tp">${tl}</p>`:''}<p class="lead">${rule(R)}</p></div>`;say(R.t+'. '+(tl?tl+'. ':'')+rule(R));await ready();
       if(R.k==='bomb')await bombs(first,x=>steps(ri,RS.length,x,lab));else for(let i=0;i<cfg.n;i++){steps(ri,RS.length,(i+1)/cfg.n,lab);await (R.k==='buzz'?buzzQ:normQ)(qs.shift(),R.k)}
-      if(R.k!=='final'){await ranking();const nx=RS[RS.indexOf(R)+1];if(nx.k==='bomb'){tp='';const w=best(),v=sorted().filter(p=>p!==w).slice(0,w?.src==='g'?4:8);first=w&&v.length?(v.length>1?await choose(w,v,esc(w.n)+' vybírá','Kdo dostane bombu jako první?',{b:1}):v[0]):null}else tp=await topic(nx)}}
+      if(ri<RS.length-1){await ranking();const nx=RS[RS.indexOf(R)+1];if(nx.k==='bomb'){tp='';const w=best(),v=sorted().filter(p=>p!==w).slice(0,w?.src==='g'?4:8);first=w&&v.length?(v.length>1?await choose(w,v,esc(w.n)+' vybírá','Kdo dostane bombu jako první?',{b:1}):v[0]):null}else if(nx.k==='mel')tp='';else tp=await topic(nx)}}
     await party(()=>({st:Object.fromEntries(list().map(p=>[p.id,{ok:p.t.ok,ms:p.t.ms}]))}))}
   const sorted=()=>list().sort((a,b)=>b.s-a.s);
   function awards(){const l=sorted(),top=(f,t,v)=>{const w=[...l].sort((a,b)=>f(b)-f(a))[0];return w&&f(w)>0?`<div>${av(w)}<span class="n"><small>${t}</small>${esc(w.n)}</span><span>${v(w.t)}</span></div>`:''};
     if(cfg.g==='who')return top(p=>p.t.vt||0,'Nejvíc hlasů',t=>t.vt+'×')+top(p=>p.t.hit||0,'Zná vás nejlíp',t=>t.hit+'× trefa')+top(p=>p.t.miss||0,'Vidí to po svém',t=>t.miss+'× jinak');
     return top(p=>p.t.ok?1/p.t.ms:0,'Nejrychlejší prst',t=>sec(t.ms))+top(p=>p.t.ok,'Nejvíc správně',t=>t.ok+'×')+top(p=>p.t.st,'Největší zloděj',t=>'+'+t.st)+top(p=>p.t.bad,'Největší smolař',t=>t.bad+'× vedle')}
-  function board(t,end){const l=sorted(),w=l.filter(p=>p.s===l[0].s),aw=end?awards():'';st.innerHTML=`<div class="say">${end?`<div class="wins">${w.slice(0,4).map(p=>full(p.v,'dance')).join('')}</div>`:''}<h2>${end?(w.length>1?'Remíza!':'Vyhrává '+esc(w[0].n)+'!'):t}</h2></div><div class="${aw?'fin':''}"><div class="sb ${l.length>5?'many':''}">${l.map(p=>`<div><span class="r">${1+l.filter(x=>x.s>p.s).length}.</span>${av(p)}<span class="n">${esc(p.n)}</span><span>${p.s}</span></div>`).join('')}</div>${aw?`<div class="sb aw">${aw}</div>`:''}</div>${end?'<p style="text-align:center"><button class="go" id="ag">Hrát znovu</button></p>':''}`;
+  function board(t,end){const l=sorted(),w=l.filter(p=>p.s===l[0].s),aw=end?awards():'';st.innerHTML=`<div class="say">${end?`<div class="wins">${w.slice(0,4).map(p=>full(p.v,'dance')).join('')}</div>`:''}<h2>${end?(w.length>1?'Remíza!':'Vyhrává '+esc(w[0].n)+'!'):t}</h2></div><div class="${aw?'fin':''}"><div class="sb ${l.length>(end?4:5)?'many':''}">${l.map(p=>`<div><span class="r">${1+l.filter(x=>x.s>p.s).length}.</span>${av(p)}<span class="n">${esc(p.n)}</span><span>${p.s}</span></div>`).join('')}</div>${aw?`<div class="sb aw">${aw}</div>`:''}</div>${end?'<p style="text-align:center"><button class="go" id="ag">Hrát znovu</button></p>':''}`;
     if(end)$('#ag').onclick=()=>{hush();for(const p of P.values())p.s=0;S.rt=S.rd=S.tp='';set('lobby');lobby()};return w}
   // průběžné pořadí: body naskáčou a řádky se před očima přeskupí
   async function ranking(){const old=p=>Math.max(0,p.s0||0),l=list().sort((a,b)=>old(b)-old(a)),nw=sorted(),ro=p=>1+l.filter(x=>old(x)>old(p)).length,rn=p=>1+nw.filter(x=>x.s>p.s).length;set('score');
@@ -515,7 +526,7 @@ function tv(){
   async function cut(i,t,sub){key=KEYS[i%8];set('cut');st.innerHTML='';const c=document.createElement('div');c.className='cut';c.style.cssText=`background:${CUT[i%8][0]};color:${CUT[i%8][1]}`;c.innerHTML=`<p>${sub}</p><h2>${t}</h2><div class="runs">${shuffle(list()).map((p,k)=>`<span style="animation-delay:${.15+k*.13}s">${full(p.v)}</span>`).join('')}</div>`;document.body.append(c);
     snd.cut();await wait(2300);c.classList.add('out');setTimeout(()=>c.remove(),450)}
   const everyone=()=>{const o=online();return o.length>0&&o.every(p=>p.ans!==null)};
-  const readMs=q=>1200+q.q.length*45;
+  const readMs=q=>(1200+q.q.length*45)*(kid()?1.4:1);
   async function reveal(q,d,ok,bad,k){for(const p of P.values()){const n=Math.max(0,p.s+(d[p.id]||0));d[p.id]=n-p.s;p.s=n}
     const l=sorted(),b=l.length>1&&l[0].s>l[1].s?l[0]:null,lead=b&&b.id!==boss?b:null;if(b)boss=b.id;
     const rx=!ok.length?quip('nikdo'):lead?quip('vedeni',lead.n):react(ok,bad,k);set('reveal',{a:q.a,r:q.r,d,ok,bad,lead:lead?.id,img:q.img,k:q.k});show(q,{r:q.r,m:esc(rx)});ok.length?snd.good():snd.bad();say('Správně je '+q.a[q.r]+'. '+rx);await hold(4500)}
@@ -528,11 +539,11 @@ function tv(){
     if(s)c.push(['serie',s.n,cnt(s.ser)]);if(P.size>2&&o.length===1&&k!=='buzz')c.push(['sam',o[0].n]);if(P.size>2&&o.length===P.size)c.push(['vsichni']);if(f&&k!=='buzz')c.push(['rychle',f.n]);if(m)c.push(['smula',m.n,cnt(m.mis)]);
     return c.length&&Math.random()<.75?quip(...c[Math.random()<.6?0:Math.floor(Math.random()*c.length)]):''}
   // hráč w ukáže na mobilu na jednoho z v; když nestihne, bere se první
-  async function choose(w,v,h,l,ex){set('steal',{who:w.id,a:v.map(p=>p.id),...ex});st.innerHTML=`<div class="say">${full(w.v)}<h2>${h}</h2><p class="lead">${l}</p></div><div class="vic">${v.map((p,k)=>`<div class="pl">${w.src==='m'?'':`<span class="s">${k+1}</span>`}${av(p)}<b>${esc(p.n)}</b><span class="s">${p.s}</span></div>`).join('')}</div><div class="tm"><i></i></div>`;
+  async function choose(w,v,h,l,ex){set('steal',{am:LOSS(),who:w.id,a:v.map(p=>p.id),...ex});st.innerHTML=`<div class="say">${full(w.v)}<h2>${h}</h2><p class="lead">${l}</p></div><div class="vic">${v.map((p,k)=>`<div class="pl">${w.src==='m'?'':`<span class="s">${k+1}</span>`}${av(p)}<b>${esc(p.n)}</b><span class="s">${p.s}</span></div>`).join('')}</div><div class="tm"><i></i></div>`;
     say(w.n+(ex?' vybírá, kdo dostane bombu.':' krade!'));timer.max=10000;await wait(10000,()=>w.ans!==null||!P.has(w.id),timer());return v[w.ans??0]||v[0]}
   async function steal(w){const v=sorted().filter(p=>p!==w&&p.s>0).slice(0,w.src==='g'?4:8);if(!v.length||!P.has(w.id))return;
-    const t=v.length>1?await choose(w,v,esc(w.n)+' krade','Komu sebere až 300 bodů?'):v[0];
-    const n=Math.min(300,t.s);t.s-=n;w.s+=n;w.t.st+=n;set('stolen',{who:w.id,vic:t.id,d:{[w.id]:n,[t.id]:-n}});
+    const t=v.length>1?await choose(w,v,esc(w.n)+' krade',`Komu sebere až ${LOSS()} bodů?`):v[0];
+    const n=Math.min(LOSS(),t.s);t.s-=n;w.s+=n;w.t.st+=n;set('stolen',{who:w.id,vic:t.id,d:{[w.id]:n,[t.id]:-n}});
     const f=(p,c,x)=>`<div>${full(p.v,c)}<b>${esc(p.n)}</b><i class="${c==='jump'?'up':''}">${x}</i></div>`;st.innerHTML=`<div class="say"><h2>${esc(w.n)} bere ${n} bodů</h2></div><div class="heist">${f(w,'jump','+'+n)}${f(t,'shake','−'+n)}</div>`;snd.steal();const kr=quip('kradez',w.n);st.insertAdjacentHTML('beforeend',`<p class="msg">${esc(kr)}</p>`);setTimeout(()=>S.ph==='stolen'&&say(kr),700);await hold(4200)}
   const boomSvg='<svg class="bombs" viewBox="0 0 120 120" aria-hidden="true"><path d="M74 34q8-20 24-16" fill="none" stroke="var(--soft)" stroke-width="6" stroke-linecap="round"/><circle class="spark" cx="101" cy="18" r="9" fill="#f08a2c"/><rect x="58" y="28" width="26" height="18" rx="5" transform="rotate(35 71 37)" fill="var(--loud)"/><circle cx="54" cy="70" r="42" fill="var(--loud)"/><path d="M28 62q5-17 21-20" fill="none" stroke="var(--on)" stroke-width="6" stroke-linecap="round" opacity=".45"/></svg>';
   const alive=p=>P.has(p.id)&&online().includes(p);
@@ -558,8 +569,8 @@ function tv(){
     let tried=true;try{tried=sessionStorage.getItem('bz-btry');sessionStorage.setItem('bz-btry','1')}catch{}
     for(let b=tried?1:0;b<=nb;b++){const tr=b===0;prog(b/nb);if(!h||!alive(h))h=shuffle(online())[0];if(!h)return;
       // délku nikdo nezná, tikání se ke konci zrychluje; při předávání se čas zastaví
-      h=await bomb1(h,tr?16000:24000+Math.random()*20000,tr);if(!h)return;
-      const d={};if(!tr)for(const p of P.values()){const n=p===h?-Math.min(300,p.s):100;p.s+=n;d[p.id]=n}
+      h=await bomb1(h,tr?(kid()?24000:16000):(kid()?42000:24000)+Math.random()*20000,tr);if(!h)return;
+      const d={};if(!tr)for(const p of P.values()){const n=p===h?-Math.min(LOSS(),p.s):100;p.s+=n;d[p.id]=n}
       st.innerHTML=`<div class="say">${full(h.v,'swell')}<h2 style="visibility:hidden">Bum!</h2></div>`;snd.fizz();await wait(850);
       set('boom',{who:h.id,d,tr});st.innerHTML=`<div class="say bang">${full(h.v)}<h2>Bum!</h2><p class="lead">${tr?`Bouchla u hráče ${esc(h.n)}. To byla jen zkouška, body zůstávají. Teď doopravdy!`:`Bomba bouchla. ${esc(h.n)} ztrácí ${-d[h.id]} bodů, ostatní mají +100.`}</p></div>`;snd.boom();explode($('.bang .full'));setTimeout(()=>S.ph==='boom'&&say(tr?'Bum! To byla jen zkouška. Teď doopravdy!':'Bum! '+quip('bum',h.n)),1300);await hold(5200);h=after(h)}}
 
@@ -584,18 +595,18 @@ function tv(){
     if(k==='bet'){const D=diff(q),t=q.t||q.c;for(const p of P.values())p.bet=50;set('bet',{cat:t,df:D});st.innerHTML=`<div class="say"><p class="lead">Další otázka je z tématu</p><h2>${esc(t)}</h2>${dots(D)}<p class="lead">${list().some(p=>p.src!=='m')?'Kolik si vsadíš? A 50, B 100, C 250, D 500 bodů.':'Věříš si? Vsaď na mobilu.'}</p></div><div class="tm"><i></i></div>`;say('Další téma: '+t+'. Otázka je '+DF[D]+'. Kolik si věříte?');timer.max=12000;await wait(12000,everyone,timer());for(const p of P.values())if(p.ans!==null)p.bet=[50,100,250,500][p.ans];
       const l=list().sort((a,b)=>b.bet-a.bet),x=l.filter(p=>p.bet===500),tx=x.length?quip('vsad',shuffle(x)[0].n):l.length>1&&l[0].bet<=100?quip('opatrne'):'';set('bets',{b:Object.fromEntries(l.map(p=>[p.id,p.bet]))});st.innerHTML=`<div class="say"><h2>Sázky přijaty</h2></div><div class="stakes">${l.map(p=>`<div class="b${p.bet}">${full(p.v,p.bet===500?'jump':'')}<b>${esc(p.n)}</b><i>${p.bet}</i></div>`).join('')}</div><p class="msg">${esc(tx)}</p>`;l.forEach((_,i)=>tone(700+i*60,.07,i*.09,'triangle',.12));if(tx)say(tx);await hold(2600)}
     zx=1;set('read',{mel:q.mel?1:0,q:q.q,pic:!!q.img,img:q.img});show(q,{hide:true});say(q.mel?'Poslouchejte! Která melodie to hraje?':q.q);await hold(readMs(q));
-    zx=1;set('open',{mel:q.mel?1:0,a:q.a,q:q.q,img:q.img,k:q.k,z:q.z});show(q,{t:1});const lim=q.mel?20000:15000,mu=q.mel&&ac?tune(ac,ac.destination,q.mel,ac.currentTime+.15,21):null;timer.max=lim;const tk=timer();await wait(lim,everyone,l=>{tk(l);blur(q,l/15000);if(mu)mu.gain.value=paused?0:1.05});mu?.stop();
+    const LM=(q.mel?20000:15000)*(kid()?1.6:1);zx=1;set('open',{lm:LM,mel:q.mel?1:0,a:q.a,q:q.q,img:q.img,k:q.k,z:q.z});show(q,{t:1});const lim=LM,mu=q.mel&&ac?tune(ac,ac.destination,q.mel,ac.currentTime+.15,LM/1000+1):null;timer.max=lim;const tk=timer();await wait(lim,everyone,l=>{tk(l);blur(q,l/LM);if(mu)mu.gain.value=paused?0:1.05});mu?.stop();
     for(const p of P.values())if(p.ans!==null)rec(p,p.ans===q.r,p.ms);const bad=list().filter(p=>p.ans!==null&&p.ans!==q.r).map(p=>p.id);
     const good=list().filter(p=>p.ans===q.r).sort((a,b)=>a.ms-b.ms),d={};
     for(const p of P.values()){const g=good.indexOf(p);d[p.id]=k==='all'?(g<0?0:250):k==='bet'?(g<0?-p.bet:p.bet):k==='steal'?(g<0?0:g?100:200):g<0?0:([400,300,200,100][g]||50)*(k==='final'?2:1)}
     await reveal(q,d,good.map(p=>p.id),bad,k);if(k==='steal'&&good[0])await steal(good[0])}
   async function buzzQ(q){const lock=[],out=[],d={};say(q.q);let ok=[];
-    while(true){bz=[];const seen=out.length>0;set('buzz',{lock:[...lock],q:q.q});show(q,{hide:!seen,out,t:1,m:seen?'Kdo další?':'Kdo ví, bzučí!'});timer.max=seen?7000:14000;
+    while(true){bz=[];const seen=out.length>0;set('buzz',{lock:[...lock],q:q.q});show(q,{hide:!seen,out,t:1,m:seen?'Kdo další?':'Kdo ví, bzučí!'});timer.max=(seen?7000:14000)*(kid()?1.6:1);
       await wait(timer.max,()=>bz.length&&performance.now()-bz[0].w>220,timer());if(!bz.length)break;
       const bm=bz.sort((a,b)=>a.ms-b.ms)[0],w=P.get(bm.id);if(!w)break;try{speechSynthesis.cancel()}catch{}snd.buzz(w.c);
-      set('banswer',{q:q.q,who:w.id,a:q.a,out:[...out]});show(q,{out,t:1,m:'Odpovídá '+esc(w.n)});timer.max=8000;await wait(8000,()=>w.ans!==null,timer());
+      set('banswer',{sec:kid()?15:8,q:q.q,who:w.id,a:q.a,out:[...out]});show(q,{out,t:1,m:'Odpovídá '+esc(w.n)});timer.max=kid()?15000:8000;await wait(timer.max,()=>w.ans!==null,timer());
       rec(w,w.ans===q.r,bm.ms);if(w.ans===q.r){d[w.id]=300;ok=[w.id];break}
-      d[w.id]=-150;lock.push(w.id);if(w.ans!==null)out.push(w.ans);else out.length||out.push(-1);snd.bad();
+      d[w.id]=kid()?0:-150;lock.push(w.id);if(w.ans!==null)out.push(w.ans);else out.length||out.push(-1);snd.bad();
       if(out.length>=3||online().every(p=>lock.includes(p.id)))break}
     await reveal(q,d,ok,lock,'buzz')}
   addEventListener('beforeunload',e=>{if(running)e.preventDefault()});
