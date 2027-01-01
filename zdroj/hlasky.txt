@@ -117,3 +117,16 @@ Hlas lidu promluvil!
 Kolik lidí, tolik názorů.
 Takhle se nikdy nedohodnete ani na pizze.
 Každý to vidí jinak. Diplomaticky přecházíme dál.
+@chvala
+Výborně!
+Paráda!
+To se povedlo!
+Hurá!
+Skvělé!
+Tleskám!
+Bezva!
+Přesně tak!
+@nevadi
+Nevadí, jedeme dál.
+To byla těžká otázka.
+Příště to vyjde.

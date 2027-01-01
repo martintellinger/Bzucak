@@ -1,0 +1,209 @@
+# Režim Nejmenší (4–6 let, bez čtení). Obrázky: kód|název|rod (m f n, p = množné číslo)|barva|x = poznatelný stín|2. pád mn. č. (jen co se dá počítat)
+# @skupina|věta pro kolo Co sem nepatří (prázdná = skupina se jako základ nepoužije)
+@zvířata|To ostatní jsou zvířata.
+1f436|pes|m|||
+1f431|kočka|f|||koček
+1f434|kůň|m|||
+1f42e|kráva|f|||
+1f437|prasátko|n|růžov||prasátek
+1f411|ovečka|f||x|oveček
+1f410|koza|f|||
+1f414|slepice|f|||
+1f424|kuřátko|n|žlut||kuřátek
+1f413|kohout|m||x|
+1f430|králík|m|||králíků
+1f42d|myš|f|||myší
+1f981|lev|m|||
+1f42f|tygr|m|||
+1f418|slon|m||x|slonů
+1f992|žirafa|f||x|
+1f993|zebra|f|||
+1f435|opice|f|||
+1f43b|medvěd|m|||
+1f43c|panda|f|||
+1f427|tučňák|m|||tučňáků
+1f438|žába|f|zelen||žab
+1f40a|krokodýl|m|zelen|x|
+1f422|želva|f||x|želv
+1f40d|had|m||x|
+1f433|velryba|f|modr|x|
+1f988|žralok|m||x|
+1f419|chobotnice|f||x|
+1f420|rybička|f|||rybiček
+1f989|sova|f|||
+1f986|kachna|f||x|kachen
+1f42b|velbloud|m||x|
+1f994|ježek|m|||ježků
+1f98b|motýl|m||x|motýlů
+1f41d|včelka|f|||včelek
+1f41e|beruška|f|||berušek
+1f40c|šnek|m||x|šneků
+1f995|dinosaurus|m||x|
+1f98a|liška|f|oranžov||
+1f9a9|plameňák|m|růžov|x|
+@jídlo|To ostatní se dá jíst.
+1f34e|jablko|n|červen||jablek
+1f350|hruška|f||x|hrušek
+1f34c|banán|m|žlut||banánů
+1f353|jahoda|f|červen||jahod
+1f352|třešně|p|červen|x|
+1f347|hroznové víno|n|fialov|x|
+1f34b|citron|m|žlut||citronů
+1f34a|pomeranč|m|oranžov||pomerančů
+1f349|meloun|m|||
+1f345|rajče|n|červen||rajčat
+1f952|okurka|f|zelen||okurek
+1f955|mrkev|f|oranžov|x|mrkví
+1f33d|kukuřice|f|||
+1f966|brokolice|f|zelen|x|
+1f346|lilek|m|fialov||
+1f9c0|sýr|m|žlut||
+1f95a|vajíčko|n|||vajíček
+1f35e|chleba|m|||
+1f366|zmrzlina|f||x|zmrzlin
+1f382|dort|m|||dortů
+1f369|kobliha|f|||koblih
+1f355|pizza|f|||
+1f36d|lízátko|n||x|lízátek
+1f968|preclík|m||x|preclíků
+1f36b|čokoláda|f|||
+@doprava|To ostatní vozí lidi.
+1f697|auto|n|||aut
+1f68c|autobus|m|||autobusů
+1f69c|traktor|m||x|traktorů
+1f692|hasičské auto|n|červen||
+1f691|sanitka|f|||
+1f3cd-fe0f|motorka|f||x|motorek
+1f681|vrtulník|m||x|vrtulníků
+1f680|raketa|f||x|raket
+26f5|plachetnice|f||x|plachetnic
+1f682|mašinka|f||x|mašinek
+1f6b2|kolo|n||x|
+2708-fe0f|letadlo|n||x|letadel
+1f6f4|koloběžka|f||x|koloběžek
+@oblečení|To ostatní si oblékáme.
+1f455|tričko|n|zelen|x|triček
+1f456|kalhoty|p|modr|x|
+1f457|šaty|p|modr|x|
+1f9e6|ponožky|p||x|
+1f9e4|rukavice|p|||
+1f9e3|šála|f|||
+1f9e2|čepice|f|modr||čepic
+1f45f|bota|f||x|bot
+@hudba|Na to ostatní se hraje.
+1f3b8|kytara|f||x|kytar
+1f3bb|housle|p||x|
+1f3ba|trubka|f||x|trubek
+1f941|buben|m|||bubnů
+1f3b9|klavír|m|||
+@věci|
+26bd|míč|m|||míčů
+1f388|balónek|m|červen|x|balónků
+1f9f8|medvídek na hraní|m||x|
+1f3e0|domeček|m|||domečků
+1f511|klíč|m||x|klíčů
+2702-fe0f|nůžky|p||x|
+1f4d6|knížka|f|||
+1f6cf-fe0f|postel|f|||
+1fa91|židle|f||x|židlí
+1f453|brýle|p||x|
+1f514|zvonek|m||x|zvonků
+1faa5|zubní kartáček|m||x|
+2602-fe0f|deštník|m||x|deštníků
+1f392|batoh|m|||
+1f381|dárek|m|||dárků
+1f9f9|koště|n||x|
+1f944|lžíce|f||x|
+1f4a1|žárovka|f||x|
+@příroda|
+2600-fe0f|sluníčko|n|||
+1f319|měsíc|m||x|
+2b50|hvězdička|f|žlut||hvězdiček
+2601-fe0f|mráček|m|||mráčků
+1f308|duha|f|||
+26c4|sněhulák|m||x|sněhuláků
+1f333|strom|m|zelen|x|stromů
+1f33b|slunečnice|f|||
+1f339|tulipán|m||x|tulipánů
+1f384|vánoční stromeček|m|zelen|x|stromečků
+1f344|houba|f||x|hub
+1f4a7|kapka vody|f|modr||kapek
+1f340|čtyřlístek|m|zelen|x|čtyřlístků
+1f634|spící kluk|m|||
+# ! co si je podobné, nebude nikdy v jedné otázce; ~ totéž, ale jen pro stíny
+!auto,hasičské auto,sanitka,autobus
+!kuřátko,slepice,kohout,kachna
+!medvěd,medvídek na hraní,panda
+!ovečka,koza,mráček
+!pes,liška
+!lev,tygr,kočka
+!strom,vánoční stromeček,brokolice,čtyřlístek
+~velryba,žralok,rybička
+!kolo,koloběžka,motorka
+!pomeranč,jablko,rajče,citron
+!slunečnice,sluníčko,tulipán
+!myš,králík
+!kráva,kůň
+!kytara,housle
+!hruška,vajíčko,lilek
+!sluníčko,hvězdička
+!okurka,krokodýl
+~žárovka,balónek,lízátko
+~klíč,lžíce,zubní kartáček,koště,mrkev
+!spící kluk,postel
+!domeček,strom
+# ? hádanka|správně|špatně|špatně|špatně
+?Kdo dělá haf haf?|pes|kočka|slon|rybička
+?Kdo dělá mňau?|kočka|pes|žába|kuřátko
+?Kdo bučí na louce?|kráva|prasátko|slepice|králík
+?Kdo dělá kvá kvá?|žába|ovečka|lev|pes
+?Kdo dělá béé?|ovečka|kohout|kůň|želva
+?Kdo dělá chro chro?|prasátko|ovečka|myš|sova
+?Kdo ráno kokrhá kykyryký?|kohout|žába|kráva|ježek
+?Kdo bzučí a dělá med?|včelka|motýl|žába|šnek
+?Kdo má dlouhý chobot?|slon|žirafa|lev|medvěd
+?Kdo má nejdelší krk?|žirafa|prasátko|slon|želva
+?Kdo nosí domeček na zádech?|šnek|kočka|motýl|kůň
+?Kdo má bodlinky?|ježek|králík|žába|prasátko
+?Kdo má černé a bílé pruhy?|zebra|lev|slon|medvěd
+?Kdo snáší vajíčka?|slepice|kočka|kráva|králík
+?Kdo žije ve vodě?|rybička|kočka|slepice|opice
+?Kdo má dlouhé uši a chroupe mrkev?|králík|žába|lev|rybička
+?Kdo má hodně rád banány?|opice|žralok|tučňák|včelka
+?Kdo má na zádech hrb?|velbloud|prasátko|žába|tygr
+?Kdo má červená křídla s tečkami?|beruška|včelka|žába|myš
+?Kdo v noci houká hú hú?|sova|slepice|ovečka|pes
+?Co svítí na nebi ve dne?|sluníčko|měsíc|strom|míč
+?Co svítí na nebi v noci?|měsíc|duha|jablko|domeček
+?Co si vezmeme, když prší?|deštník|brýle|míč|lízátko
+?Co je studené a sladké?|zmrzlina|mrkev|chleba|brokolice
+?Čím si čistíme zuby?|zubní kartáček|lžíce|klíč|nůžky
+?Čím stříháme papír?|nůžky|lžíce|klíč|koště
+?Čím odemkneme dveře?|klíč|lžíce|míč|brýle
+?Čím jíme polévku?|lžíce|nůžky|klíč|deštník
+?Čím zametáme podlahu?|koště|lžíce|deštník|trubka
+?V čem spíme?|postel|auto|bota|batoh
+?Na čem sedíme u stolu?|židle|míč|strom|deštník
+?Co kopeme do branky?|míč|jablko|domeček|dort
+?Co letí až do vesmíru?|raketa|autobus|kolo|mašinka
+?Co jezdí po kolejích?|mašinka|letadlo|traktor|plachetnice
+?Co jezdí na pole?|traktor|plachetnice|raketa|mašinka
+?Kdo přijede, když hoří?|hasičské auto|mašinka|traktor|plachetnice
+?Kdo přijede, když je někdo nemocný?|sanitka|traktor|letadlo|mašinka
+?Co plave po vodě?|plachetnice|autobus|traktor|kolo
+?Na čem jsou narozeninové svíčky?|dort|mrkev|míč|strom
+?Kdo je celý ze sněhu?|sněhulák|strom|pes|medvídek na hraní
+?Co je barevné na nebi po dešti?|duha|měsíc|letadlo|motýl
+?Co zdobíme na Vánoce?|vánoční stromeček|slunečnice|houba|banán
+?Co si dáme na hlavu?|čepice|ponožky|bota|rukavice
+?Co si dáme na ruce, když je zima?|rukavice|bota|brýle|ponožky
+?Co si dáme na nohy pod boty?|ponožky|čepice|rukavice|šála
+?Do čeho bubnujeme?|buben|jablko|kytara|knížka
+# ♪ písnička (název z melodie.txt)|správný obrázek|špatně|špatně|špatně
+♪Skákal pes|pes|slon|auto|jablko
+♪Kočka leze dírou|kočka|rybička|traktor|banán
+♪Ovčáci, čtveráci|ovečka|letadlo|žába|dort
+♪Bratře Kubo|spící kluk|míč|krokodýl|hruška
+♪Tichá noc|vánoční stromeček|velryba|traktor|zmrzlina
+♪Rolničky|zvonek|kráva|jahoda|kolo
+♪Hodně štěstí, zdraví|dort|ježek|deštník|autobus
